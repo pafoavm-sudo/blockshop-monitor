@@ -140,46 +140,85 @@ def new_session() -> requests.Session:
     s.headers.update(HEADERS)
     # Počty kusov e-shop ukazuje len v rámci relácie (cookie PHPSESSID),
     # preto najprv navštívime úvodnú stránku.
-    s.get(BASE + "/", timeout=30).raise_for_status()
+    request(s, "GET", BASE + "/")
+    print(f"relácia: {'PHPSESSID' in s.cookies}")
     return s
 
 
-def discover_categories(s: requests.Session) -> list[str]:
+def discover_categories(s: requests.Session) -> list[tuple[str, str]]:
+    """[(id, url kategórie), ...]"""
     try:
-        html = s.get(BASE + "/mapa-webu", timeout=30).text
-        ids = sorted(set(re.findall(r"/category/[a-z0-9-]+/(\d+)", html)), key=int)
-        return ids or FALLBACK_CATEGORIES
+        html = request(s, "GET", BASE + "/mapa-webu").text
+        found = dict((m.group(2), BASE + m.group(0))
+                     for m in re.finditer(r"/category/([a-z0-9-]+)/(\d+)", html))
+        if found:
+            return sorted(found.items(), key=lambda x: int(x[0]))
     except requests.RequestException:
-        return FALLBACK_CATEGORIES
+        pass
+    return [(c, f"{BASE}/category/x/{c}") for c in FALLBACK_CATEGORIES]
 
 
-def fetch_category(s: requests.Session, cat_id: str) -> list[dict]:
-    data = {
-        "p_price_from": 0, "p_price_to": 10_000_000, "p_price_filter": 0,
-        "p_price_currency": "", "order_by": "", "product_count": 2000,
-        "page": 1, "display_type": "grid", "c": cat_id, "show_more_products_btn": 1,
+def request(s: requests.Session, method: str, url: str, tries: int = 4, **kw) -> requests.Response:
+    for i in range(tries):
+        try:
+            r = s.request(method, url, timeout=60, **kw)
+            r.raise_for_status()
+            return r
+        except requests.RequestException as e:
+            print(f"  ! {method} {url} pokus {i + 1}/{tries}: {e}", file=sys.stderr)
+            if i == tries - 1:
+                raise
+            time.sleep(5 * (i + 1))
+    raise AssertionError
+
+
+PAGE_SIZE = 48
+
+
+def fetch_category(s: requests.Session, cat_id: str, cat_url: str) -> list[dict]:
+    # Rovnaká požiadavka, akú posiela tlačidlo „Načíst více produktů".
+    headers = {
+        "X-Requested-With": "XMLHttpRequest",
+        "Origin": BASE,
+        "Referer": cat_url,
+        "Accept": "*/*",
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
     }
-    r = s.post(BASE + "/ajax/get_category_products.php", data=data, timeout=60,
-               headers={"X-Requested-With": "XMLHttpRequest",
-                        "Referer": f"{BASE}/category/x/{cat_id}"})
-    r.raise_for_status()
-    return parse_category_html(r.text)
+    seen: dict[str, dict] = {}
+    for page in range(1, 60):
+        data = {
+            "p_price_from": 0, "p_price_to": 1_000_000, "p_price_filter": 0,
+            "p_price_currency": "", "order_by": "", "product_count": PAGE_SIZE,
+            "page": page, "display_type": "grid", "c": cat_id, "show_more_products_btn": 1,
+        }
+        r = request(s, "POST", BASE + "/ajax/get_category_products.php", data=data, headers=headers)
+        items = parse_category_html(r.text)
+        fresh = [p for p in items if p["url"] not in seen]
+        for p in fresh:
+            seen[p["url"]] = p
+        print(f"  kategória {cat_id}, strana {page}: {len(items)} kariet, {len(fresh)} nových")
+        if not fresh:
+            break
+        time.sleep(1)
+    return list(seen.values())
 
 
 def scrape() -> dict[str, dict]:
     s = new_session()
     products: dict[str, dict] = {}
-    for cat in discover_categories(s):
-        for p in fetch_category(s, cat):
+    for cat_id, cat_url in discover_categories(s):
+        request(s, "GET", cat_url, headers={"Referer": BASE + "/"})  # ako keby človek otvoril kategóriu
+        for p in fetch_category(s, cat_id, cat_url):
             products.setdefault(p["url"], p)
         time.sleep(1)
+    print(f"produktov vo výpisoch: {len(products)}")
 
     result: dict[str, dict] = {}
     for url, p in products.items():
         if p["has_variants"]:
             time.sleep(1)
             try:
-                html = s.get(BASE + url, timeout=30).text
+                html = request(s, "GET", BASE + url).text
                 variants = parse_variants_html(html, p["name"])
             except requests.RequestException as e:
                 print(f"! detail {url}: {e}", file=sys.stderr)
