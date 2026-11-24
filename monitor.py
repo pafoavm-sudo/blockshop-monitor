@@ -26,7 +26,7 @@ import re
 import smtplib
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 from email.message import EmailMessage
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -39,6 +39,9 @@ DATA = Path(__file__).resolve().parent / "data"
 STATE_JSON = DATA / "stav.json"
 STATE_CSV = DATA / "stav.csv"
 CHANGES_CSV = DATA / "zmeny.csv"
+SUMMARY_CSV = DATA / "suhrn.csv"
+OVERVIEW_JSON = DATA / "prehlad.json"  # podklad pre prehľad (dashboard)
+OVERVIEW_DAYS = 60                     # koľko dní zmien dať do prehlad.json
 TZ = ZoneInfo("Europe/Bratislava")
 FALLBACK_CATEGORIES = ["8", "9", "10"]  # Mould King, Další stavebnice, Hračky
 HEADERS = {
@@ -145,17 +148,41 @@ def new_session() -> requests.Session:
     return s
 
 
-def discover_categories(s: requests.Session) -> list[tuple[str, str]]:
-    """[(id, url kategórie), ...]"""
+def discover_categories(s: requests.Session) -> list[dict]:
+    """Všetky kategórie a podkategórie z mapy webu: [{id, name, url, top}, ...].
+
+    Interné číslo kategórie je v stránke v skrytom poli <input name="c">.
+    """
+    skip = re.compile(r"/page/|/manufacturer/|mapa-webu|product_compare|clanky|kontakt|[#?]")
+    cats: dict[str, dict] = {}
     try:
         html = request(s, "GET", BASE + "/mapa-webu").text
-        found = dict((m.group(2), BASE + m.group(0))
-                     for m in re.finditer(r"/category/([a-z0-9-]+)/(\d+)", html))
-        if found:
-            return sorted(found.items(), key=lambda x: int(x[0]))
-    except requests.RequestException:
-        pass
-    return [(c, f"{BASE}/category/x/{c}") for c in FALLBACK_CATEGORIES]
+        links = {}
+        for a in BeautifulSoup(html, "html.parser").select("a[href]"):
+            href, name = a["href"], clean(a.get_text())
+            if href.startswith("/"):
+                href = BASE + href
+            if name and href.startswith(BASE + "/") and href != BASE + "/" and not skip.search(href):
+                links.setdefault(href, name)
+        for url, name in links.items():
+            time.sleep(0.5)
+            try:
+                page = request(s, "GET", url, tries=2, headers={"Referer": BASE + "/mapa-webu"}).text
+            except requests.RequestException:
+                continue
+            inp = BeautifulSoup(page, "html.parser").select_one('input[name="c"]')
+            if not inp or not inp.get("value", "").isdigit():
+                continue
+            cid = inp["value"]
+            top = bool(re.fullmatch(re.escape(BASE) + r"/category/[^/]+/\d+", url))
+            cats.setdefault(cid, {"id": cid, "name": name, "url": url, "top": top})
+    except requests.RequestException as e:
+        print(f"! mapa webu: {e}", file=sys.stderr)
+    if not any(c["top"] for c in cats.values()):
+        for cid in FALLBACK_CATEGORIES:
+            cats.setdefault(cid, {"id": cid, "name": "", "url": f"{BASE}/category/x/{cid}", "top": True})
+    # najprv hlavné kategórie (tie pokryjú všetky produkty), potom podkategórie
+    return sorted(cats.values(), key=lambda c: (not c["top"], int(c["id"])))
 
 
 def request(s: requests.Session, method: str, url: str, tries: int = 4, **kw) -> requests.Response:
@@ -206,10 +233,15 @@ def fetch_category(s: requests.Session, cat_id: str, cat_url: str) -> list[dict]
 def scrape() -> dict[str, dict]:
     s = new_session()
     products: dict[str, dict] = {}
-    for cat_id, cat_url in discover_categories(s):
-        request(s, "GET", cat_url, headers={"Referer": BASE + "/"})  # ako keby človek otvoril kategóriu
-        for p in fetch_category(s, cat_id, cat_url):
-            products.setdefault(p["url"], p)
+    cats = discover_categories(s)
+    print("kategórie: " + ", ".join(f"{c['name']} ({c['id']})" for c in cats))
+    for c in cats:
+        for p in fetch_category(s, c["id"], c["url"]):
+            q = products.setdefault(p["url"], {**p, "top": "", "categories": []})
+            if c["top"]:
+                q["top"] = q["top"] or c["name"]
+            elif c["name"] not in q["categories"]:
+                q["categories"].append(c["name"])
         time.sleep(1)
     print(f"produktov vo výpisoch: {len(products)}")
 
@@ -225,7 +257,7 @@ def scrape() -> dict[str, dict]:
                 variants = []
             if variants:
                 for v in variants:
-                    result[v["url"]] = v
+                    result[v["url"]] = {**v, "top": p["top"], "categories": p["categories"]}
                 continue
         p.pop("has_variants", None)
         result[url] = p
@@ -278,16 +310,42 @@ def diff(old: dict, new: dict) -> list[dict]:
 
 # ---------------------------------------------------------------- ukladanie
 
+def summarize(state: dict) -> dict:
+    items = list(state.values())
+    return {
+        "poloziek": len(items),
+        "skladom": sum(1 for p in items if p["qty"] or (p["qty"] is None and p["status"].lower().startswith("sklad"))),
+        "vypredane": sum(1 for p in items if p["qty"] == 0),
+        "ks_spolu": sum(p["qty"] or 0 for p in items),
+        "hodnota_kc": sum((p["qty"] or 0) * (p.get("price") or 0) for p in items),
+    }
+
+
+def read_csv(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f, delimiter=";"))
+
+
 def save(state: dict, changes: list[dict], now: str) -> None:
     DATA.mkdir(exist_ok=True)
     STATE_JSON.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
+    products = []
+    for p in sorted(state.values(), key=lambda x: x["name"].lower()):
+        products.append({
+            "nazov": p["name"], "stav": p["status"], "ks": p["qty"], "cena_kc": p.get("price"),
+            "hodnota_kc": (p["qty"] or 0) * (p.get("price") or 0) if p["qty"] is not None else None,
+            "kategoria": p.get("top", ""), "podkategorie": " | ".join(p.get("categories", [])),
+            "variant": "/variant/" in p["url"], "url": BASE + p["url"], "aktualizovane": now,
+        })
+    cols = ["nazov", "stav", "ks", "cena_kc", "hodnota_kc", "kategoria", "podkategorie", "url", "aktualizovane"]
     with STATE_CSV.open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["nazov", "stav", "ks", "cena_kc", "url", "aktualizovane"])
-        for p in sorted(state.values(), key=lambda x: x["name"].lower()):
-            w.writerow([p["name"], p["status"], "" if p["qty"] is None else p["qty"],
-                        p.get("price") or "", BASE + p["url"], now])
+        w.writerow(cols)
+        for r in products:
+            w.writerow(["" if r[c] is None else r[c] for c in cols])
 
     new_file = not CHANGES_CSV.exists()
     with CHANGES_CSV.open("a", newline="", encoding="utf-8-sig") as f:
@@ -296,6 +354,25 @@ def save(state: dict, changes: list[dict], now: str) -> None:
             w.writerow(["cas", "typ", "nazov", "pred", "po", "url"])
         for c in changes:
             w.writerow([now, c["typ"], c["nazov"], c["pred"], c["po"], c["url"]])
+
+    summary = {"cas": now, **summarize(state)}
+    new_file = not SUMMARY_CSV.exists()
+    with SUMMARY_CSV.open("a", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f, delimiter=";")
+        if new_file:
+            w.writerow(list(summary))
+        w.writerow(list(summary.values()))
+
+    def num(v):
+        return int(v) if str(v).lstrip("-").isdigit() else None
+
+    since = (datetime.now(TZ) - timedelta(days=OVERVIEW_DAYS)).strftime("%Y-%m-%d %H:%M")
+    zmeny = [{**c, "pred_ks": num(c["pred"]), "po_ks": num(c["po"])}
+             for c in read_csv(CHANGES_CSV) if c["cas"] >= since]
+    suhrn = [{k: (v if k == "cas" else num(v)) for k, v in r.items()} for r in read_csv(SUMMARY_CSV)]
+    OVERVIEW_JSON.write_text(json.dumps({
+        "aktualizovane": now, "produkty": products, "zmeny": zmeny, "suhrn": suhrn,
+    }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 # ---------------------------------------------------------------- upozornenia

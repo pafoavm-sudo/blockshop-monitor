@@ -13,8 +13,10 @@ Sleduje skladové zásoby **všetkých produktov** na [blockshop.cz](https://www
 
 | súbor | obsah |
 |---|---|
-| `stav.csv` | aktuálny stav všetkých položiek: názov, stav, ks, cena, odkaz. Otvoríš ho v Exceli. |
+| `stav.csv` | aktuálny stav všetkých položiek: názov, stav, ks, cena, hodnota, kategória, podkategórie, odkaz. Otvoríš ho v Exceli. |
 | `zmeny.csv` | história všetkých zmien: čas, typ, názov, pred → po |
+| `suhrn.csv` | jeden riadok za každý beh: počet položiek, skladom, vypredané, kusov spolu, hodnota zásob |
+| `prehlad.json` | podklad pre prehľad (dashboard): produkty, zmeny za posledných 60 dní, súhrn |
 | `stav.json` | interný stav na porovnanie s ďalším behom |
 
 Typy zmien: `znova_skladom`, `vypredane`, `pocet_ks`, `cena`, `novy`, `zmizol`, `stav`.
