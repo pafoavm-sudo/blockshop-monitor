@@ -23,9 +23,8 @@ Z poklesov v `pocet_ks` sa dá odhadnúť, koľko kusov sa predalo.
 ## Spustenie na GitHube (zadarmo, beží samo každú hodinu)
 
 1. Na GitHube si vytvor nový repozitár (môže byť súkromný) a nahraj doň všetky súbory z tohto priečinka. Priečinok `.github` musí ostať zachovaný.
-2. **Settings → Actions → General → Workflow permissions** prepni na *Read and write permissions*.
-3. Ak chceš upozornenia, nastav ich v **Settings → Secrets and variables → Actions → New repository secret** (pozri nižšie).
-4. Prvý beh spustíš ručne: **Actions → Blockshop monitor → Run workflow**. Ďalej to už beží každú hodinu samo.
+2. Ak chceš upozornenia, nastav ich v **Settings → Secrets and variables → Actions → New repository secret** (pozri nižšie).
+3. Prvý beh spustíš ručne: **Actions → Blockshop monitor → Run workflow**. Ďalej to už beží každú hodinu samo.
 
 Prvý beh si len uloží východiskový stav. Na Telegram pošle správu „monitor beží“ s počtom sledovaných položiek. Od druhého behu hlási zmeny.
 

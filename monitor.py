@@ -47,7 +47,7 @@ HEADERS = {
     "Accept-Language": "cs,sk;q=0.9",
 }
 
-QTY_RE = re.compile(r"\((\d+)\s*ks\)")
+QTY_RE = re.compile(r"\((\d+)\s*(?:ks|kus\w*)?\.?\s*\)")
 
 
 # ---------------------------------------------------------------- parsovanie
