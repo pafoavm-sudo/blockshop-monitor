@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 * * * *"   # každú hodinu (v 17. minúte, čas UTC)
   workflow_dispatch:        # tlačidlo „Run workflow" na ručné spustenie
+    inputs:
+      full:
+        description: "Prejsť hneď aj všetky podkategórie a najpredávanejšie (inak raz denne)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -15,7 +20,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -36,6 +41,7 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
           NOTIFY_QTY_CHANGES: ${{ vars.NOTIFY_QTY_CHANGES }}
+          FULL: ${{ inputs.full && '1' || '' }}
         run: python monitor.py
 
       - name: Uložiť dáta do repozitára

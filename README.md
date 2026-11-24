@@ -7,7 +7,7 @@ Sleduje skladové zásoby **všetkých produktov** na [blockshop.cz](https://www
 - Pre každú kategóriu (Mould King, Další stavebnice, Hračky, ~306 produktov) stačí **jedna požiadavka**. Ide na rovnaké rozhranie, ktoré e-shop používa pri tlačidle „Načíst více produktů“, a vráti stav aj počet kusov, napr. `Skladem-ihned k odeslání (3 ks)`.
 - Produkty s variantmi (napr. Botanical & Floral) skript otvorí zvlášť a uloží každý variant ako samostatnú položku.
 - Počty kusov e-shop ukazuje len v rámci relácie. Skript preto najprv otvorí úvodnú stránku a získa cookie `PHPSESSID`. Prihlásenie netreba.
-- Jeden beh trvá asi 30 sekúnd a pošle približne 20 požiadaviek.
+- Hodinový beh trvá asi minútu. Raz denne beh navyše prejde všetky podkategórie a stránky kategórií (zoznam najpredávanejších, poradie novosti). Parametre z detailov produktov sa dopĺňajú postupne, 60 za beh.
 
 ## Výstupy (priečinok `data/`)
 
@@ -17,6 +17,9 @@ Sleduje skladové zásoby **všetkých produktov** na [blockshop.cz](https://www
 | `zmeny.csv` | história všetkých zmien: čas, typ, názov, pred → po |
 | `suhrn.csv` | jeden riadok za každý beh: počet položiek, skladom, vypredané, kusov spolu, hodnota zásob |
 | `prehlad.json` | podklad pre prehľad (dashboard): produkty, zmeny za posledných 60 dní, súhrn |
+| `najpredavanejsie.csv` | raz denne: 5 „nejprodávanějších“ produktov, ktoré e-shop ukazuje v každej kategórii |
+| `detaily.json` | parametre z detailu produktu (číslo setu, počet dielov, vek, výrobca, cena bez DPH…), obnova po 14 dňoch |
+| `kategorie.json` | raz denne: kategórie, zaradenie produktov do podkategórií, poradie od najnovšieho |
 | `stav.json` | interný stav na porovnanie s ďalším behom |
 
 Typy zmien: `znova_skladom`, `vypredane`, `pocet_ks`, `cena`, `novy`, `zmizol`, `stav`.

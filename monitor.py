@@ -2,12 +2,17 @@
 """
 Sledovanie skladových zásob na blockshop.cz.
 
-Každé spustenie:
-  1. stiahne všetky produkty zo všetkých kategórií (jedna AJAX požiadavka na kategóriu),
+Každé spustenie (každú hodinu):
+  1. stiahne všetky produkty z hlavných kategórií (rovnaká AJAX požiadavka ako „Načíst více produktů"),
   2. pri produktoch s variantmi otvorí detail a načíta zásoby jednotlivých variantov,
-  3. porovná stav s minulým behom (data/stav.json),
-  4. každú zmenu zapíše do data/zmeny.csv a aktuálny stav do data/stav.csv,
-  5. voliteľne pošle upozornenie na Telegram a/alebo e-mail.
+  3. postupne dopĺňa parametre z detailu (číslo setu, počet dielov, vek, výrobca, cena bez DPH…),
+  4. porovná stav s minulým behom (data/stav.json) a každú zmenu zapíše do data/zmeny.csv,
+  5. uloží aktuálny stav (data/stav.csv), hodinový súhrn (data/suhrn.csv) a podklad pre prehľad (data/prehlad.json),
+  6. voliteľne pošle upozornenie na Telegram a/alebo e-mail.
+
+Raz denne navyše prejde všetky podkategórie (zaradenie produktov), uloží zoznam
+„nejprodávanější produkty" z každej kategórie (data/najpredavanejsie.csv) a poradie
+produktov od najnovšieho (data/kategorie.json). FULL=1 to vynúti hneď.
 
 Konfigurácia cez premenné prostredia (všetky sú voliteľné):
   TELEGRAM_TOKEN, TELEGRAM_CHAT_ID        – upozornenia na Telegram
@@ -136,53 +141,72 @@ def parse_variants_html(html: str, parent_name: str) -> list[dict]:
     return out
 
 
+# ---------------------------------------------------------------- parametre z detailu produktu
+
+PARAM_MAP = {  # názov v tabuľke parametrov -> pole v prehlad.json
+    "katalogové číslo": "cislo_setu",
+    "ean": "ean",
+    "výrobce": "vyrobca",
+    "cena bez dph": "cena_bez_dph",
+    "počet dílů": "pocet_dielov",
+    "počet figurek": "figurky",
+    "doporučený věk": "vek",
+    "r/c ovládání": "rc",
+    "hmotnost balení": "hmotnost_g",
+    "rozměr po sestavení": "rozmer",
+}
+
+
+def parse_detail_html(html: str) -> dict:
+    """Tabuľka parametrov a pôvodná cena z detailu produktu."""
+    soup = BeautifulSoup(html, "html.parser")
+    params: dict[str, str] = {}
+    for tr in soup.select("table tr"):
+        cells = tr.find_all(["td", "th"], recursive=False)
+        if len(cells) != 2:
+            continue
+        key, val = clean(cells[0].get_text()).rstrip(":").strip(), clean(cells[1].get_text())
+        if key and val and val != "Zobrazit" and len(key) < 60 and key not in params:
+            params[key] = val
+    out: dict = {"params": params}
+    for k, v in params.items():
+        field = PARAM_MAP.get(k.lower())
+        if not field:
+            continue
+        if field in ("pocet_dielov", "figurky", "hmotnost_g"):
+            m = re.search(r"\d[\d ]*", v)
+            out[field] = int(m.group(0).replace(" ", "")) if m else None
+        elif field == "cena_bez_dph":
+            m = re.search(r"(\d[\d ]*)(?:,(\d+))?", v)
+            out[field] = float(m.group(1).replace(" ", "") + "." + (m.group(2) or "0")) if m else None
+        else:
+            out[field] = v
+    std = soup.select_one(".product_detail_standard_price")
+    out["povodna_cena"] = parse_price(std.get_text()) if std and clean(std.get_text()) else None
+    return out
+
+
+def parse_bestsellers(html: str) -> list[dict]:
+    """Blok „nejprodávanější produkty" na stránke kategórie (poradie od 1)."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for i, card in enumerate(soup.select(".most-sold-products-in-cat"), 1):
+        a = card.select_one("a[href]")
+        if a:
+            out.append({"poradie": i, "url": a["href"], "nazov": card_name(card)})
+    return out
+
+
 # ---------------------------------------------------------------- sťahovanie
 
-def new_session() -> requests.Session:
-    s = requests.Session()
-    s.headers.update(HEADERS)
-    # Počty kusov e-shop ukazuje len v rámci relácie (cookie PHPSESSID),
-    # preto najprv navštívime úvodnú stránku.
-    request(s, "GET", BASE + "/")
-    print(f"relácia: {'PHPSESSID' in s.cookies}")
-    return s
-
-
-def discover_categories(s: requests.Session) -> list[dict]:
-    """Všetky kategórie a podkategórie z mapy webu: [{id, name, url, top}, ...].
-
-    Interné číslo kategórie je v stránke v skrytom poli <input name="c">.
-    """
-    skip = re.compile(r"/page/|/manufacturer/|mapa-webu|product_compare|clanky|kontakt|[#?]")
-    cats: dict[str, dict] = {}
-    try:
-        html = request(s, "GET", BASE + "/mapa-webu").text
-        links = {}
-        for a in BeautifulSoup(html, "html.parser").select("a[href]"):
-            href, name = a["href"], clean(a.get_text())
-            if href.startswith("/"):
-                href = BASE + href
-            if name and href.startswith(BASE + "/") and href != BASE + "/" and not skip.search(href):
-                links.setdefault(href, name)
-        for url, name in links.items():
-            time.sleep(0.5)
-            try:
-                page = request(s, "GET", url, tries=2, headers={"Referer": BASE + "/mapa-webu"}).text
-            except requests.RequestException:
-                continue
-            inp = BeautifulSoup(page, "html.parser").select_one('input[name="c"]')
-            if not inp or not inp.get("value", "").isdigit():
-                continue
-            cid = inp["value"]
-            top = bool(re.fullmatch(re.escape(BASE) + r"/category/[^/]+/\d+", url))
-            cats.setdefault(cid, {"id": cid, "name": name, "url": url, "top": top})
-    except requests.RequestException as e:
-        print(f"! mapa webu: {e}", file=sys.stderr)
-    if not any(c["top"] for c in cats.values()):
-        for cid in FALLBACK_CATEGORIES:
-            cats.setdefault(cid, {"id": cid, "name": "", "url": f"{BASE}/category/x/{cid}", "top": True})
-    # najprv hlavné kategórie (tie pokryjú všetky produkty), potom podkategórie
-    return sorted(cats.values(), key=lambda c: (not c["top"], int(c["id"])))
+SLEEP = 0.4
+PAGE_SIZE = 48
+DAILY_EVERY_H = 20        # ako často znova prejsť všetky kategórie, najpredávanejšie a poradie novosti
+DETAILS_PER_RUN = 60      # koľko detailov produktov načítať za jeden beh
+DETAILS_MAX_AGE_D = 14    # po koľkých dňoch parametre produktu obnoviť
+CATS_JSON = DATA / "kategorie.json"
+DETAILS_JSON = DATA / "detaily.json"
+BESTSELLERS_CSV = DATA / "najpredavanejsie.csv"
 
 
 def request(s: requests.Session, method: str, url: str, tries: int = 4, **kw) -> requests.Response:
@@ -199,11 +223,21 @@ def request(s: requests.Session, method: str, url: str, tries: int = 4, **kw) ->
     raise AssertionError
 
 
-PAGE_SIZE = 48
+def new_session() -> requests.Session:
+    s = requests.Session()
+    s.headers.update(HEADERS)
+    # Počty kusov e-shop ukazuje len v rámci relácie (cookie PHPSESSID),
+    # preto najprv navštívime úvodnú stránku.
+    request(s, "GET", BASE + "/")
+    print(f"relácia: {'PHPSESSID' in s.cookies}")
+    return s
 
 
-def fetch_category(s: requests.Session, cat_id: str, cat_url: str) -> list[dict]:
-    # Rovnaká požiadavka, akú posiela tlačidlo „Načíst více produktů".
+def fetch_category(s: requests.Session, cat_id: str, cat_url: str, order_by: str = "") -> list[dict]:
+    """Všetky produkty kategórie, v poradí, v akom ich e-shop vráti.
+
+    Rovnaká požiadavka, akú posiela tlačidlo „Načíst více produktů".
+    """
     headers = {
         "X-Requested-With": "XMLHttpRequest",
         "Origin": BASE,
@@ -215,7 +249,7 @@ def fetch_category(s: requests.Session, cat_id: str, cat_url: str) -> list[dict]
     for page in range(1, 60):
         data = {
             "p_price_from": 0, "p_price_to": 1_000_000, "p_price_filter": 0,
-            "p_price_currency": "", "order_by": "", "product_count": PAGE_SIZE,
+            "p_price_currency": "", "order_by": order_by, "product_count": PAGE_SIZE,
             "page": page, "display_type": "grid", "c": cat_id, "show_more_products_btn": 1,
         }
         r = request(s, "POST", BASE + "/ajax/get_category_products.php", data=data, headers=headers)
@@ -223,44 +257,149 @@ def fetch_category(s: requests.Session, cat_id: str, cat_url: str) -> list[dict]
         fresh = [p for p in items if p["url"] not in seen]
         for p in fresh:
             seen[p["url"]] = p
-        print(f"  kategória {cat_id}, strana {page}: {len(items)} kariet, {len(fresh)} nových")
         if not fresh:
             break
-        time.sleep(1)
+        time.sleep(SLEEP)
+    print(f"  kategória {cat_id}{' ' + order_by if order_by else ''}: {len(seen)} produktov")
     return list(seen.values())
 
 
-def scrape() -> dict[str, dict]:
+def load_json(path: Path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
+def daily_refresh(s: requests.Session, now: str) -> dict:
+    """Raz denne: zoznam kategórií, zaradenie produktov, najpredávanejšie a poradie novosti."""
+    skip = re.compile(r"/page/|/manufacturer/|mapa-webu|product_compare|clanky|kontakt|[#?]")
+    html = request(s, "GET", BASE + "/mapa-webu").text
+    links: dict[str, str] = {}
+    for a in BeautifulSoup(html, "html.parser").select("a[href]"):
+        href, name = a["href"], clean(a.get_text())
+        if href.startswith("/"):
+            href = BASE + href
+        if name and href.startswith(BASE + "/") and href != BASE + "/" and not skip.search(href):
+            links.setdefault(href, name)
+
+    cats: dict[str, dict] = {}
+    bestsellers: list[dict] = []
+    for url, name in links.items():
+        time.sleep(SLEEP)
+        try:
+            page = request(s, "GET", url, tries=2, headers={"Referer": BASE + "/mapa-webu"}).text
+        except requests.RequestException:
+            continue
+        inp = BeautifulSoup(page, "html.parser").select_one('input[name="c"]')
+        if not inp or not inp.get("value", "").isdigit() or inp["value"] in cats:
+            continue
+        cid = inp["value"]
+        top = bool(re.fullmatch(re.escape(BASE) + r"/category/[^/]+/\d+", url))
+        cats[cid] = {"id": cid, "name": name, "url": url, "top": top}
+        for b in parse_bestsellers(page):
+            bestsellers.append({"datum": now[:10], "kategoria": name, **b})
+    if not any(c["top"] for c in cats.values()):
+        raise RuntimeError("Na mape webu som nenašiel hlavné kategórie.")
+
+    product_cats: dict[str, list[str]] = {}
+    product_top: dict[str, str] = {}
+    novost: dict[str, int] = {}
+    covered: set[str] = set()
+    extra: list[str] = []
+    for c in sorted(cats.values(), key=lambda c: (not c["top"], int(c["id"]))):
+        items = fetch_category(s, c["id"], c["url"])
+        urls = [p["url"] for p in items]
+        if c["top"]:
+            covered.update(urls)
+            for u in urls:
+                product_top.setdefault(u, c["name"])
+            # poradie od najnovšieho (1 = naposledy pridaný do ponuky)
+            for i, p in enumerate(fetch_category(s, c["id"], c["url"], order_by="date_desc"), 1):
+                novost.setdefault(p["url"], i)
+        else:
+            for u in urls:
+                product_cats.setdefault(u, [])
+                if c["name"] not in product_cats[u]:
+                    product_cats[u].append(c["name"])
+            if any(u not in covered for u in urls):
+                extra.append(c["id"])
+                covered.update(urls)
+        time.sleep(SLEEP)
+
+    new_file = not BESTSELLERS_CSV.exists()
+    with BESTSELLERS_CSV.open("a", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f, delimiter=";")
+        if new_file:
+            w.writerow(["datum", "kategoria", "poradie", "nazov", "url"])
+        for b in bestsellers:
+            w.writerow([b["datum"], b["kategoria"], b["poradie"], b["nazov"], BASE + b["url"]])
+
+    cache = {"aktualizovane": now, "kategorie": list(cats.values()), "extra": extra,
+             "produkt_kategorie": product_cats, "produkt_hlavna": product_top, "novost": novost}
+    CATS_JSON.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"denná aktualizácia: {len(cats)} kategórií, {len(bestsellers)} najpredávanejších, "
+          f"poradie novosti pri {len(novost)} produktoch")
+    return cache
+
+
+def scrape(now: str) -> dict[str, dict]:
     s = new_session()
+    cache = load_json(CATS_JSON, {})
+    last = cache.get("aktualizovane", "")
+    due = (not last or os.getenv("FULL") == "1" or
+           datetime.now(TZ) - datetime.strptime(last, "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
+           > timedelta(hours=DAILY_EVERY_H))
+    if due:
+        try:
+            cache = daily_refresh(s, now)
+        except (requests.RequestException, RuntimeError) as e:
+            print(f"! denná aktualizácia zlyhala, použijem uloženú: {e}", file=sys.stderr)
+    cats = cache.get("kategorie") or [{"id": c, "name": "", "url": f"{BASE}/category/x/{c}", "top": True}
+                                      for c in FALLBACK_CATEGORIES]
+    hourly = [c for c in cats if c["top"] or c["id"] in cache.get("extra", [])]
+
     products: dict[str, dict] = {}
-    cats = discover_categories(s)
-    print("kategórie: " + ", ".join(f"{c['name']} ({c['id']})" for c in cats))
-    for c in cats:
+    for c in hourly:
         for p in fetch_category(s, c["id"], c["url"]):
-            q = products.setdefault(p["url"], {**p, "top": "", "categories": []})
-            if c["top"]:
-                q["top"] = q["top"] or c["name"]
-            elif c["name"] not in q["categories"]:
-                q["categories"].append(c["name"])
-        time.sleep(1)
+            products.setdefault(p["url"], p)
+        time.sleep(SLEEP)
     print(f"produktov vo výpisoch: {len(products)}")
 
+    details = load_json(DETAILS_JSON, {})
+    pc, ptop = cache.get("produkt_kategorie", {}), cache.get("produkt_hlavna", {})
     result: dict[str, dict] = {}
     for url, p in products.items():
-        if p["has_variants"]:
-            time.sleep(1)
+        p["top"], p["categories"], p["parent"] = ptop.get(url, ""), pc.get(url, []), url
+        if p.pop("has_variants", False):
+            time.sleep(SLEEP)
             try:
                 html = request(s, "GET", BASE + url).text
+                details[url] = {**parse_detail_html(html), "nacitane": now}
                 variants = parse_variants_html(html, p["name"])
             except requests.RequestException as e:
                 print(f"! detail {url}: {e}", file=sys.stderr)
                 variants = []
             if variants:
                 for v in variants:
-                    result[v["url"]] = {**v, "top": p["top"], "categories": p["categories"]}
+                    result[v["url"]] = {**v, "top": p["top"], "categories": p["categories"], "parent": url}
                 continue
-        p.pop("has_variants", None)
         result[url] = p
+
+    # parametre produktov dopĺňame postupne (najprv chýbajúce, potom najstaršie)
+    limit = datetime.now(TZ) - timedelta(days=DETAILS_MAX_AGE_D)
+    todo = sorted((u for u in products if u not in details or
+                   details[u].get("nacitane", "") < limit.strftime("%Y-%m-%d %H:%M")),
+                  key=lambda u: (u in details, details.get(u, {}).get("nacitane", "")))
+    for url in todo[:DETAILS_PER_RUN]:
+        time.sleep(SLEEP)
+        try:
+            details[url] = {**parse_detail_html(request(s, "GET", BASE + url, tries=2).text), "nacitane": now}
+        except requests.RequestException as e:
+            print(f"! detail {url}: {e}", file=sys.stderr)
+    DETAILS_JSON.write_text(json.dumps(details, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    print(f"parametre: {sum(1 for u in products if u in details)}/{len(products)} produktov, "
+          f"načítané teraz {min(len(todo), DETAILS_PER_RUN)}")
 
     in_stock = [p for p in result.values() if p["status"].lower().startswith("sklad")]
     with_qty = [p for p in in_stock if p["qty"] is not None]
@@ -331,16 +470,27 @@ def read_csv(path: Path) -> list[dict]:
 def save(state: dict, changes: list[dict], now: str) -> None:
     DATA.mkdir(exist_ok=True)
     STATE_JSON.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    details = load_json(DETAILS_JSON, {})
+    novost = load_json(CATS_JSON, {}).get("novost", {})
 
     products = []
     for p in sorted(state.values(), key=lambda x: x["name"].lower()):
+        d = details.get(p.get("parent") or p["url"], {})
         products.append({
             "nazov": p["name"], "stav": p["status"], "ks": p["qty"], "cena_kc": p.get("price"),
             "hodnota_kc": (p["qty"] or 0) * (p.get("price") or 0) if p["qty"] is not None else None,
             "kategoria": p.get("top", ""), "podkategorie": " | ".join(p.get("categories", [])),
-            "variant": "/variant/" in p["url"], "url": BASE + p["url"], "aktualizovane": now,
+            "variant": "/variant/" in p["url"], "url": BASE + p["url"],
+            "produkt_url": BASE + (p.get("parent") or p["url"]),
+            "prvy_vyskyt": p.get("first_seen", ""),
+            "poradie_novosti": novost.get(p.get("parent") or p["url"]),
+            **{f: d.get(f) for f in ("cislo_setu", "vyrobca", "pocet_dielov", "figurky", "vek", "rc",
+                                     "cena_bez_dph", "povodna_cena", "hmotnost_g", "rozmer", "ean")},
+            "aktualizovane": now,
         })
-    cols = ["nazov", "stav", "ks", "cena_kc", "hodnota_kc", "kategoria", "podkategorie", "url", "aktualizovane"]
+    cols = ["nazov", "stav", "ks", "cena_kc", "hodnota_kc", "kategoria", "podkategorie", "cislo_setu",
+            "vyrobca", "pocet_dielov", "vek", "rc", "cena_bez_dph", "povodna_cena", "poradie_novosti",
+            "prvy_vyskyt", "url", "aktualizovane"]
     with STATE_CSV.open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f, delimiter=";")
         w.writerow(cols)
@@ -370,8 +520,10 @@ def save(state: dict, changes: list[dict], now: str) -> None:
     zmeny = [{**c, "pred_ks": num(c["pred"]), "po_ks": num(c["po"])}
              for c in read_csv(CHANGES_CSV) if c["cas"] >= since]
     suhrn = [{k: (v if k == "cas" else num(v)) for k, v in r.items()} for r in read_csv(SUMMARY_CSV)]
+    top = [{**b, "poradie": num(b["poradie"])} for b in read_csv(BESTSELLERS_CSV) if b["datum"] >= since[:10]]
     OVERVIEW_JSON.write_text(json.dumps({
         "aktualizovane": now, "produkty": products, "zmeny": zmeny, "suhrn": suhrn,
+        "najpredavanejsie": top,
     }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
@@ -438,9 +590,12 @@ def send_email(text: str) -> None:
 
 def main() -> int:
     now = datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
-    old = json.loads(STATE_JSON.read_text(encoding="utf-8")) if STATE_JSON.exists() else {}
-    new = scrape()
+    old = load_json(STATE_JSON, {})
+    new = scrape(now)
     first_run = not old
+    for url, p in new.items():
+        # dátum prvého výskytu; "" = produkt bol v ponuke už pri spustení sledovania
+        p["first_seen"] = old[url].get("first_seen", "") if url in old else ("" if first_run else now)
     changes = [] if first_run else diff(old, new)
     save(new, changes, now)
 
