@@ -154,6 +154,9 @@ PARAM_MAP = {  # názov v tabuľke parametrov -> pole v prehlad.json
     "r/c ovládání": "rc",
     "hmotnost balení": "hmotnost_g",
     "rozměr po sestavení": "rozmer",
+    "běžná cena": "bezna_cena",
+    "obtížnost sestavení": "obtiaznost",
+    "měřítko": "mierka",
 }
 
 
@@ -176,6 +179,8 @@ def parse_detail_html(html: str) -> dict:
         if field in ("pocet_dielov", "figurky", "hmotnost_g"):
             m = re.search(r"\d[\d ]*", v)
             out[field] = int(m.group(0).replace(" ", "")) if m else None
+        elif field == "bezna_cena":
+            out[field] = parse_price(v if "Kč" in v else v + " Kč")
         elif field == "cena_bez_dph":
             m = re.search(r"(\d[\d ]*)(?:,(\d+))?", v)
             out[field] = float(m.group(1).replace(" ", "") + "." + (m.group(2) or "0")) if m else None
@@ -485,7 +490,8 @@ def save(state: dict, changes: list[dict], now: str) -> None:
             "prvy_vyskyt": p.get("first_seen", ""),
             "poradie_novosti": novost.get(p.get("parent") or p["url"]),
             **{f: d.get(f) for f in ("cislo_setu", "vyrobca", "pocet_dielov", "figurky", "vek", "rc",
-                                     "cena_bez_dph", "povodna_cena", "hmotnost_g", "rozmer", "ean")},
+                                     "cena_bez_dph", "povodna_cena", "bezna_cena", "obtiaznost", "mierka",
+                                     "hmotnost_g", "rozmer", "ean")},
             "aktualizovane": now,
         })
     cols = ["nazov", "stav", "ks", "cena_kc", "hodnota_kc", "kategoria", "podkategorie", "cislo_setu",

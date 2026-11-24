@@ -42,7 +42,7 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           NOTIFY_QTY_CHANGES: ${{ vars.NOTIFY_QTY_CHANGES }}
           FULL: ${{ inputs.full && '1' || '' }}
-        run: python monitor.py
+        run: python -u monitor.py
 
       - name: Uložiť dáta do repozitára
         run: |
