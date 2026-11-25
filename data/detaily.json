@@ -1,7 +1,7 @@
 {
  "/-botanical--and-amp--floral---mould-king": {
   "cena_bez_dph": 387.21,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "obtiaznost": "3/5 = stavebnice zvládám",
   "params": {
    "Doporučený věk": "8 rok",
@@ -82,6 +82,14 @@
   "rozmer": "47,5 x 21, 3 x 13 cm",
   "vek": "14 rok",
   "vyrobca": "Mould King"
+ },
+ "/alkalicka-knoflikova-baterie-gp-a7f-2c5--lr44-": {
+  "cena_bez_dph": 13.43,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "cena bez DPH": "13,43 Kč"
+  },
+  "povodna_cena": null
  },
  "/americky-stredni-tank-m4-sherman-mould-king-20024---military": {
   "cena_bez_dph": 961.67,
@@ -265,6 +273,33 @@
   "rc": "Ne",
   "rozmer": "12 x 32 x 8,5 cm",
   "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/automobil-veteran-50t": {
+  "cena_bez_dph": 1989.63,
+  "cislo_setu": "MK-13080S",
+  "ean": "6972316260802",
+  "hmotnost_g": 4010,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316260802",
+   "Hmotnost balení": "4010 g",
+   "Materiál": "Plast",
+   "Počet dílů": "3564",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "62 x 38 x 15 cm",
+   "Rozměr po sestavení": "64 x 20,5 x 17,5 cm",
+   "cena bez DPH": "1 989,63 Kč",
+   "katalogové číslo": "MK-13080S",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 3564,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "64 x 20,5 x 17,5 cm",
+  "vek": "14 rok",
   "vyrobca": "Mould King"
  },
  "/automobil-vintage-k-500-mould-king-10003---creative-idea": {
@@ -457,6 +492,38 @@
   "vek": "6 rok",
   "vyrobca": "CADA"
  },
+ "/cestovni-motocykl-gl-1800-gold-wing-mould-king---23001": {
+  "cena_bez_dph": 839.89,
+  "cislo_setu": "MK-23001",
+  "ean": "6972316263513",
+  "figurky": 0,
+  "hmotnost_g": 1655,
+  "mierka": "1:6",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316263513",
+   "Hmotnost balení": "1655 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Měřítko": "1:6",
+   "Počet dílů": "1328",
+   "Počet figurek": "0 ks",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "50 x 35 x 7 cm",
+   "Rozměr po sestavení": "41 x 16 x 25 cm",
+   "cena bez DPH": "839,89 Kč",
+   "katalogové číslo": "MK-23001",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1328,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "41 x 16 x 25 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
  "/chalupa-v-lese-mould-king-16053---novatown": {
   "cena_bez_dph": 2040.68,
   "cislo_setu": "MK-16053",
@@ -563,11 +630,11 @@
   "vyrobca": "Mould King"
  },
  "/extremne-silny-hydraulicky-jerab-lieboherr-ltm-11200-mould-king-17008---models": {
-  "cena_bez_dph": 8249.8,
+  "cena_bez_dph": 8745.41,
   "ean": "6972316267085",
   "figurky": 0,
   "hmotnost_g": 13675,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "14 rok",
    "EAN": "6972316267085",
@@ -581,8 +648,8 @@
    "Rozměr krabice": "59 x 42 x 26,5 cm",
    "Rozměr po sestavení": "121 X 50,7 X 32,8 cm",
    "Výrobek obsahuje baterii": "Vestavěná baterie v battery boxu",
-   "cena bez DPH": "8 249,80 Kč",
-   "cena celkem (+ AF + RP)": "9 998 Kč",
+   "cena bez DPH": "8 745,41 Kč",
+   "cena celkem (+ AF + RP)": "10 598 Kč",
    "výrobce": "Mould King",
    "záruka": "24 měsíců (6 měsíců na baterii)"
   },
@@ -810,7 +877,7 @@
  "/kvetina-flower-world-mould-king": {
   "cena_bez_dph": 82.86,
   "hmotnost_g": 130,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "130 g",
@@ -824,6 +891,32 @@
   },
   "povodna_cena": null,
   "rc": "Ne",
+  "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/lehka-utocna-puska-qbz-95-mould-king--14005---military": {
+  "cena_bez_dph": 696.38,
+  "cislo_setu": "MK-14005",
+  "ean": "6972316265555",
+  "mierka": "1:1",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "8 rok",
+   "EAN": "6972316265555",
+   "Měřítko": "1:1",
+   "Počet dílů": "787",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "56 x 7,2 x 31 cm",
+   "Rozměr po sestavení": "75,5 x 4 x 27 cm",
+   "cena bez DPH": "696,38 Kč",
+   "katalogové číslo": "MK-14005",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 787,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "75,5 x 4 x 27 cm",
   "vek": "8 rok",
   "vyrobca": "Mould King"
  },
@@ -1001,10 +1094,18 @@
   "vek": "12 rok",
   "vyrobca": "Meiji"
  },
+ "/mikrotuzkova-baterie-gp-super-alcaline-lr03--aaa----gp24a": {
+  "cena_bez_dph": 9.87,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "cena bez DPH": "9,87 Kč"
+  },
+  "povodna_cena": null
+ },
  "/morsky-konik-mould-king-10100---podmorsky-svet": {
   "cena_bez_dph": 457.79,
   "hmotnost_g": 870,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "870 g",
@@ -1018,6 +1119,38 @@
   },
   "povodna_cena": null,
   "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/mostni-tank-r/c-mould-king-20002---military": {
+  "cena_bez_dph": 3430.75,
+  "cislo_setu": "MK - 20002",
+  "ean": "6972316268525",
+  "hmotnost_g": 5755,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Baterie dálkového ovládání": "2x AAA",
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316268525",
+   "Hmotnost balení": "5755 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Počet dílů": "2388",
+   "R/C ovládání": "Ano",
+   "RP": "16 Kč",
+   "Rozměr krabice": "44 x 33 x 15,5 cm",
+   "Rozměr po sestavení": "64 x 22,2 x 24 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie ve smart modulu",
+   "cena bez DPH": "3 430,75 Kč",
+   "cena celkem (+ AF + RP)": "4 167 Kč",
+   "katalogové číslo": "MK - 20002",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 2388,
+  "povodna_cena": null,
+  "rc": "Ano",
+  "rozmer": "64 x 22,2 x 24 cm",
+  "vek": "14 rok",
   "vyrobca": "Mould King"
  },
  "/mould-king-10088-automobilovy-motor-v8": {
@@ -1667,6 +1800,21 @@
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
+ "/mould-king-17093-pasovy-traktor-rc": {
+  "cena_bez_dph": 1260.65,
+  "cislo_setu": "MK-17093",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "RP": "6 Kč",
+   "cena bez DPH": "1 260,65 Kč",
+   "cena celkem (+ AF + RP)": "1 531 Kč",
+   "katalogové číslo": "MK-17093",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "povodna_cena": null,
+  "vyrobca": "Mould King"
+ },
  "/mould-king-19015s-rc-nakladni-tahac-fh16": {
   "cena_bez_dph": 4871.53,
   "cislo_setu": "MK-19015",
@@ -1990,6 +2138,33 @@
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
+ "/nemecka-utocna-puska-mauser-98k-mould-king--14002---military": {
+  "cena_bez_dph": 866.58,
+  "cislo_setu": "MK-14002S",
+  "ean": "6972316265524",
+  "hmotnost_g": 1495,
+  "mierka": "1:1",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316265524",
+   "Hmotnost balení": "1495 g",
+   "Materiál": "Plast",
+   "Měřítko": "1:1",
+   "Počet dílů": "1025",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "34,5 x 24 x 11 cm",
+   "cena bez DPH": "866,58 Kč",
+   "katalogové číslo": "MK-14002S",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1025,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
  "/nemecky-tank-leopard-2-mould-king-20020---military": {
   "cena_bez_dph": 1107.68,
   "cislo_setu": "20020",
@@ -2023,6 +2198,71 @@
   "rc": "Ano",
   "rozmer": "35,4 x 14,3 x 10,1 cm",
   "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/nemecky-tezky-tank-tiger-i-r/c-mould-king-20014---military": {
+  "cena_bez_dph": 1071.55,
+  "cislo_setu": "MK-20014",
+  "ean": "6972316268648",
+  "hmotnost_g": 1100,
+  "mierka": "1:35",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Baterie dálkového ovládání": "2x AAA",
+   "Doporučený věk": "8 rok",
+   "EAN": "6972316268648",
+   "Hmotnost balení": "1100 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Měřítko": "1:35",
+   "Počet dílů": "800",
+   "R/C ovládání": "Ano",
+   "RP": "6 Kč",
+   "Rozměr krabice": "30,5 x 22,5 x 9,5 cm",
+   "Rozměr po sestavení": "24,4 x 13 x 11 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie ve smart modulu",
+   "Zvuky": "Ano",
+   "cena bez DPH": "1 071,55 Kč",
+   "cena celkem (+ AF + RP)": "1 303 Kč",
+   "katalogové číslo": "MK-20014",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 800,
+  "povodna_cena": null,
+  "rc": "Ano",
+  "rozmer": "24,4 x 13 x 11 cm",
+  "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/odstrelovaci-puska-awm-mould-king--14010---military": {
+  "cena_bez_dph": 1640.25,
+  "cislo_setu": "MK-14010S",
+  "ean": "6972316265609",
+  "hmotnost_g": 2200,
+  "mierka": "1:1",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316265609",
+   "Hmotnost balení": "2200 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Měřítko": "1:1",
+   "Počet dílů": "1628",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "34,5 x 24 x 11 cm",
+   "Rozměr po sestavení": "118,5 x 27 cm",
+   "cena bez DPH": "1 640,25 Kč",
+   "katalogové číslo": "MK-14010S",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1628,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "118,5 x 27 cm",
+  "vek": "14 rok",
   "vyrobca": "Mould King"
  },
  "/odtahovy-vuz-mould-king-17011---models": {
@@ -2143,6 +2383,36 @@
   "povodna_cena": null,
   "rc": "Ano",
   "rozmer": "188 x 37 x 173 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
+ "/piratska-lod-pomsta-mould-king-13109---models": {
+  "cena_bez_dph": 1961.74,
+  "cislo_setu": "MK-13109",
+  "ean": "6972316261090",
+  "figurky": 0,
+  "hmotnost_g": 3510,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316261090",
+   "Hmotnost balení": "3510 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast / Textil",
+   "Počet dílů": "3139",
+   "Počet figurek": "0 ks",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "44 x 32 x 14 cm",
+   "Rozměr po sestavení": "81,7 x 24,9 x 61,5 cm",
+   "cena bez DPH": "1 961,74 Kč",
+   "katalogové číslo": "MK-13109",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 3139,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "81,7 x 24,9 x 61,5 cm",
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
@@ -2391,6 +2661,36 @@
   "vek": "12 rok",
   "vyrobca": "Meiji"
  },
+ "/product/dalsi-stavebnice/mechanicka-pirana-mj---13092/2230": {
+  "cena_bez_dph": 562.2,
+  "cislo_setu": "MJ-13092",
+  "ean": "6922107101807",
+  "hmotnost_g": 1200,
+  "nacitane": "2026-11-25 12:43",
+  "obtiaznost": "3/5 = stavebnice zvládám",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6922107101807",
+   "Hmotnost balení": "1200 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "ABS",
+   "Obtížnost sestavení": "3/5 = stavebnice zvládám",
+   "Počet dílů": "1085",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "35 x 29 x 15 cm",
+   "Rozměr po sestavení": "32 x 25,5 x 11,5 cm",
+   "cena bez DPH": "562,20 Kč",
+   "katalogové číslo": "MJ-13092",
+   "výrobce": "Meiji",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1085,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "32 x 25,5 x 11,5 cm",
+  "vek": "14 rok",
+  "vyrobca": "Meiji"
+ },
  "/product/dalsi-stavebnice/mix-kostek-1-kg-bs-1000/2129": {
   "cena_bez_dph": 567.49,
   "cislo_setu": "BS-1000",
@@ -2512,6 +2812,36 @@
   "vek": "14 rok",
   "vyrobca": "XINZHUAN"
  },
+ "/product/dalsi-stavebnice/ukrajinsky-dopravni-letoun-an-225-mrija-/2049": {
+  "cena_bez_dph": 3279.34,
+  "cislo_setu": "JI-57014",
+  "ean": "6940531709789",
+  "figurky": 0,
+  "hmotnost_g": 7135,
+  "mierka": "1:84",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6940531709789",
+   "Hmotnost balení": "7135 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "ABS",
+   "Měřítko": "1:84",
+   "Počet dílů": "5350",
+   "Počet figurek": "0 ks",
+   "Rozměr krabice": "65 x 52 x 18 cm",
+   "Rozměr po sestavení": "112 x 99 x 43 cm",
+   "cena bez DPH": "3 279,34 Kč",
+   "katalogové číslo": "JI-57014",
+   "výrobce": "Shantou Jiexing Toy Industry Co., Ltd.",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 5350,
+  "povodna_cena": null,
+  "rozmer": "112 x 99 x 43 cm",
+  "vek": "14 rok",
+  "vyrobca": "Shantou Jiexing Toy Industry Co., Ltd."
+ },
  "/product/dalsi-stavebnice/zavodni-automobil-audi-quattro-s1-sport-/2186": {
   "cena_bez_dph": 3783.5,
   "cislo_setu": "YC-23043",
@@ -2579,6 +2909,213 @@
   "rozmer": "50 x 22,8 x 14 cm",
   "vek": "14 rok",
   "vyrobca": "Bole Brick"
+ },
+ "/product/hracky-pro-holky-a-kluky/cestovni-magneticke-bingo---cayro--772-/2194": {
+  "cena_bez_dph": 330.09,
+  "cislo_setu": "772",
+  "ean": "8422878707720",
+  "hmotnost_g": 270,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "4 rok",
+   "EAN": "8422878707720",
+   "Hmotnost balení": "270 g",
+   "Materiál": "kov",
+   "Rozměr krabice": "19 x 19 x 3,5 cm",
+   "cena bez DPH": "330,09 Kč",
+   "katalogové číslo": "772"
+  },
+  "povodna_cena": null,
+  "vek": "4 rok"
+ },
+ "/product/hracky-pro-holky-a-kluky/click-clack-cube-___-magneticke-kostky-_/2197": {
+  "cena_bez_dph": 409.93,
+  "cislo_setu": "7060",
+  "ean": "8422878770601",
+  "hmotnost_g": 205,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "6 rok",
+   "EAN": "8422878770601",
+   "Hmotnost balení": "205 g",
+   "Materiál": "plast",
+   "Rozměr krabice": "13,7 x 11 x 4,5 cm",
+   "cena bez DPH": "409,93 Kč",
+   "katalogové číslo": "7060"
+  },
+  "povodna_cena": null,
+  "vek": "6 rok"
+ },
+ "/product/hracky-pro-holky-a-kluky/domino--cayro--247-/2196": {
+  "cena_bez_dph": 396.27,
+  "cislo_setu": "247",
+  "ean": "8422878702473",
+  "hmotnost_g": 925,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "6 rok",
+   "EAN": "8422878702473",
+   "Hmotnost balení": "925 g",
+   "Rozměr krabice": "19,5 x 12 x 4,8 cm",
+   "cena bez DPH": "396,27 Kč",
+   "katalogové číslo": "247"
+  },
+  "povodna_cena": null,
+  "vek": "6 rok"
+ },
+ "/product/hracky-pro-holky-a-kluky/drevene-pexeso---cayro--848/2192": {
+  "cena_bez_dph": 247.36,
+  "cislo_setu": "848",
+  "ean": "8422878808489",
+  "hmotnost_g": 245,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "2 rok",
+   "EAN": "8422878808489",
+   "Hmotnost balení": "245 g",
+   "Materiál": "dřevo",
+   "Rozměr krabice": "18,2 x 13,8 x 4,2 cm",
+   "cena bez DPH": "247,36 Kč",
+   "katalogové číslo": "848"
+  },
+  "povodna_cena": null,
+  "vek": "2 rok"
+ },
+ "/product/hracky-pro-holky-a-kluky/drevene-sudoku---cayro--110/2193": {
+  "cena_bez_dph": 371.44,
+  "cislo_setu": "110",
+  "ean": "8422878701100",
+  "hmotnost_g": 445,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "6 rok",
+   "EAN": "8422878701100",
+   "Hmotnost balení": "445 g",
+   "Materiál": "dřevo",
+   "Rozměr krabice": "19,3 x 12,2 x 5,3 cm",
+   "cena bez DPH": "371,44 Kč",
+   "katalogové číslo": "110"
+  },
+  "povodna_cena": null,
+  "vek": "6 rok"
+ },
+ "/product/hracky-pro-holky-a-kluky/magneticka-hra--moda---cayro-773/2195": {
+  "cena_bez_dph": 330.09,
+  "cislo_setu": "773",
+  "ean": "8422878707737",
+  "hmotnost_g": 310,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "4 rok",
+   "EAN": "8422878707737",
+   "Hmotnost balení": "310 g",
+   "Materiál": "kov",
+   "Rozměr krabice": "19 x 19 x 3,5 cm",
+   "cena bez DPH": "330,09 Kč",
+   "katalogové číslo": "773"
+  },
+  "povodna_cena": null,
+  "vek": "4 rok"
+ },
+ "/product/spongebob-squarepants/patrikuv-dum-kamen-ab-0089---spongebob-s/2261": {
+  "cena_bez_dph": 2590.12,
+  "cislo_setu": "AB-0089",
+  "ean": "6975181822076",
+  "figurky": 4,
+  "hmotnost_g": 3080,
+  "nacitane": "2026-11-25 12:43",
+  "obtiaznost": "4/5 = náročná stavebnice",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6975181822076",
+   "Hmotnost balení": "3080 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "ABS",
+   "Obtížnost sestavení": "4/5 = náročná stavebnice",
+   "Počet dílů": "1300",
+   "Počet figurek": "4 ks",
+   "RP": "16 Kč",
+   "Rozměr krabice": "48 x 38,5 x 15 cm",
+   "Rozměr po sestavení": "36,5 x 25,3 x 18,6 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie",
+   "Zvuky": "Ne",
+   "cena bez DPH": "2 590,12 Kč",
+   "cena celkem (+ AF + RP)": "3 150 Kč",
+   "katalogové číslo": "AB-0089",
+   "výrobce": "Area X",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1300,
+  "povodna_cena": null,
+  "rozmer": "36,5 x 25,3 x 18,6 cm",
+  "vek": "14 rok",
+  "vyrobca": "Area X"
+ },
+ "/product/spongebob-squarepants/sepiakuv-dum-moai-ab-0078---spongebob-sq/2247": {
+  "cena_bez_dph": 2357.82,
+  "cislo_setu": "AB-0078",
+  "ean": "6975181821536",
+  "figurky": 1,
+  "hmotnost_g": 3170,
+  "nacitane": "2026-11-25 12:43",
+  "obtiaznost": "3/5 = stavebnice zvládám",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6975181821536",
+   "Hmotnost balení": "3170 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "ABS",
+   "Obtížnost sestavení": "3/5 = stavebnice zvládám",
+   "Počet dílů": "1655",
+   "Počet figurek": "1 ks",
+   "Rozměr krabice": "47,5 x 38,5 x 15 cm",
+   "Rozměr po sestavení": "27 x 22 x 32,5 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie",
+   "Zvuky": "Ne",
+   "cena bez DPH": "2 357,82 Kč",
+   "katalogové číslo": "AB-0078",
+   "výrobce": "Area X",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1655,
+  "povodna_cena": null,
+  "rozmer": "27 x 22 x 32,5 cm",
+  "vek": "14 rok",
+  "vyrobca": "Area X"
+ },
+ "/product/spongebob-squarepants/spongebobuv-dum-ananas-ab-0032---spongeb/2257": {
+  "cena_bez_dph": 3534.08,
+  "cislo_setu": "AB-0032",
+  "ean": "6975181821079",
+  "figurky": 6,
+  "hmotnost_g": 4325,
+  "nacitane": "2026-11-25 12:43",
+  "obtiaznost": "4/5 = náročná stavebnice",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6975181821079",
+   "Hmotnost balení": "4325 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "ABS",
+   "Obtížnost sestavení": "4/5 = náročná stavebnice",
+   "Počet dílů": "2313",
+   "Počet figurek": "6 ks",
+   "RP": "16 Kč",
+   "Rozměr krabice": "50,5 x 35,5 x 18 cm",
+   "Rozměr po sestavení": "40 x 33,5 x 36 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie",
+   "Zvuky": "Ne",
+   "cena bez DPH": "3 534,08 Kč",
+   "cena celkem (+ AF + RP)": "4 292 Kč",
+   "katalogové číslo": "AB-0032",
+   "výrobce": "Area X",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 2313,
+  "povodna_cena": null,
+  "rozmer": "40 x 33,5 x 36 cm",
+  "vek": "14 rok",
+  "vyrobca": "Area X"
  },
  "/product/stavebnice-mould-king/-automobil-gto-the-goat-mould-king-10199/2173": {
   "cena_bez_dph": 899.66,
@@ -3002,7 +3539,7 @@
   "cena_bez_dph": 4113.87,
   "figurky": 0,
   "hmotnost_g": 4600,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Baterie dálkového ovládání": "2x AAA",
    "Doporučený věk": "14 rok",
@@ -3524,6 +4061,38 @@
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
+ "/product/stavebnice-mould-king/botanicka-zahrada---sklenik-mould-king-1/1955": {
+  "cena_bez_dph": 1234.22,
+  "cislo_setu": "MK-16019",
+  "ean": "6972316266699",
+  "figurky": 0,
+  "hmotnost_g": 2105,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "8 rok",
+   "EAN": "6972316266699",
+   "Hmotnost balení": "2105 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Počet dílů": "2147",
+   "Počet figurek": "0 ks",
+   "R/C ovládání": "Ne",
+   "RP": "6 Kč",
+   "Rozměr krabice": "41,5 x 29,5 x 9,5 cm",
+   "Rozměr po sestavení": "25,6 x 25,6 x 21 cm",
+   "cena bez DPH": "1 234,22 Kč",
+   "cena celkem (+ AF + RP)": "1 499 Kč",
+   "katalogové číslo": "MK-16019",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 2147,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "25,6 x 25,6 x 21 cm",
+  "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
  "/product/stavebnice-mould-king/buggy-motor-mould-king-m-0007---prisluse/2144": {
   "cena_bez_dph": 168.98,
   "cislo_setu": "M-0007",
@@ -3546,6 +4115,32 @@
   },
   "povodna_cena": null,
   "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/product/stavebnice-mould-king/buldozer-r_c-mould-king-model-13122s---t/129": {
+  "cena_bez_dph": 2127.36,
+  "cislo_setu": "MK-13122S",
+  "ean": "6972316261229",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Baterie dálkového ovládání": "2x AAA",
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316261229",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "ABS",
+   "Počet dílů": "1582",
+   "R/C ovládání": "Ano",
+   "RP": "4 Kč",
+   "cena bez DPH": "2 127,36 Kč",
+   "cena celkem (+ AF + RP)": "2 578 Kč",
+   "katalogové číslo": "MK-13122S",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1582,
+  "povodna_cena": null,
+  "rc": "Ano",
+  "vek": "14 rok",
   "vyrobca": "Mould King"
  },
  "/product/stavebnice-mould-king/dulni-bagr-r_c-mould-king-17071---models/2227": {
@@ -3579,6 +4174,36 @@
   "povodna_cena": null,
   "rc": "Ano",
   "rozmer": "67 x 40 x 30,4 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
+ "/product/stavebnice-mould-king/dvouhlavnova-brokovnice-mould-king-14016/131": {
+  "cena_bez_dph": 863.95,
+  "cislo_setu": "MK-14016S",
+  "ean": "6972316265661",
+  "hmotnost_g": 1690,
+  "mierka": "1:1",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316265661",
+   "Hmotnost balení": "1690 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Měřítko": "1:1",
+   "Počet dílů": "1015",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "56 x 31 x 7 cm",
+   "Rozměr po sestavení": "94,7 x 10,8 x 16,1 cm",
+   "cena bez DPH": "863,95 Kč",
+   "katalogové číslo": "MK-14016S",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1015,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "94,7 x 10,8 x 16,1 cm",
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
@@ -3620,7 +4245,7 @@
  "/product/stavebnice-mould-king/fantasticka-priroda---hmyz-mould-king/2150": {
   "cena_bez_dph": 238.81,
   "hmotnost_g": 880,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "880 g",
@@ -3638,7 +4263,7 @@
  "/product/stavebnice-mould-king/fantasticka-priroda---podmorsky-svet-mou/2149": {
   "cena_bez_dph": 272.25,
   "hmotnost_g": 280,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "280 g",
@@ -4057,6 +4682,35 @@
   "povodna_cena": null,
   "rc": "Ano",
   "rozmer": "37,3 x 28,1 x 17,9 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
+ "/product/stavebnice-mould-king/kolesove-rypadlo-r_c-mould-king-17006---/1959": {
+  "cena_bez_dph": 3912.9,
+  "cislo_setu": "MK-17006",
+  "ean": "6972316267061",
+  "hmotnost_g": 6835,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316267061",
+   "Hmotnost balení": "6835 g",
+   "Počet dílů": "4588",
+   "R/C ovládání": "Ano",
+   "RP": "4 Kč",
+   "Rozměr krabice": "53 x 43 x 15,5 cm",
+   "Rozměr po sestavení": "118,7 x 38,5 x 76,8 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie",
+   "cena bez DPH": "3 912,90 Kč",
+   "cena celkem (+ AF + RP)": "4 739 Kč",
+   "katalogové číslo": "MK-17006",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 4588,
+  "povodna_cena": null,
+  "rc": "Ano",
+  "rozmer": "118,7 x 38,5 x 76,8 cm",
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
@@ -4596,6 +5250,40 @@
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
+ "/product/stavebnice-mould-king/models/terenni-automobil-hunting-buggy-4x4-r_c-/133": {
+  "cena_bez_dph": 2372.21,
+  "cislo_setu": "MK-18002S",
+  "ean": "6972316280022",
+  "hmotnost_g": 2970,
+  "mierka": "1:8",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Baterie dálkového ovládání": "2x AAA",
+   "Doporučený věk": "8 rok",
+   "EAN": "6972316280022",
+   "Hmotnost balení": "2970 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Měřítko": "1:8",
+   "Počet dílů": "1879",
+   "R/C ovládání": "Ano",
+   "RP": "4 Kč",
+   "Rozměr krabice": "52 x 40 x 9 cm",
+   "Rozměr po sestavení": "43 x 28 x 19 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie v battery boxu",
+   "cena bez DPH": "2 372,21 Kč",
+   "cena celkem (+ AF + RP)": "2 874 Kč",
+   "katalogové číslo": "MK-18002S",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1879,
+  "povodna_cena": null,
+  "rc": "Ano",
+  "rozmer": "43 x 28 x 19 cm",
+  "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
  "/product/stavebnice-mould-king/moderni-dum-s-barem-islet-mould-king-160/2171": {
   "cena_bez_dph": 2505.34,
   "cislo_setu": "MK-16042",
@@ -5128,6 +5816,36 @@
   "vek": "8 rok",
   "vyrobca": "Mould King"
  },
+ "/product/stavebnice-mould-king/pistole-desert-eagle-98k-mould-king--140/128": {
+  "cena_bez_dph": 403.38,
+  "cislo_setu": "MK-14004",
+  "ean": "6972316265548",
+  "hmotnost_g": 535,
+  "mierka": "1:1",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316265548",
+   "Hmotnost balení": "535 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Měřítko": "1:1",
+   "Počet dílů": "563",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "25 x 19 x 7 cm",
+   "Rozměr po sestavení": "26,5 x 17 x 4,5 cm",
+   "cena bez DPH": "403,38 Kč",
+   "katalogové číslo": "MK-14004",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 563,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "26,5 x 17 x 4,5 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
  "/product/stavebnice-mould-king/policejni-automobil-mustang-barricade---/2314": {
   "cena_bez_dph": 545.04,
   "cislo_setu": "MK-15073",
@@ -5592,6 +6310,34 @@
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
+ "/product/stavebnice-mould-king/prodejna-kouzelnickych-potreb-mould-king/152": {
+  "cena_bez_dph": 2512.03,
+  "cislo_setu": "MK-16039",
+  "ean": "6972316266392",
+  "hmotnost_g": 5405,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316266392",
+   "Hmotnost balení": "5405 g",
+   "Počet dílů": "3033",
+   "R/C ovládání": "Ne",
+   "RP": "16 Kč",
+   "Rozměr krabice": "57 x 46 x 12,5 cm",
+   "Rozměr po sestavení": "25,8 x 36 x 28,4 cm",
+   "cena bez DPH": "2 512,03 Kč",
+   "cena celkem (+ AF + RP)": "3 056 Kč",
+   "katalogové číslo": "MK-16039",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 3033,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "25,8 x 36 x 28,4 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
  "/product/stavebnice-mould-king/r_c-buldozer-pr766-mould-king-17049s---t/2146": {
   "cena_bez_dph": 4290.48,
   "cislo_setu": "MK-17049",
@@ -5753,6 +6499,66 @@
   "povodna_cena": null,
   "rc": "Ne",
   "rozmer": "30 x 22 x 7,5 cm",
+  "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/product/stavebnice-mould-king/rimske-koloseum-mould-king-22002---archi/158": {
+  "cena_bez_dph": 4413.23,
+  "cislo_setu": "MK-22002",
+  "ean": "6972316269522",
+  "figurky": 0,
+  "hmotnost_g": 7225,
+  "nacitane": "2026-11-25 12:43",
+  "obtiaznost": "4/5 = náročná stavebnice",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316269522",
+   "Hmotnost balení": "7225 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "ABS",
+   "Obtížnost sestavení": "4/5 = náročná stavebnice",
+   "Počet dílů": "6466",
+   "Počet figurek": "0 ks",
+   "Rozměr krabice": "65 x 47 x 15,5 cm",
+   "Rozměr po sestavení": "64 x 51,2 x 21,9 cm",
+   "cena bez DPH": "4 413,23 Kč",
+   "katalogové číslo": "MK-22002",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 6466,
+  "povodna_cena": null,
+  "rozmer": "64 x 51,2 x 21,9 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
+ "/product/stavebnice-mould-king/rohovy-dum-cajovna-a-restaurace-mould-ki/1949": {
+  "cena_bez_dph": 2033.73,
+  "cislo_setu": "MK-16026",
+  "ean": "6972316230263",
+  "figurky": 0,
+  "hmotnost_g": 3670,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "8 rok",
+   "EAN": "6972316230263",
+   "Hmotnost balení": "3670 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Počet dílů": "3039",
+   "Počet figurek": "0 ks",
+   "RP": "6 Kč",
+   "Rozměr krabice": "56 x 43 x 10 cm",
+   "Rozměr po sestavení": "25,5 x 25,5 x 40 cm",
+   "cena bez DPH": "2 033,73 Kč",
+   "cena celkem (+ AF + RP)": "2 467 Kč",
+   "katalogové číslo": "MK-16026",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 3039,
+  "povodna_cena": null,
+  "rozmer": "25,5 x 25,5 x 40 cm",
   "vek": "8 rok",
   "vyrobca": "Mould King"
  },
@@ -6117,7 +6923,7 @@
  "/product/stavebnice-mould-king/stavebnice-mini-kvetin-v-kvetinaci-botan/2205": {
   "cena_bez_dph": 120.27,
   "hmotnost_g": 125,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "obtiaznost": "1/5 = pro začátečníky",
   "params": {
    "Doporučený věk": "8 rok",
@@ -6136,7 +6942,7 @@
  "/product/stavebnice-mould-king/stavebnice-nadhernych-kvetoucich-rostlin/2206": {
   "cena_bez_dph": 300.85,
   "hmotnost_g": 320,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "obtiaznost": "2/5 = už to trochu umím",
   "params": {
    "Doporučený věk": "8 rok",
@@ -6191,7 +6997,7 @@
  },
  "/product/stavebnice-mould-king/svetelny-mec-mould-king---creative-idea/2122": {
   "cena_bez_dph": 982.8,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "14 rok",
    "Kostky lze kombinovat s jinou známou značkou": "Ano",
@@ -6241,6 +7047,40 @@
   "rc": "Ne",
   "rozmer": "60 x 14,5 x 22 cm",
   "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/product/stavebnice-mould-king/technika/bagr-r_c-mould-king-13112---models/1947": {
+  "cena_bez_dph": 2408.37,
+  "cislo_setu": "MK-13112",
+  "ean": "6972316261120",
+  "hmotnost_g": 2490,
+  "mierka": "1:8",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Baterie dálkového ovládání": "2x AAA",
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316261120",
+   "Hmotnost balení": "2490 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Měřítko": "1:8",
+   "Počet dílů": "1830",
+   "R/C ovládání": "Ano",
+   "RP": "6 Kč",
+   "Rozměr krabice": "40 x 28 x 9 cm",
+   "Rozměr po sestavení": "47 x 17 x 34 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie v battery boxu",
+   "cena bez DPH": "2 408,37 Kč",
+   "cena celkem (+ AF + RP)": "2 920 Kč",
+   "katalogové číslo": "MK-13112",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 1830,
+  "povodna_cena": null,
+  "rc": "Ano",
+  "rozmer": "47 x 17 x 34 cm",
+  "vek": "14 rok",
   "vyrobca": "Mould King"
  },
  "/product/stavebnice-mould-king/terenni-r_c-automobil-wrangler-rubicon-m/2187": {
@@ -6465,6 +7305,62 @@
   "povodna_cena": null,
   "rozmer": "26,2 x 22,5 x 35 cm",
   "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
+ "/product/stavebnice-mould-king/vesmirna-lod-takticky-bitevnik-tie-mould/142": {
+  "cena_bez_dph": 1843.65,
+  "cislo_setu": "MK-21048",
+  "ean": "6972316269485",
+  "hmotnost_g": 3825,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316269485",
+   "Hmotnost balení": "3825 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Počet dílů": "3616",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "45 x 35 x 13 cm",
+   "Rozměr po sestavení": "37 x 36 x 26 cm",
+   "cena bez DPH": "1 843,65 Kč",
+   "katalogové číslo": "MK-21048",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 3616,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "37 x 36 x 26 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
+ "/product/stavebnice-mould-king/zavodni-auto-f40-lm-1_10-mould-king-1309/1950": {
+  "cena_bez_dph": 1706.22,
+  "cislo_setu": "MK-13095",
+  "ean": "6972316260956",
+  "hmotnost_g": 2540,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316260956",
+   "Hmotnost balení": "2540 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Počet dílů": "2688",
+   "R/C ovládání": "K zakoupení v rozšiřujícím balíčku / Ne",
+   "Rozměr krabice": "44 x 30 x 11,5 cm",
+   "Rozměr po sestavení": "46,2 x 21 x 12,5 cm",
+   "cena bez DPH": "1 706,22 Kč",
+   "katalogové číslo": "MK-13095",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 2688,
+  "povodna_cena": null,
+  "rc": "K zakoupení v rozšiřujícím balíčku / Ne",
+  "rozmer": "46,2 x 21 x 12,5 cm",
+  "vek": "14 rok",
   "vyrobca": "Mould King"
  },
  "/product/stavebnice-mould-king/zavodni-formule-mcl-mould-king-13208-1_8/2213": {
@@ -6698,6 +7594,40 @@
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
+ "/rebelsky-terenni-r/c-tahac-mould-king-18006---models": {
+  "cena_bez_dph": 2033.73,
+  "cislo_setu": "MK - 18006",
+  "ean": "6972316267566",
+  "hmotnost_g": 2650,
+  "mierka": "1:8",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Baterie dálkového ovládání": "2x AAA",
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316267566",
+   "Hmotnost balení": "2650 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Měřítko": "1:8",
+   "Počet dílů": "1507",
+   "R/C ovládání": "Ano",
+   "RP": "6 Kč",
+   "Rozměr krabice": "51,5 x 40 x 9 cm",
+   "Rozměr po sestavení": "53 x 21 x 28 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie v battery boxu",
+   "cena bez DPH": "2 033,73 Kč",
+   "cena celkem (+ AF + RP)": "2 467 Kč",
+   "katalogové číslo": "MK - 18006",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců (6 měsíců na baterii)"
+  },
+  "pocet_dielov": 1507,
+  "povodna_cena": null,
+  "rc": "Ano",
+  "rozmer": "53 x 21 x 28 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
  "/reobrix-77032-britsky-supertezky-tank-tog-ii-world-of-tanks": {
   "cena_bez_dph": 952.1,
   "cislo_setu": "77032",
@@ -6729,10 +7659,38 @@
   "vek": "14 rok",
   "vyrobca": "Reobrix"
  },
+ "/restaurace-krupavy-krab-area-x---spongebob-v-kalhotach": {
+  "cena_bez_dph": 2875.09,
+  "cislo_setu": "AB-0027",
+  "ean": "6975181820805",
+  "figurky": 6,
+  "hmotnost_g": 4095,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "6 rok",
+   "EAN": "6975181820805",
+   "Hmotnost balení": "4095 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Eco-friendly ABS",
+   "Počet dílů": "2700",
+   "Počet figurek": "6 ks",
+   "Rozměr krabice": "50,5 x 35,5 x 15,5 cm",
+   "Rozměr po sestavení": "30,5 x 21 x 25,6 cm",
+   "cena bez DPH": "2 875,09 Kč",
+   "katalogové číslo": "AB-0027",
+   "výrobce": "Area X",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 2700,
+  "povodna_cena": null,
+  "rozmer": "30,5 x 21 x 25,6 cm",
+  "vek": "6 rok",
+  "vyrobca": "Area X"
+ },
  "/robot--and-quot-mecha-and-quot--mould-king-93003": {
   "cena_bez_dph": 486.48,
   "hmotnost_g": 730,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "730 g",
@@ -6784,7 +7742,7 @@
  "/roboticky-rc-pes-mould-king-15066---technika": {
   "cena_bez_dph": 998.21,
   "hmotnost_g": 1340,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Baterie dálkového ovládání": "2x AAA",
    "Doporučený věk": "8 rok",
@@ -6962,6 +7920,33 @@
   "povodna_cena": null,
   "rc": "Ne",
   "rozmer": "75,4 x 6,4 x 31,9 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
+ "/silnicni-motocykl-hz-r-mould-king-23002---models": {
+  "cena_bez_dph": 554.04,
+  "cislo_setu": "MK-23002",
+  "ean": "6972316263520",
+  "hmotnost_g": 950,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316263520",
+   "Hmotnost balení": "950 g",
+   "Materiál": "Plast",
+   "Počet dílů": "639",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "43 x 31 x 6 cm",
+   "Rozměr po sestavení": "32,5 x 12 x 21 cm",
+   "cena bez DPH": "554,04 Kč",
+   "katalogové číslo": "MK-23002",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 639,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "32,5 x 12 x 21 cm",
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
@@ -7448,7 +8433,7 @@
  "/svet-hmyzu-mould-king": {
   "cena_bez_dph": 440.5,
   "hmotnost_g": 880,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "880 g",
@@ -7464,6 +8449,24 @@
   "rc": "Ne",
   "vek": "8 rok",
   "vyrobca": "Mould King"
+ },
+ "/tangram--cinska-skladacka---cayro--124": {
+  "cena_bez_dph": 297.0,
+  "cislo_setu": "124",
+  "ean": "8422878700332",
+  "hmotnost_g": 315,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "5 rok",
+   "EAN": "8422878700332",
+   "Hmotnost balení": "315 g",
+   "Materiál": "dřevo",
+   "Rozměr krabice": "19,3 x 12 x 5,1 cm",
+   "cena bez DPH": "297,00 Kč",
+   "katalogové číslo": "124"
+  },
+  "povodna_cena": null,
+  "vek": "5 rok"
  },
  "/terenni-automobil-mk-giant-r/c-mould-king-18025": {
   "cena_bez_dph": 1018.89,
@@ -7616,6 +8619,46 @@
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
+ "/tuzkova-baterie-gp-super-alcaline-lr6--aa----gp15a": {
+  "cena_bez_dph": 9.87,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "cena bez DPH": "9,87 Kč"
+  },
+  "povodna_cena": null
+ },
+ "/utocna-puska-aks-74u-mould-king-14020": {
+  "cena_bez_dph": 1193.54,
+  "cislo_setu": "MK-14020",
+  "ean": "6972316265708",
+  "hmotnost_g": 1625,
+  "mierka": "1:1",
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316265708",
+   "Hmotnost balení": "1625 g",
+   "Materiál": "Plast",
+   "Měřítko": "1:1",
+   "Počet dílů": "1418",
+   "R/C ovládání": "Ne",
+   "RP": "6 Kč",
+   "Rozměr krabice": "34,5 x 24 x 11 cm",
+   "Rozměr po sestavení": "79,2 x 30,2 x 6,8 cm",
+   "Výrobek obsahuje baterii": "Ne",
+   "cena bez DPH": "1 193,54 Kč",
+   "cena celkem (+ AF + RP)": "1 450 Kč",
+   "katalogové číslo": "MK-14020",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1418,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "79,2 x 30,2 x 6,8 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
  "/vanocni-chata-mould-king-16011---merry-christmas": {
   "cena_bez_dph": 3193.21,
   "cislo_setu": "MK-16011",
@@ -7651,7 +8694,7 @@
  "/vaza-s-kvetinami": {
   "cena_bez_dph": 604.82,
   "hmotnost_g": 1100,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "1100 g",
@@ -7699,6 +8742,40 @@
   "vek": "8 rok",
   "vyrobca": "Mould King"
  },
+ "/vysokozdvizny-vozik-r/c-mould-king-13106---models": {
+  "cena_bez_dph": 2174.62,
+  "cislo_setu": "MK-13106",
+  "ean": "6972316261069",
+  "figurky": 0,
+  "hmotnost_g": 2470,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Baterie dálkového ovládání": "2x AAA",
+   "Doporučený věk": "8 rok",
+   "EAN": "6972316261069",
+   "Hmotnost balení": "2470 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Počet dílů": "1743",
+   "Počet figurek": "0 ks",
+   "R/C ovládání": "Ano",
+   "RP": "6 Kč",
+   "Rozměr krabice": "44 x 30 x 20 cm",
+   "Rozměr po sestavení": "42 x 16,5 x 21 cm",
+   "Výrobek obsahuje baterii": "Vestavěná baterie ve smart modulu",
+   "cena bez DPH": "2 174,62 Kč",
+   "cena celkem (+ AF + RP)": "2 637 Kč",
+   "katalogové číslo": "MK-13106",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1743,
+  "povodna_cena": null,
+  "rc": "Ano",
+  "rozmer": "42 x 16,5 x 21 cm",
+  "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
  "/vysokozdvizny-vozik-s-teleskopickym-ramenem-mould-king-24016---models": {
   "cena_bez_dph": 211.43,
   "cislo_setu": "MK-24016",
@@ -7727,10 +8804,40 @@
   "vek": "3 rok",
   "vyrobca": "Mould King"
  },
+ "/zavodni-auto-formule-f1-mould-king-13117---models": {
+  "cena_bez_dph": 823.38,
+  "cislo_setu": "MK-13117",
+  "ean": "6972316261175",
+  "figurky": 0,
+  "hmotnost_g": 1490,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "8 rok",
+   "EAN": "6972316261175",
+   "Hmotnost balení": "1490 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Počet dílů": "1235",
+   "Počet figurek": "0 ks",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "35 x 24 x 10,5 cm",
+   "Rozměr po sestavení": "50 x 22 x 10 cm",
+   "cena bez DPH": "823,38 Kč",
+   "katalogové číslo": "MK-13117",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1235,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "50 x 22 x 10 cm",
+  "vek": "8 rok",
+  "vyrobca": "Mould King"
+ },
  "/zavodni-auto-mould-king": {
   "cena_bez_dph": 263.72,
   "hmotnost_g": 460,
-  "nacitane": "2026-11-25 05:15",
+  "nacitane": "2026-11-25 12:43",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "+/- 460 g",
@@ -7778,6 +8885,36 @@
   "povodna_cena": null,
   "rc": "K zakoupení v rozšiřujícím balíčku / Ne",
   "rozmer": "55,4 x 25,8 x 15 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
+ "/zavodni-auto-zonda-r-r/c-mould-king-13060---modely": {
+  "cena_bez_dph": 1285.02,
+  "cislo_setu": "MK-13060",
+  "ean": "6972316260604",
+  "figurky": 0,
+  "hmotnost_g": 2670,
+  "nacitane": "2026-11-25 12:43",
+  "params": {
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316260604",
+   "Hmotnost balení": "2670 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "Plast",
+   "Počet dílů": "2299",
+   "Počet figurek": "0 ks",
+   "R/C ovládání": "K zakoupení v rozšiřujícím balíčku / Ne",
+   "Rozměr krabice": "48 x 32 x 10 cm",
+   "Rozměr po sestavení": "50 x 22 x 12,5 cm",
+   "cena bez DPH": "1 285,02 Kč",
+   "katalogové číslo": "MK-13060",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 2299,
+  "povodna_cena": null,
+  "rc": "K zakoupení v rozšiřujícím balíčku / Ne",
+  "rozmer": "50 x 22 x 12,5 cm",
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
