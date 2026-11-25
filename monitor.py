@@ -519,12 +519,29 @@ def save(state: dict, changes: list[dict], now: str) -> None:
             w.writerow(list(summary))
         w.writerow(list(summary.values()))
 
+    write_overview(now, products)
+
+
+QTY_TYPES = ("pocet_ks", "vypredane", "znova_skladom")  # zmeny, pri ktorých pred/po sú kusy (nie cena)
+
+
+def write_overview(now: str, products: list[dict] | None = None) -> None:
+    """data/prehlad.json – podklad pre prehľad (dashboard)."""
+    if products is None:
+        products = load_json(OVERVIEW_JSON, {}).get("produkty", [])
+
     def num(v):
         return int(v) if str(v).lstrip("-").isdigit() else None
 
     since = (datetime.now(TZ) - timedelta(days=OVERVIEW_DAYS)).strftime("%Y-%m-%d %H:%M")
-    zmeny = [{**c, "pred_ks": num(c["pred"]), "po_ks": num(c["po"])}
-             for c in read_csv(CHANGES_CSV) if c["cas"] >= since]
+    zmeny = []
+    for c in read_csv(CHANGES_CSV):
+        if c["cas"] < since:
+            continue
+        qty = c["typ"] in QTY_TYPES
+        zmeny.append({**c, "pred_ks": num(c["pred"]) if qty else None, "po_ks": num(c["po"]) if qty else None,
+                      "pred_cena": num(c["pred"]) if c["typ"] == "cena" else None,
+                      "po_cena": num(c["po"]) if c["typ"] == "cena" else None})
     suhrn = [{k: (v if k == "cas" else num(v)) for k, v in r.items()} for r in read_csv(SUMMARY_CSV)]
     top = [{**b, "poradie": num(b["poradie"])} for b in read_csv(BESTSELLERS_CSV) if b["datum"] >= since[:10]]
     OVERVIEW_JSON.write_text(json.dumps({
