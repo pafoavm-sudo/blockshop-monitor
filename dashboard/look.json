@@ -1,8 +1,8 @@
 {
   "system": {"name": "Blockshop Noc"},
-  "light": {"ground": "#0D1020", "card": "#151A2E", "text": "#EEF0FA", "muted": "#9AA3C0", "border": "#262C47",
-    "good": "#3DD68C", "warning": "#F5A524", "bad": "#FF6B85",
-    "charts": ["#7C5CFF", "#4C8DFF", "#2FD3C7", "#F5A524", "#FF6B85", "#A78BFA", "#94A3B8", "#E6D3A3"]},
+  "light": {"ground": "#F4F5FB", "card": "#FFFFFF", "text": "#14172B", "muted": "#5B6280", "border": "#E2E5F0",
+    "good": "#0B7A45", "warning": "#8F5400", "bad": "#C2304D",
+    "charts": ["#6B4EF0", "#2F6FE0", "#138A84", "#B7700A", "#D2405F", "#8E6BE8", "#6B7590", "#A88A4E"]},
   "dark": {"ground": "#0D1020", "card": "#151A2E", "text": "#EEF0FA", "muted": "#9AA3C0", "border": "#262C47",
     "good": "#3DD68C", "warning": "#F5A524", "bad": "#FF6B85",
     "charts": ["#7C5CFF", "#4C8DFF", "#2FD3C7", "#F5A524", "#FF6B85", "#A78BFA", "#94A3B8", "#E6D3A3"]}

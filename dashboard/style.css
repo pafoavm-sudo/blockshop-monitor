@@ -76,7 +76,7 @@ section[id] { scroll-margin-top: 16px; }
 /* dni a krivka */
 .bs-dayswrap { flex: 1 1 420px; min-width: 0; }
 .bs-dayswrap > h2 { font-size: 16px; font-weight: 750; margin-bottom: 12px; }
-.bs-days { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.bs-days { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
 .bs-day { background: var(--color-panel); border: 1px solid var(--bs-line); border-radius: 14px; padding: 14px 16px; }
 .bs-day.bs-today { border-color: var(--bs-accent); box-shadow: 0 0 0 1px var(--bs-accent), 0 8px 24px color-mix(in srgb, var(--bs-accent) 22%, transparent); }
 .bs-day-h { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 13px; }
