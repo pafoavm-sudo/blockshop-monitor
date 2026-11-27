@@ -28,17 +28,27 @@ window.bsT = (() => {
   };
   const fmt = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
   // Okno obdobia, počítané od poslednej kontroly (nie od teraz), aby staré dáta neukazovali nulu.
+  // Predchádzajúce obdobie má rovnakú dĺžku (pri Dnes: včera do rovnakého času) a je úplné,
+  // len ak sledovanie začalo najneskôr na jeho začiatku.
   const window_ = (ob, suhrn) => {
     const casy = suhrn.map((r) => r.cas).filter(Boolean).sort();
     const last = casy[casy.length - 1] || '';
-    const lastD = parse(last);
-    let since = '';
-    if (lastD && ob === 'dnes') { const d = new Date(lastD); d.setHours(0, 0, 0, 0); since = fmt(d); }
-    if (lastD && ob === '7d') since = fmt(new Date(lastD.getTime() - 7 * 864e5));
     const first = casy[0] || '';
+    const lastD = parse(last);
+    let since = '', prevStart = '', prevEnd = '';
+    if (lastD && ob === 'dnes') {
+      const d = new Date(lastD); d.setHours(0, 0, 0, 0); since = fmt(d);
+      prevStart = fmt(new Date(d.getTime() - 864e5)); prevEnd = fmt(new Date(lastD.getTime() - 864e5));
+    }
+    const back = {'7d': 7, '30d': 30}[ob];
+    if (lastD && back) {
+      since = fmt(new Date(lastD.getTime() - back * 864e5));
+      prevStart = fmt(new Date(lastD.getTime() - 2 * back * 864e5)); prevEnd = since;
+    }
     const start = since && since > first ? since : first;
     const days = lastD && parse(start) ? Math.max((lastD - parse(start)) / 864e5, 1 / 24) : 1;
-    return {since, start, last, days};
+    const prevComplete = Boolean(prevStart && first && first <= prevStart);
+    return {since, start, last, days, prevStart, prevEnd, prevComplete};
   };
   return {pad, parse, fmt, window: window_};
 })();
@@ -50,7 +60,7 @@ window.bsQty = (z) => z.pred_ks != null && z.po_ks != null;
 // ---------- výpočty
 dash.calc('kpi', {
   title: 'Hlavné čísla',
-  description: 'Predané kusy, tržba (pokles × aktuálna cena) a naskladnenie vo zvolenom období; skladom, kusy a hodnota zásob z poslednej kontroly.',
+  description: 'Predané kusy, tržba (pokles × aktuálna cena) a naskladnenie vo zvolenom období a zmena oproti rovnako dlhému predchádzajúcemu obdobiu (len ak je úplné); skladom, kusy a hodnota zásob z poslednej kontroly.',
   inputs: ['produkty', 'zmeny', 'suhrn'],
   fn: (produkty, zmeny, suhrn) => {
     const ob = dash.params().obdobie || 'all';
@@ -61,6 +71,10 @@ dash.calc('kpi', {
     const predane = d3.sum(pred, (z) => z.pred_ks - z.po_ks);
     const trzba = d3.sum(pred, (z) => (z.pred_ks - z.po_ks) * (cena.get(z.url) || 0));
     const inStock = (p) => (p.ks != null ? p.ks > 0 : /^sklad/i.test(p.stav || ''));
+    const prev = w.prevComplete ? zmeny.filter((z) => z.cas >= w.prevStart && z.cas < w.prevEnd && window.bsQty(z) && z.po_ks < z.pred_ks) : [];
+    const predPred = d3.sum(prev, (z) => z.pred_ks - z.po_ks);
+    const trzbaPred = d3.sum(prev, (z) => (z.pred_ks - z.po_ks) * (cena.get(z.url) || 0));
+    const pct = (a, b) => (w.prevComplete && b > 0 ? Math.round(((a - b) / b) * 100) : null);
     return [{
       obdobie: ob, od: w.start, do: w.last, dni: Math.round(w.days * 10) / 10,
       predane_ks: predane, trzba_kc: Math.round(trzba),
@@ -70,6 +84,8 @@ dash.calc('kpi', {
       vypredane: produkty.filter((p) => p.ks === 0).length,
       ks_spolu: d3.sum(produkty, (p) => p.ks || 0), hodnota_kc: d3.sum(produkty, (p) => p.hodnota_kc || 0),
       dochadza: produkty.filter((p) => p.ks >= 1 && p.ks <= 3).length,
+      predane_pred: w.prevComplete ? predPred : null, trzba_pred: w.prevComplete ? Math.round(trzbaPred) : null,
+      zmena_ks_pct: pct(predane, predPred), zmena_kc_pct: pct(trzba, trzbaPred),
       aktualizovane: w.last,
     }];
   },
@@ -190,7 +206,7 @@ dash.calc('pasma', {
 
 dash.calc('udalosti', {
   title: 'Kontroly a udalosti',
-  description: 'Každá kontrola so zmenami vo zvolenom období: predané kusy, tržba, vypredané, naskladnené, nové a zmiznuté produkty a zmeny cien.',
+  description: 'Každá kontrola so zmenami vo zvolenom období: predané kusy, tržba, vypredané, naskladnené, nové a zmiznuté produkty, zmeny cien a poklesy jednej položky o 5 a viac kusov.',
   inputs: ['zmeny', 'produkty', 'suhrn'],
   fn: (zmeny, produkty, suhrn) => {
     const ob = dash.params().obdobie || 'all';
@@ -199,7 +215,7 @@ dash.calc('udalosti', {
     const m = new Map();
     for (const z of zmeny) {
       if (z.cas < w.since) continue;
-      if (!m.has(z.cas)) m.set(z.cas, {cas: z.cas, predane_ks: 0, trzba_kc: 0, naskladnene_ks: 0, ceny: 0, zdrazene: 0, _sold: new Map(), _out: new Map(), _in: new Set(), _new: [], _gone: []});
+      if (!m.has(z.cas)) m.set(z.cas, {cas: z.cas, predane_ks: 0, trzba_kc: 0, naskladnene_ks: 0, ceny: 0, zdrazene: 0, _sold: new Map(), _out: new Map(), _in: new Set(), _new: [], _gone: [], _big: []});
       const e = m.get(z.cas);
       const p = byUrl.get(z.url);
       const key = p ? p.produkt_url || p.url : z.url;
@@ -213,6 +229,7 @@ dash.calc('udalosti', {
         const d = z.pred_ks - z.po_ks;
         e.predane_ks += d; e.trzba_kc += d * ((p && p.cena_kc) || 0);
         const s = e._sold.get(key) || {name, n: 0}; s.n += d; e._sold.set(key, s);
+        if (d >= 5) e._big.push(`${name} −${d}`);
       }
       if (z.po_ks > z.pred_ks) { e.naskladnene_ks += z.po_ks - z.pred_ks; e._in.add(key); }
     }
@@ -221,7 +238,7 @@ dash.calc('udalosti', {
       naskladnene_pol: e._in.size, ceny: e.ceny, zdrazene: e.zdrazene,
       najviac: [...e._sold.values()].sort((a, b) => b.n - a.n).slice(0, 5).map((s) => `${s.name} −${s.n}`),
       vypredane: [...e._out.values()].map((o) => (o.n > 1 ? `${o.name} (${o.n} varianty)` : o.name)),
-      velky_pokles: [...e._sold.values()].filter((s) => s.n >= 5).map((s) => `${s.name} −${s.n}`),
+      velky_pokles: e._big,
       nove: e._new, zmizle: e._gone,
     })).sort((a, b) => (a.cas < b.cas ? 1 : -1)).slice(0, 60);
   },
