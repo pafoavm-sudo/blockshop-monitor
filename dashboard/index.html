@@ -3,130 +3,165 @@
 <link rel='stylesheet' href='style.css'>
 
 <div class='bs'>
-  <header class='bs-top' id='uvod'>
-    <div class='bs-brand'>
-      <div class='bs-logo'><svg width='20' height='20' viewBox='0 0 20 20' fill='none' stroke-width='1.8' aria-hidden='true'><rect x='3' y='9' width='14' height='8' rx='1.5'></rect><circle cx='7' cy='6.5' r='2'></circle><circle cx='13' cy='6.5' r='2'></circle></svg></div>
+  <nav class='bs-side' aria-label='Časti prehľadu'>
+    <div class='bs-logo'><span class='bs-logo-m'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M12 2.5 20.5 7v10L12 21.5 3.5 17V7z'></path><path d='M3.5 7 12 11.5 20.5 7M12 11.5v10'></path></svg></span>Blockshop</div>
+    <ul class='bs-nav'>
+      <li><a href='#prehlad' class='bs-cur'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 11 12 4l9 7'></path><path d='M5 10v10h14V10'></path></svg><span>Prehľad</span></a></li>
+      <li><a href='#produkty'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M12 3 20 7.5v9L12 21 4 16.5v-9z'></path><path d='M4 7.5 12 12l8-4.5M12 12v9'></path></svg><span>Produkty</span></a></li>
+      <li><a href='#sklad'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 10 12 5l9 5v10H3z'></path><path d='M7 20v-6h10v6M7 17h10'></path></svg><span>Sklad</span></a></li>
+      <li><a href='#udalosti'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z'></path><path d='M10 20a2 2 0 0 0 4 0'></path></svg><span>Zmeny a udalosti</span></a></li>
+      <li><a href='#rebricky'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M8 4h8v5a4 4 0 0 1-8 0z'></path><path d='M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8'></path></svg><span>Rebríčky</span></a></li>
+      <li><a href='#kategorie'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M12 3 21 8l-9 5-9-5z'></path><path d='M3 12.5 12 17.5l9-5M3 16.5 12 21.5l9-5'></path></svg><span>Kategórie</span></a></li>
+    </ul>
+    <div class='bs-status'><b>Blockshop.cz</b>Sledovanie e-shopu<br><span class='bs-dot-on'></span>posledná kontrola <span data-draw='nav_cas' data-source='kpi' data-field='aktualizovane' data-row='0'>—</span></div>
+  </nav>
+
+  <main class='bs-main'>
+    <header class='bs-top' id='prehlad'>
       <div>
-        <h1>Blockshop</h1>
+        <h1>Prehľad e-shopu</h1>
         <div class='bs-sub'>Predaj a sklad, stav k <span data-draw='t_cas' data-source='kpi' data-field='aktualizovane' data-row='0'>—</span></div>
       </div>
-    </div>
-    <div class='bs-seg' role='group' aria-label='Obdobie'>
-      <button type='button' data-obdobie='dnes' aria-pressed='false'>Dnes</button>
-      <button type='button' data-obdobie='7d' aria-pressed='false'>7 dní</button>
-      <button type='button' data-obdobie='all' aria-pressed='true' class='bs-on'>Od začiatku</button>
-    </div>
-  </header>
-
-  <section class='bs-row' id='cisla' aria-label='Hlavné čísla'>
-    <div class='bs-hero'>
-      <div>
-        <div class='bs-hero-label'>Predané <span data-draw='h_obdobie' data-source='kpi' data-field='obdobie' data-row='0'>—</span></div>
-        <div class='bs-hero-num'><b data-draw='h_ks' data-source='kpi' data-field='predane_ks' data-row='0'>—</b><span>ks</span></div>
-        <div class='bs-hero-line'>≈ <b data-draw='h_kc' data-source='kpi' data-field='trzba_kc' data-row='0'>—</b> tržba, v priemere <b data-draw='h_den_ks' data-source='kpi' data-field='za_den_ks' data-row='0'>—</b> ks a <b data-draw='h_den_kc' data-source='kpi' data-field='za_den_kc' data-row='0'>—</b> denne</div>
+      <div class='bs-seg' role='group' aria-label='Obdobie'>
+        <button type='button' data-obdobie='dnes' aria-pressed='false'>Dnes</button>
+        <button type='button' data-obdobie='7d' aria-pressed='false'>7 dní</button>
+        <button type='button' data-obdobie='30d' aria-pressed='false'>30 dní</button>
+        <button type='button' data-obdobie='all' aria-pressed='true' class='bs-on'>Od začiatku</button>
       </div>
-      <div class='bs-daybars' data-draw='daybars' data-source='dni'></div>
-    </div>
-    <div class='bs-card bs-stats'>
-      <div><div class='bs-stat-l'>Skladom</div><div class='bs-stat-v'><span data-draw='s_skladom' data-source='kpi' data-field='skladom' data-row='0'>—</span> <small>/ <span data-draw='s_poloziek' data-source='kpi' data-field='poloziek' data-row='0'>—</span></small></div></div>
-      <div><div class='bs-stat-l'>Kusov na sklade</div><div class='bs-stat-v' data-draw='s_ks' data-source='kpi' data-field='ks_spolu' data-row='0'>—</div></div>
-      <div><div class='bs-stat-l'>Dochádza (1–3 ks)</div><div class='bs-stat-v bs-warn-t' data-draw='s_dochadza' data-source='kpi' data-field='dochadza' data-row='0'>—</div></div>
-      <div><div class='bs-stat-l'>Naskladnené v období</div><div class='bs-stat-v bs-ok-t' data-draw='s_nask' data-source='kpi' data-field='naskladnene_ks' data-row='0'>—</div></div>
-    </div>
-  </section>
+    </header>
 
-  <section id='dni' aria-labelledby='dni-h'>
-    <div class='bs-card-head'><h2 id='dni-h' style='font-size: 18px; font-weight: 750'>Po dňoch</h2><span class='bs-note'>Predané kusy, odhad tržby, vypredané a naskladnené položky</span></div>
-    <div class='bs-days' data-draw='days' data-source='dni'></div>
-  </section>
-
-  <div class='bs-row'>
-    <section class='bs-card bs-main' id='najpredavanejsie' aria-labelledby='top-h'>
-      <div class='bs-card-head'><h2 id='top-h'>Najpredávanejšie produkty</h2><span class='bs-note' data-draw='top_note' data-source='top'>—</span></div>
-      <div class='bs-scroll bs-tall'>
-        <table data-source='top' data-row-key='produkt_url' style='min-width: 620px'>
-          <thead><tr><th>#</th><th data-field='nazov'>Produkt</th><th data-field='predane_ks'>Predané</th><th data-field='trzba_kc' class='bs-r'>Tržba</th><th data-field='ks_teraz' class='bs-r'>Sklad</th><th data-field='vydrzi_dni' class='bs-r'>Vydrží</th></tr></thead>
-          <tbody data-draw='top'></tbody>
-        </table>
+    <section class='bs-row' aria-label='Hlavné čísla'>
+      <div class='bs-hero'>
+        <div>
+          <div class='bs-hero-l'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 4h2.5l2.2 11h10.6L20.5 8H6.6'></path><circle cx='9' cy='19' r='1.4'></circle><circle cx='17' cy='19' r='1.4'></circle></svg>Predané <span data-draw='h_obdobie' data-source='kpi' data-field='obdobie' data-row='0'>—</span></div>
+          <div class='bs-hero-n'><b data-draw='h_ks' data-source='kpi' data-field='predane_ks' data-row='0'>—</b><span>ks</span><span class='bs-delta' data-draw='h_zmena' data-source='kpi' data-field='zmena_ks_pct' data-row='0' hidden>—</span></div>
+          <div class='bs-hero-t'>≈ <b data-draw='h_kc' data-source='kpi' data-field='trzba_kc' data-row='0'>—</b> tržba, v priemere <b data-draw='h_den_ks' data-source='kpi' data-field='za_den_ks' data-row='0'>—</b> ks a <b data-draw='h_den_kc' data-source='kpi' data-field='za_den_kc' data-row='0'>—</b> denne</div>
+        </div>
+        <div class='bs-daybars' data-draw='daybars' data-source='dni'></div>
       </div>
-      <p class='bs-note' style='margin-top: 12px'>Varianty sú spočítané spolu. Vydrží = zásoba ÷ tempo predaja v zvolenom období. Pokles o 5 a viac kusov naraz je označený, môže ísť o veľkoobchod.</p>
-    </section>
-
-    <aside class='bs-side'>
-      <section class='bs-card' id='podkategorie' aria-labelledby='cat-h'>
-        <h2 id='cat-h' style='margin-bottom: 14px'>Tržba podľa podkategórie</h2>
-        <div class='bs-list' data-draw='cats' data-source='podkat_trzba'></div>
-      </section>
-      <section class='bs-card' id='ceny-pasma' aria-labelledby='band-h'>
-        <h2 id='band-h' style='margin-bottom: 4px'>Predaj podľa ceny</h2>
-        <p class='bs-note' style='margin-bottom: 12px'>Podiel na predaných kusoch oproti podielu na produktoch v ponuke</p>
-        <div class='bs-legend'><span><i style='background: var(--bs-accent)'></i>predané</span><span><i style='background: var(--color-border-line)'></i>v ponuke</span></div>
-        <div class='bs-bands' data-draw='bands' data-source='pasma'></div>
-      </section>
-    </aside>
-  </div>
-
-  <section class='bs-card' id='rychlo' aria-labelledby='fast-h'>
-    <div class='bs-card-head'><h2 id='fast-h'>Predáva sa rýchlo, zásoba dochádza</h2><span class='bs-note'>Aspoň 2 predané kusy v období a zásoba najviac na 14 dní</span></div>
-    <div class='bs-fast' data-draw='fast' data-source='rychlo'></div>
-  </section>
-
-  <div class='bs-row'>
-    <section class='bs-card bs-main' id='kontroly' aria-labelledby='feed-h'>
-      <div class='bs-card-head'><h2 id='feed-h'>Kontroly a udalosti</h2><span class='bs-note'>Čo sa zmenilo pri každej kontrole e-shopu, najnovšie hore</span></div>
-      <div class='bs-tall' style='padding-top: 4px'>
-        <ol class='bs-feed' data-draw='feed' data-source='udalosti'></ol>
+      <div class='bs-card bs-stats'>
+        <div class='bs-stat'><span class='bs-stat-i bs-i-a'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M12 3 20 7.5v9L12 21 4 16.5v-9z'></path><path d='M4 7.5 12 12l8-4.5M12 12v9'></path></svg></span><div><div class='bs-stat-l'>Skladom</div><div class='bs-stat-v'><span data-draw='s_skladom' data-source='kpi' data-field='skladom' data-row='0'>—</span> <small>/ <span data-draw='s_poloziek' data-source='kpi' data-field='poloziek' data-row='0'>—</span></small></div></div></div>
+        <div class='bs-stat'><span class='bs-stat-i bs-i-b'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M4 8 12 4l8 4-8 4z'></path><path d='M4 8v8l8 4 8-4V8'></path></svg></span><div><div class='bs-stat-l'>Kusov na sklade</div><div class='bs-stat-v' data-draw='s_ks' data-source='kpi' data-field='ks_spolu' data-row='0'>—</div></div></div>
+        <div class='bs-stat'><span class='bs-stat-i bs-i-w'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 7h11v9H3zM14 10h4l3 3v3h-7'></path><circle cx='7' cy='18' r='1.6'></circle><circle cx='17' cy='18' r='1.6'></circle></svg></span><div><div class='bs-stat-l'>Dochádza (1–3 ks)</div><div class='bs-stat-v bs-warn-t' data-draw='s_dochadza' data-source='kpi' data-field='dochadza' data-row='0'>—</div></div></div>
+        <div class='bs-stat'><span class='bs-stat-i bs-i-g'><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 17 9 11l4 4 8-8'></path><path d='M15 7h6v6'></path></svg></span><div><div class='bs-stat-l'>Naskladnené v období</div><div class='bs-stat-v bs-ok-t' data-draw='s_nask' data-source='kpi' data-field='naskladnene_ks' data-row='0'>—</div></div></div>
       </div>
     </section>
-    <aside class='bs-side'>
-      <section class='bs-card' id='zmeny-cien' aria-labelledby='price-h'>
-        <div class='bs-card-head'><h2 id='price-h'>Zmeny cien</h2><span class='bs-note' data-draw='price_note' data-source='ceny'>—</span></div>
+
+    <section class='bs-row' aria-label='Predaj po dňoch'>
+      <div class='bs-dayswrap'>
+        <h2>Po dňoch</h2>
+        <div class='bs-days' data-draw='days' data-source='dni'></div>
+      </div>
+      <div class='bs-card bs-chart-c'>
+        <div class='bs-h'><h2>Predané kusy po dňoch</h2></div>
+        <div class='bs-chart' data-draw='krivka' data-source='dni'></div>
+      </div>
+    </section>
+
+    <section class='bs-row' id='produkty'>
+      <div class='bs-card bs-top-c'>
+        <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M12 3 20 7.5v9L12 21 4 16.5v-9z'></path><path d='M4 7.5 12 12l8-4.5M12 12v9'></path></svg>Najpredávanejšie produkty</h2><span class='bs-note' data-draw='top_note' data-source='top'>—</span></div>
+        <div class='bs-scroll bs-tall'>
+          <table data-source='top' data-row-key='produkt_url' style='min-width: 600px'>
+            <thead><tr><th>#</th><th data-field='nazov'>Produkt</th><th data-field='predane_ks'>Predané</th><th data-field='trzba_kc' class='bs-r'>Tržba</th><th data-field='ks_teraz' class='bs-r'>Sklad</th><th data-field='vydrzi_dni' class='bs-r'>Vydrží</th></tr></thead>
+            <tbody data-draw='top'></tbody>
+          </table>
+        </div>
+        <div class='bs-h' style='margin: 12px 0 0'>
+          <p class='bs-note'>Varianty spolu. Vydrží = zásoba ÷ tempo predaja v období. Pokles jednej položky o 5 a viac kusov naraz môže byť veľkoobchod.</p>
+          <button type='button' class='bs-more-link' id='bs-top-all'>Zobraziť všetky</button>
+          <button type='button' class='bs-more-link' id='bs-top-less' hidden>Zobraziť menej</button>
+        </div>
+      </div>
+      <div class='bs-aside'>
+        <div class='bs-card'>
+          <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 12V4h8l10 10-8 8z'></path><circle cx='7.5' cy='8.5' r='1.3'></circle></svg>Tržba podľa podkategórie</h2></div>
+          <div class='bs-list' data-draw='cats' data-source='podkat_trzba'></div>
+          <div style='margin-top: 12px; text-align: right'><a class='bs-more-link' href='#kategorie'>Zobraziť všetky kategórie</a></div>
+        </div>
+        <div class='bs-card'>
+          <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M12 3 21 8l-9 5-9-5z'></path><path d='M3 12.5 12 17.5l9-5M3 16.5 12 21.5l9-5'></path></svg>Predaj podľa ceny</h2></div>
+          <div class='bs-legend'><span><i style='background: var(--bs-accent)'></i>predané</span><span><i style='background: color-mix(in srgb, var(--color-fg) 22%, transparent)'></i>v ponuke</span></div>
+          <div class='bs-bands' data-draw='bands' data-source='pasma'></div>
+        </div>
+      </div>
+    </section>
+
+    <section class='bs-row bs-r4' aria-label='Súhrn'>
+      <div class='bs-card'>
+        <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M5 20V10M12 20V4M19 20v-7'></path></svg>Súhrn obdobia</h2></div>
+        <div class='bs-sum'>
+          <div><div class='bs-stat-l'>Predané kusy</div><div class='bs-stat-v' data-draw='sum_ks' data-source='kpi' data-field='predane_ks' data-row='0'>—</div><span class='bs-delta' data-draw='sum_ks_d' data-source='kpi' data-field='zmena_ks_pct' data-row='0' hidden>—</span></div>
+          <div><div class='bs-stat-l'>Tržba</div><div class='bs-stat-v' data-draw='sum_kc' data-source='kpi' data-field='trzba_kc' data-row='0'>—</div><span class='bs-delta' data-draw='sum_kc_d' data-source='kpi' data-field='zmena_kc_pct' data-row='0' hidden>—</span></div>
+          <div><div class='bs-stat-l'>Priemer za deň</div><div class='bs-stat-v' data-draw='sum_den' data-source='kpi' data-field='za_den_ks' data-row='0'>—</div><div class='bs-note' data-draw='sum_den_kc' data-source='kpi' data-field='za_den_kc' data-row='0'>—</div></div>
+        </div>
+      </div>
+      <div class='bs-card'>
+        <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z'></path><path d='M10 20a2 2 0 0 0 4 0'></path></svg>Kontroly a udalosti</h2><a class='bs-more-link' href='#udalosti'>Zobraziť všetky</a></div>
+        <ul class='bs-mini' data-draw='feed_mini' data-source='udalosti'></ul>
+      </div>
+      <div class='bs-card'>
+        <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M8 4h8v5a4 4 0 0 1-8 0z'></path><path d='M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8'></path></svg>Rebríček e-shopu dnes</h2><a class='bs-more-link' href='#rebricky'>Všetky</a></div>
+        <ol class='bs-top3' data-draw='top3' data-source='top_dnes'></ol>
+      </div>
+    </section>
+
+    <section class='bs-card' id='sklad'>
+      <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 10 12 5l9 5v10H3z'></path><path d='M7 20v-6h10v6M7 17h10'></path></svg>Predáva sa rýchlo, zásoba dochádza</h2><span class='bs-note'>Aspoň 2 predané kusy v období a zásoba najviac na 14 dní</span></div>
+      <div class='bs-fast' data-draw='fast' data-source='rychlo'></div>
+    </section>
+
+    <section class='bs-row' id='udalosti'>
+      <div class='bs-card bs-top-c'>
+        <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z'></path><path d='M10 20a2 2 0 0 0 4 0'></path></svg>Kontroly a udalosti</h2><span class='bs-note'>Čo sa zmenilo pri každej kontrole, najnovšie hore</span></div>
+        <div class='bs-tall' style='padding-top: 4px'><ol class='bs-feed' data-draw='feed' data-source='udalosti'></ol></div>
+      </div>
+      <div class='bs-card bs-aside'>
+        <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 12V4h8l10 10-8 8z'></path><circle cx='7.5' cy='8.5' r='1.3'></circle></svg>Zmeny cien</h2><span class='bs-note' data-draw='price_note' data-source='ceny'>—</span></div>
         <div class='bs-tall'><div class='bs-prices' data-draw='prices' data-source='ceny'></div></div>
-      </section>
-    </aside>
-  </div>
-
-  <section class='bs-card' id='rebricek' aria-labelledby='shop-h'>
-    <div class='bs-card-head'><h2 id='shop-h'>Rebríček e-shopu dnes</h2><span class='bs-note'>Päť produktov, ktoré blockshop.cz sám ukazuje ako najpredávanejšie; posun oproti predchádzajúcemu dňu</span></div>
-    <div class='bs-shops' data-draw='shops' data-source='top_dnes'></div>
-    <details class='bs-more' style='margin-top: 14px'>
-      <summary>Ďalšie kategórie</summary>
-      <div class='bs-shops' data-draw='shops_rest' data-source='top_dnes'></div>
-    </details>
-  </section>
-
-  <section class='bs-card' id='katalog'>
-    <details class='bs-more'>
-      <summary>Celý katalóg</summary>
-      <div class='bs-controls'>
-        <input class='bs-input' id='bs-hladat' type='search' placeholder='Hľadať názov alebo číslo setu' aria-label='Hľadať názov alebo číslo setu'>
-        <select class='dash-select' id='bs-stav' aria-label='Stav'>
-          <option value=''>Všetky stavy</option>
-          <option value='skladom'>Skladom</option>
-          <option value='dochadza'>Dochádza (1–3 ks)</option>
-          <option value='vypredane'>Vypredané</option>
-        </select>
-        <select class='dash-select' id='bs-zoradit' aria-label='Zoradiť'>
-          <option value='ks'>Najviac kusov</option>
-          <option value='cena'>Najvyššia cena</option>
-          <option value='diely'>Najviac dielov</option>
-          <option value='nazov'>Podľa názvu</option>
-        </select>
       </div>
-      <p class='bs-note' style='margin-bottom: 8px'>Zobrazené: <span data-draw='kat_pocet'>—</span></p>
-      <div class='bs-scroll bs-tall'>
-        <table data-source='produkty' data-row-key='url' style='min-width: 620px'>
-          <thead><tr><th data-field='nazov'>Položka</th><th data-field='stav'>Stav</th><th data-field='ks' class='bs-r'>Ks</th><th data-field='cena_kc' class='bs-r'>Cena</th><th data-field='pocet_dielov' class='bs-r'>Diely</th></tr></thead>
-          <tbody data-draw='katalog'></tbody>
-        </table>
-      </div>
-    </details>
-  </section>
+    </section>
 
-  <details class='bs-more bs-explain' id='vysvetlivky'>
-    <summary>Ako čítať čísla</summary>
-    <p>Dáta zbiera monitor na GitHube (pafoavm-sudo/blockshop-monitor), ktorý prechádza všetky kategórie blockshop.cz a ukladá stav každej položky. Predaj je odhad: súčet poklesov počtu kusov medzi kontrolami. Pokles môže byť aj veľkoobchodná objednávka, vrátenie alebo oprava inventúry. Ak sa medzi dvoma kontrolami tovar predá aj naskladní, vidno len rozdiel, takže skutočný predaj môže byť vyšší. Sklad je spoločný pre český aj slovenský e-shop. Tržba je predané množstvo krát aktuálna cena s DPH. Obdobie Dnes a 7 dní sa počíta od poslednej kontroly. Zoznam najpredávanejších zostavuje sám e-shop a nie je jasné, za aké obdobie.</p>
-  </details>
+    <section class='bs-card' id='rebricky'>
+      <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M8 4h8v5a4 4 0 0 1-8 0z'></path><path d='M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8'></path></svg>Rebríčky e-shopu</h2><span class='bs-note'>Päť produktov, ktoré blockshop.cz sám ukazuje ako najpredávanejšie; posun oproti predchádzajúcemu dňu</span></div>
+      <div class='bs-shops' data-draw='shops' data-source='top_dnes'></div>
+    </section>
+
+    <section class='bs-card' id='kategorie'>
+      <div class='bs-h'><h2><svg class='bs-ic' viewBox='0 0 24 24' aria-hidden='true'><path d='M12 3 21 8l-9 5-9-5z'></path><path d='M3 12.5 12 17.5l9-5M3 16.5 12 21.5l9-5'></path></svg>Kategórie</h2><span class='bs-note'>Tržba a predané kusy podľa podkategórie v období; produkt môže byť vo viacerých</span></div>
+      <div class='bs-list' data-draw='cats_all' data-source='podkat_trzba'></div>
+      <details class='bs-more' style='margin-top: 18px'>
+        <summary>Celý katalóg</summary>
+        <div class='bs-controls'>
+          <input class='bs-input' id='bs-hladat' type='search' placeholder='Hľadať názov alebo číslo setu' aria-label='Hľadať názov alebo číslo setu'>
+          <select class='dash-select' id='bs-stav' aria-label='Stav'>
+            <option value=''>Všetky stavy</option>
+            <option value='skladom'>Skladom</option>
+            <option value='dochadza'>Dochádza (1–3 ks)</option>
+            <option value='vypredane'>Vypredané</option>
+          </select>
+          <select class='dash-select' id='bs-zoradit' aria-label='Zoradiť'>
+            <option value='ks'>Najviac kusov</option>
+            <option value='cena'>Najvyššia cena</option>
+            <option value='diely'>Najviac dielov</option>
+            <option value='nazov'>Podľa názvu</option>
+          </select>
+        </div>
+        <p class='bs-note' style='margin-bottom: 8px'>Zobrazené: <span data-draw='kat_pocet'>—</span></p>
+        <div class='bs-scroll bs-tall'>
+          <table data-source='produkty' data-row-key='url' style='min-width: 600px'>
+            <thead><tr><th data-field='nazov'>Položka</th><th data-field='stav'>Stav</th><th data-field='ks' class='bs-r'>Ks</th><th data-field='cena_kc' class='bs-r'>Cena</th><th data-field='pocet_dielov' class='bs-r'>Diely</th></tr></thead>
+            <tbody data-draw='katalog'></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <details class='bs-more bs-explain'>
+      <summary>Ako čítať čísla</summary>
+      <p>Dáta zbiera monitor na GitHube (pafoavm-sudo/blockshop-monitor), ktorý prechádza všetky kategórie blockshop.cz a ukladá stav každej položky. Predaj je odhad: súčet poklesov počtu kusov medzi kontrolami. Pokles môže byť aj veľkoobchodná objednávka, vrátenie alebo oprava inventúry. Ak sa medzi dvoma kontrolami tovar predá aj naskladní, vidno len rozdiel, takže skutočný predaj môže byť vyšší. Sklad je spoločný pre český aj slovenský e-shop. Tržba je predané množstvo krát aktuálna cena s DPH. Obdobia sa počítajú od poslednej kontroly; percento porovnáva s rovnako dlhým predchádzajúcim obdobím (pri Dnes so včerajškom do rovnakého času) a ukáže sa, len keď sú dáta za celé predchádzajúce obdobie. Zoznam najpredávanejších zostavuje sám e-shop a nie je jasné, za aké obdobie.</p>
+    </details>
+  </main>
 </div>
 
 <script src='calcs.js'></script>
