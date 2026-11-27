@@ -336,7 +336,7 @@
   "name": "Kolopásový transportér R/C Mould King 20027 - Military",
   "parent": "/kolopasovy-transporter-mould-king-20027---military",
   "price": 1189,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/kolopasovy-transporter-mould-king-20027---military"
@@ -939,7 +939,7 @@
   "name": "Německá útočná puška Mauser 98K Mould King 14002S - Military",
   "parent": "/nemecka-utocna-puska-mauser-98k-mould-king--14002---military",
   "price": 1049,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/nemecka-utocna-puska-mauser-98k-mould-king--14002---military"
@@ -1025,6 +1025,17 @@
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/pasovy-buldozer-mould-king-24020---models"
+ },
+ "/pasovy-hydraulicky-buldozer-mould-king-19019---mkingengineering": {
+  "categories": [],
+  "first_seen": "2026-11-27 17:29",
+  "name": "Pásový hydraulický buldozer Mould King 19019 - MKingEngineering",
+  "parent": "/pasovy-hydraulicky-buldozer-mould-king-19019---mkingengineering",
+  "price": 1449,
+  "qty": 12,
+  "status": "Skladem-ihned k odeslání",
+  "top": "",
+  "url": "/pasovy-hydraulicky-buldozer-mould-king-19019---mkingengineering"
  },
  "/pasovy-jerab-lr13000-mould-king-17015---models": {
   "categories": [
@@ -1948,7 +1959,7 @@
   "name": "Klasický luxusní automobil Fantom Mould King 10115 - Creative Idea 1:16",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-fantom-mould-/2158",
   "price": 734,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-fantom-mould-/2158"
@@ -2278,7 +2289,7 @@
   "name": "Moderní Katamarán - Mould King 10217 - model ships",
   "parent": "/product/stavebnice-mould-king/moderni-katamaran---mould-king-10217---m/2307",
   "price": 796,
-  "qty": 11,
+  "qty": 9,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/moderni-katamaran---mould-king-10217---m/2307"
@@ -2318,7 +2329,7 @@
   "name": "Motor Formule 1 V6 STR13 Mould King 10188 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/motor-formule-1-v6-str13-mould-king-1018/2251",
   "price": 1031,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/motor-formule-1-v6-str13-mould-king-1018/2251"
@@ -3483,7 +3494,7 @@
   "name": "Sportovní automobil Centodieci na ulici Mould King 24065 - Novatown",
   "parent": "/sportovni-automobil-centodieci-na-ulici-mould-king-24065---novatown",
   "price": 498,
-  "qty": 29,
+  "qty": 28,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/sportovni-automobil-centodieci-na-ulici-mould-king-24065---novatown"
@@ -3823,7 +3834,7 @@
   "name": "Extrémně silný hydraulický jeřáb Liebherr LTM 11200 Mould King – Barva Červená - MK 17008",
   "parent": "/extremne-silny-hydraulicky-jerab-lieboherr-ltm-11200-mould-king-17008---models",
   "price": 10598,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/extremne-silny-hydraulicky-jerab-lieboherr-ltm-11200-mould-king-17008---models/2053/207"
@@ -4122,7 +4133,7 @@
   "name": "Robotický R/C pes Dynamics Mould King - Technika – Barva Žlutá MK-15075S",
   "parent": "/roboticky-rc-pes-mould-king-15066---technika",
   "price": 1214,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/roboticky-rc-pes-mould-king-15066---technika/1952/105"
@@ -5820,7 +5831,7 @@
   "name": "Závodní vůz Formule F1 Mould King 13117 - Models",
   "parent": "/zavodni-auto-formule-f1-mould-king-13117---models",
   "price": 996,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/zavodni-auto-formule-f1-mould-king-13117---models"
