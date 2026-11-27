@@ -36,7 +36,7 @@
 **Interfaces:**
 - Produces: `window.bsT.window(ob, suhrn) -> {since, start, last, days, prevSince, prevComplete}`; calc `kpi` riadok navyše `predane_pred`, `trzba_pred`, `zmena_ks_pct`, `zmena_kc_pct` (null, ak `prevComplete` je false); `udalosti[].velky_pokles` a `top[].najvacsi_pokles` počítané z poklesu jednej položky.
 
-- [ ] Step 1: Test `30d` = `all` pri 2,1 dňa dát; `kpi.zmena_ks_pct === null` pre `7d`, `30d`, `all`; pre `dnes` 26. 11. `prevComplete` true a `zmena_ks_pct === Math.round((56-85)/85*100)` (= −34).
+- [ ] Step 1: Test `30d` = `all` pri 2,1 dňa dát; `kpi.zmena_ks_pct === null` pre `7d`, `30d`, `all`; pre `dnes` 26. 11. `prevComplete` true, `predane_pred === 25` (kontroly 25. 11. 5:15 a 12:43, teda do 13:19) a `zmena_ks_pct === 124`.
 - [ ] Step 2: Test `udalosti` pri `2026-11-25 15:34`: `velky_pokles` neobsahuje MINI LUXURY CAR; pri `2026-11-26 13:19` obsahuje „Viper … −11“.
 - [ ] Step 3: Spustiť `node dashboard/test/calcs.test.mjs` → FAIL.
 - [ ] Step 4: Implementovať: `30d` okno; `prevSince = start − (last − start)`, `prevComplete = prvá kontrola ≤ prevSince`; pre `dnes` predchádzajúce obdobie = včera do rovnakého času; veľký pokles podľa `z.url`.
