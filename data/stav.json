@@ -771,8 +771,8 @@
   "name": "Důlní bagr R/C Mould King 17070 - Models",
   "parent": "/mould-king-17070-rc-dulni-bagr-liebherr-r-9800",
   "price": 6256,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-17070-rc-dulni-bagr-liebherr-r-9800"
  },
@@ -925,8 +925,8 @@
   "name": "Nákladní vůz s jeřábem R/C Mould King 17063 - Models",
   "parent": "/nakladni-vuz-s-jerabem-r/c-mould-king-17063---models",
   "price": 2527,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/nakladni-vuz-s-jerabem-r/c-mould-king-17063---models"
  },
@@ -1601,7 +1601,7 @@
   "name": "Automobil Senna GTR Mould King 10007 - Creative Idea 1:12",
   "parent": "/product/stavebnice-mould-king/automobil-senna-gtr--mould-king-10007---/2250",
   "price": 968,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobil-senna-gtr--mould-king-10007---/2250"
@@ -1709,8 +1709,8 @@
   "name": "Automobilový motor V12 Mould King 10169 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-motor-v12-mould-king-10169-/2105",
   "price": 3320,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-motor-v12-mould-king-10169-/2105"
  },
@@ -1962,7 +1962,7 @@
   "name": "Klasický luxusní automobil Zenburg Convertible Mould King 10114 - Creative ...",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209",
   "price": 1097,
-  "qty": 12,
+  "qty": 11,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209"
@@ -2318,7 +2318,7 @@
   "name": "Motor Formule 1 V6 STR13 Mould King 10188 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/motor-formule-1-v6-str13-mould-king-1018/2251",
   "price": 1031,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/motor-formule-1-v6-str13-mould-king-1018/2251"
