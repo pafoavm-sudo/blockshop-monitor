@@ -51,7 +51,7 @@
   "name": "Americký střední tank M4 Sherman R/C Mould King 20024 - Military",
   "parent": "/americky-stredni-tank-m4-sherman-mould-king-20024---military",
   "price": 1170,
-  "qty": 14,
+  "qty": 12,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/americky-stredni-tank-m4-sherman-mould-king-20024---military"
@@ -64,7 +64,7 @@
   "name": "Americký tank M24 Chaffee R/C Mould King 20043 - Military",
   "parent": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military",
   "price": 1179,
-  "qty": 10,
+  "qty": 9,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military"
@@ -336,8 +336,8 @@
   "name": "Kolopásový transportér R/C Mould King 20027 - Military",
   "parent": "/kolopasovy-transporter-mould-king-20027---military",
   "price": 1189,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/kolopasovy-transporter-mould-king-20027---military"
  },
@@ -539,7 +539,7 @@
   "name": "Automobil hypersport Kai-Ronn 1:12 Mould King 10111 - Creative Idea",
   "parent": "/mould-king-10111-automobil-hypersport-kai-ronn",
   "price": 935,
-  "qty": 17,
+  "qty": 16,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10111-automobil-hypersport-kai-ronn"
@@ -1008,7 +1008,7 @@
   "name": "Odtahový vůz Mould King 17011 - Models",
   "parent": "/odtahovy-vuz-mould-king-17011---models",
   "price": 1234,
-  "qty": 8,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/odtahovy-vuz-mould-king-17011---models"
@@ -1021,7 +1021,7 @@
   "name": "Parní lokomotiva R/C Mould King 12032 - World Railway",
   "parent": "/parni-lokomotiva-r/c-mould-king-12032---world-railway",
   "price": 1457,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/parni-lokomotiva-r/c-mould-king-12032---world-railway"
@@ -1432,7 +1432,7 @@
   "name": "Americký automobil Firebird Mould King® 10029 - Creative idea 1:16",
   "parent": "/product/stavebnice-mould-king/americky-automobil-firebird-mould-king__/2229",
   "price": 998,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-automobil-firebird-mould-king__/2229"
@@ -1485,7 +1485,7 @@
   "name": "Americký tank Challenger 2 R/C Mould King 20037 - Military",
   "parent": "/product/stavebnice-mould-king/americky-tank-challenger-2--r_c-mould-ki/2118",
   "price": 1278,
-  "qty": 3,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-tank-challenger-2--r_c-mould-ki/2118"
@@ -1585,8 +1585,8 @@
   "name": "Automobil D. Viper Sports Mould King 10046 - Creative Idea 1:14",
   "parent": "/product/stavebnice-mould-king/automobil-d_-viper-sports-mould-king-100/2268",
   "price": 898,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobil-d_-viper-sports-mould-king-100/2268"
  },
@@ -1990,7 +1990,7 @@
   "name": "Klasický luxusní automobil Zenburg Convertible Mould King 10114 - Creative ...",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209",
   "price": 1097,
-  "qty": 10,
+  "qty": 9,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209"
@@ -2923,7 +2923,7 @@
   "name": "Sportovní automobil AC Cobra Mould King 10228 - Creative Idea",
   "parent": "/product/stavebnice-mould-king/sportovni-automobil-ac-cobra-mould-king-/2216",
   "price": 946,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/sportovni-automobil-ac-cobra-mould-king-/2216"
