@@ -539,7 +539,7 @@
   "name": "Automobil hypersport Kai-Ronn 1:12 Mould King 10111 - Creative Idea",
   "parent": "/mould-king-10111-automobil-hypersport-kai-ronn",
   "price": 935,
-  "qty": 16,
+  "qty": 15,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10111-automobil-hypersport-kai-ronn"
@@ -1035,7 +1035,7 @@
   "name": "Pásový buldozer Mould King 24020 - Models",
   "parent": "/pasovy-buldozer-mould-king-24020---models",
   "price": 238,
-  "qty": 44,
+  "qty": 43,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/pasovy-buldozer-mould-king-24020---models"
@@ -1802,7 +1802,7 @@
   "name": "Buggy motor Mould King M-0007 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/buggy-motor-mould-king-m-0007---prisluse/2144",
   "price": 205,
-  "qty": 17,
+  "qty": 15,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/buggy-motor-mould-king-m-0007---prisluse/2144"
@@ -2488,7 +2488,7 @@
   "name": "Pásový bagr Mould King 24089 Mini World",
   "parent": "/product/stavebnice-mould-king/pasovy-bagr-mould-king-24089-mini-world/2236",
   "price": 519,
-  "qty": 22,
+  "qty": 21,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/pasovy-bagr-mould-king-24089-mini-world/2236"
@@ -2580,7 +2580,7 @@
   "name": "Elektromotor L Šedý Mould King M-0003 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-l-sedy-mould-king-m-0003---/2143",
   "price": 145,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-l-sedy-mould-king-m-0003---/2143"
@@ -2593,7 +2593,7 @@
   "name": "Elektromotor M šedý Mould King M-0004 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-m-sedy-mould-king-m-0004---/2202",
   "price": 134,
-  "qty": 13,
+  "qty": 11,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-m-sedy-mould-king-m-0004---/2202"
@@ -3363,7 +3363,7 @@
   "name": "Rozšiřující balíček Dynamic pack k automobilu Zonda R - Mould King 13060D",
   "parent": "/rozsirujici-balicek-dynamic-pack-k-automobilu-zonda-r---mould-king-13060d",
   "price": 677,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/rozsirujici-balicek-dynamic-pack-k-automobilu-zonda-r---mould-king-13060d"
@@ -3890,8 +3890,8 @@
   "name": "Stavebnice květin Mould King - Flower World – Květina Kopretina Barbertonská 24003",
   "parent": "/kvetina-flower-world-mould-king",
   "price": 137,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/variant/kvetina-flower-world-mould-king/1983/142"
  },
@@ -3981,7 +3981,7 @@
   "name": "Stavebnice květin Mould King - Flower World – Květina Tulipán rozkvětlý 24013",
   "parent": "/kvetina-flower-world-mould-king",
   "price": 130,
-  "qty": 13,
+  "qty": 12,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/kvetina-flower-world-mould-king/1983/149"
@@ -4150,8 +4150,8 @@
   "name": "Robotický R/C pes Dynamics Mould King - Technika – Barva Žlutá MK-15075S",
   "parent": "/roboticky-rc-pes-mould-king-15066---technika",
   "price": 1214,
-  "qty": 2,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/variant/roboticky-rc-pes-mould-king-15066---technika/1952/105"
  },
@@ -5540,7 +5540,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Vintage super luxury car 27101",
   "parent": "/zavodni-auto-mould-king",
   "price": 329,
-  "qty": 12,
+  "qty": 11,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/267"
