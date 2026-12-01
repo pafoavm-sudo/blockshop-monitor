@@ -51,7 +51,7 @@
   "name": "Americký střední tank M4 Sherman R/C Mould King 20024 - Military",
   "parent": "/americky-stredni-tank-m4-sherman-mould-king-20024---military",
   "price": 1170,
-  "qty": 12,
+  "qty": 10,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/americky-stredni-tank-m4-sherman-mould-king-20024---military"
@@ -64,7 +64,7 @@
   "name": "Americký tank M24 Chaffee R/C Mould King 20043 - Military",
   "parent": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military",
   "price": 1179,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military"
@@ -121,7 +121,7 @@
   "name": "Automobil Silver Cloud Mould King 10006 - Creative Idea",
   "parent": "/automobil-silver-cloud-mould-king-10006---creative-idea",
   "price": 944,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/automobil-silver-cloud-mould-king-10006---creative-idea"
@@ -176,8 +176,8 @@
   "name": "Botanická zahrada Mould King 16057 - Novatown",
   "parent": "/botanicka-zahrada-mould-king-16057---novatown",
   "price": 2409,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/botanicka-zahrada-mould-king-16057---novatown"
  },
@@ -190,7 +190,7 @@
   "name": "Britská multifunkční záchranná loď Mould King 10081 - Creative Idea",
   "parent": "/britska-univerzalni-zachranna-lod-mould-king-10081---creative-idea",
   "price": 290,
-  "qty": 11,
+  "qty": 10,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/britska-univerzalni-zachranna-lod-mould-king-10081---creative-idea"
@@ -230,7 +230,7 @@
   "name": "Cestovní motocykl GL 1800 Gold Wing Mould King 23001 - Models",
   "parent": "/cestovni-motocykl-gl-1800-gold-wing-mould-king---23001",
   "price": 1016,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/cestovni-motocykl-gl-1800-gold-wing-mould-king---23001"
@@ -377,7 +377,7 @@
   "name": "Kuličková dráha Harp Track Mould King 26008 - Technika",
   "parent": "/kulickova-draha-harp-track-mould-king-26008---technika",
   "price": 1460,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/kulickova-draha-harp-track-mould-king-26008---technika"
@@ -622,7 +622,7 @@
   "name": "Japonský sportovní automobil 1990 NSX Mould King 10271 - Creative Idea",
   "parent": "/mould-king-10271-japonsky-sportovni-automobil-1990-nsx",
   "price": 981,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10271-japonsky-sportovni-automobil-1990-nsx"
@@ -744,8 +744,8 @@
   "name": "Samopal Scorpion Mould King 14033 - KingBlockGun",
   "parent": "/mould-king-14033-samopal-scorpion",
   "price": 895,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-14033-samopal-scorpion"
  },
@@ -785,7 +785,7 @@
   "name": "Pásový traktor R/C Mould King 17093 - MKingEngineering",
   "parent": "/mould-king-17093-pasovy-traktor-rc",
   "price": 1531,
-  "qty": 11,
+  "qty": 10,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-17093-pasovy-traktor-rc"
@@ -882,7 +882,7 @@
   "name": "Závodní nákladní vůz Racing Truck Mould King 24082 - Mini World",
   "parent": "/mould-king-24082-zavodni-nakladni-vuz-racing-truck-mini-world",
   "price": 319,
-  "qty": 38,
+  "qty": 36,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-24082-zavodni-nakladni-vuz-racing-truck-mini-world"
@@ -923,7 +923,7 @@
   "name": "Mould King 24130 Květinové aranžmá z růží a nevěstina závoje",
   "parent": "/mould-king-24130-kvetinove-aranzma-ruzi-nevestina-zavoje",
   "price": 688,
-  "qty": 10,
+  "qty": 9,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-24130-kvetinove-aranzma-ruzi-nevestina-zavoje"
@@ -953,7 +953,7 @@
   "name": "Německá útočná puška Mauser 98K Mould King 14002S - Military",
   "parent": "/nemecka-utocna-puska-mauser-98k-mould-king--14002---military",
   "price": 1049,
-  "qty": 5,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/nemecka-utocna-puska-mauser-98k-mould-king--14002---military"
@@ -1008,7 +1008,7 @@
   "name": "Odtahový vůz Mould King 17011 - Models",
   "parent": "/odtahovy-vuz-mould-king-17011---models",
   "price": 1234,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/odtahovy-vuz-mould-king-17011---models"
@@ -1021,7 +1021,7 @@
   "name": "Parní lokomotiva R/C Mould King 12032 - World Railway",
   "parent": "/parni-lokomotiva-r/c-mould-king-12032---world-railway",
   "price": 1457,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/parni-lokomotiva-r/c-mould-king-12032---world-railway"
@@ -1432,7 +1432,7 @@
   "name": "Americký automobil Firebird Mould King® 10029 - Creative idea 1:16",
   "parent": "/product/stavebnice-mould-king/americky-automobil-firebird-mould-king__/2229",
   "price": 998,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-automobil-firebird-mould-king__/2229"
@@ -1472,7 +1472,7 @@
   "name": "Americký tank Abrams-X R/C Mould King 20036 - Military",
   "parent": "/product/stavebnice-mould-king/americky-tank-abrams-x-r_c-mould-king-20/2169",
   "price": 1463,
-  "qty": 10,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-tank-abrams-x-r_c-mould-king-20/2169"
@@ -1570,7 +1570,7 @@
   "name": "Autojeřáb Mould King 24092 - Mini World",
   "parent": "/product/stavebnice-mould-king/autojerab-mould-king-24092---mini-world/2269",
   "price": 597,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/autojerab-mould-king-24092---mini-world/2269"
@@ -1585,8 +1585,8 @@
   "name": "Automobil D. Viper Sports Mould King 10046 - Creative Idea 1:14",
   "parent": "/product/stavebnice-mould-king/automobil-d_-viper-sports-mould-king-100/2268",
   "price": 898,
-  "qty": 0,
-  "status": "Vyprodáno",
+  "qty": 1,
+  "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobil-d_-viper-sports-mould-king-100/2268"
  },
@@ -1656,7 +1656,7 @@
   "name": "Automobilový 12válcový motor LAMBO V12 s převodovkou Mould King 10202 - MKi...",
   "parent": "/product/stavebnice-mould-king/automobilovy-12valcovy-motor-lambo-v12-s/2140",
   "price": 1287,
-  "qty": 10,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-12valcovy-motor-lambo-v12-s/2140"
@@ -1750,7 +1750,7 @@
   "name": "Automobilový motor Valkyrie V12 Mould King 10224 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-motor-valkyrie-v12-mould-ki/2176",
   "price": 1072,
-  "qty": 16,
+  "qty": 15,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-motor-valkyrie-v12-mould-ki/2176"
@@ -1830,8 +1830,8 @@
   "name": "Důlní bagr R/C Mould King 17071 - Models",
   "parent": "/product/stavebnice-mould-king/dulni-bagr-r_c-mould-king-17071---models/2227",
   "price": 5304,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/dulni-bagr-r_c-mould-king-17071---models/2227"
  },
@@ -2179,7 +2179,7 @@
   "name": "Městský hasičský vůz TRUCK Mould King 24094",
   "parent": "/product/stavebnice-mould-king/mestsky-hasicsky-vuz-truck-mould-king-24/2240",
   "price": 544,
-  "qty": 9,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/mestsky-hasicsky-vuz-truck-mould-king-24/2240"
@@ -2319,7 +2319,7 @@
   "name": "Moderní oceánská plachetnice - Mould King 10190- Model Ship",
   "parent": "/product/stavebnice-mould-king/moderni-oceanska-plachetnice---mould-kin/2233",
   "price": 646,
-  "qty": 14,
+  "qty": 12,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/moderni-oceanska-plachetnice---mould-kin/2233"
@@ -2361,7 +2361,7 @@
   "name": "Nákladní R/C tahač SCA Mould King 13203 - Models",
   "parent": "/product/stavebnice-mould-king/nakladni-r_c-tahac-sca-mould-king-13203-/2177",
   "price": 2590,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/nakladni-r_c-tahac-sca-mould-king-13203-/2177"
@@ -2473,7 +2473,7 @@
   "name": "Parní lokomotiva Flying Scotsman Mould King 12044 - World Railway",
   "parent": "/product/stavebnice-mould-king/parni-lokomotiva-flying-scotsman-mould-k/2218",
   "price": 1466,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/parni-lokomotiva-flying-scotsman-mould-k/2218"
@@ -2488,7 +2488,7 @@
   "name": "Pásový bagr Mould King 24089 Mini World",
   "parent": "/product/stavebnice-mould-king/pasovy-bagr-mould-king-24089-mini-world/2236",
   "price": 519,
-  "qty": 21,
+  "qty": 18,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/pasovy-bagr-mould-king-24089-mini-world/2236"
@@ -2923,7 +2923,7 @@
   "name": "Sportovní automobil AC Cobra Mould King 10228 - Creative Idea",
   "parent": "/product/stavebnice-mould-king/sportovni-automobil-ac-cobra-mould-king-/2216",
   "price": 946,
-  "qty": 4,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/sportovni-automobil-ac-cobra-mould-king-/2216"
@@ -2967,7 +2967,7 @@
   "name": "Sportovní automobil Mould King 13120S - Models 1:10",
   "parent": "/product/stavebnice-mould-king/sportovni-automobil-mould-king-13120s---/2167",
   "price": 2626,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/sportovni-automobil-mould-king-13120s---/2167"
@@ -3146,7 +3146,7 @@
   "name": "Vesmírná loď taktický bitevník TIE Mould King 21048 - MK Stars",
   "parent": "/product/stavebnice-mould-king/vesmirna-lod-takticky-bitevnik-tie-mould/142",
   "price": 2231,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/vesmirna-lod-takticky-bitevnik-tie-mould/142"
@@ -3244,7 +3244,7 @@
   "name": "Závodní vůz formule Martin Mould King 10157 - Creative Idea",
   "parent": "/product/stavebnice-mould-king/zavodni-vuz-formule-martin-mould-king-10/2200",
   "price": 265,
-  "qty": 8,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/zavodni-vuz-formule-martin-mould-king-10/2200"
@@ -3691,7 +3691,7 @@
   "name": "Traktor s valníkem a drapákem R/C Mould King 17095",
   "parent": "/traktor-s-valnikem-a-drapakem-r/c-mould-king-17095---technika",
   "price": 3458,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/traktor-s-valnikem-a-drapakem-r/c-mould-king-17095---technika"
@@ -3968,7 +3968,7 @@
   "name": "Stavebnice květin Mould King - Flower World – Květina Tulipán poupě 24012",
   "parent": "/kvetina-flower-world-mould-king",
   "price": 113,
-  "qty": 27,
+  "qty": 26,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/kvetina-flower-world-mould-king/1983/148"
@@ -3981,7 +3981,7 @@
   "name": "Stavebnice květin Mould King - Flower World – Květina Tulipán rozkvětlý 24013",
   "parent": "/kvetina-flower-world-mould-king",
   "price": 130,
-  "qty": 12,
+  "qty": 11,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/kvetina-flower-world-mould-king/1983/149"
@@ -4007,7 +4007,7 @@
   "name": "Stavebnice květin Mould King - Flower World – Květina Tlustoklasec žlutý 24006",
   "parent": "/kvetina-flower-world-mould-king",
   "price": 100,
-  "qty": 31,
+  "qty": 30,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/kvetina-flower-world-mould-king/1983/166"
@@ -4033,7 +4033,7 @@
   "name": "Stavebnice květin Mould King - Flower World – Květina Nevěstin závoj 24004",
   "parent": "/kvetina-flower-world-mould-king",
   "price": 100,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/kvetina-flower-world-mould-king/1983/249"
@@ -4349,7 +4349,7 @@
   "name": "Stavebnice nádherných kvetoucích rostlin Botanical & Floral, Mould King - ... – Chryzantéma MK - 24118",
   "parent": "/product/stavebnice-mould-king/stavebnice-nadhernych-kvetoucich-rostlin/2206",
   "price": 374,
-  "qty": 14,
+  "qty": 13,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/stavebnice-mould-king/stavebnice-nadhernych-kvetoucich-rostlin/2206/2206/263"
@@ -4362,8 +4362,8 @@
   "name": "Stavebnice nádherných kvetoucích rostlin Botanical & Floral, Mould King - ... – Orchidej MK - 24119",
   "parent": "/product/stavebnice-mould-king/stavebnice-nadhernych-kvetoucich-rostlin/2206",
   "price": 364,
-  "qty": 12,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/variant/stavebnice-mould-king/stavebnice-nadhernych-kvetoucich-rostlin/2206/2206/264"
  },
@@ -4588,7 +4588,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Porsche 918 RSR - 27005",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 6,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/112"
@@ -4602,7 +4602,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Ferrari 488 GTB - 27006",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 4,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/113"
@@ -4658,7 +4658,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Dodge Viper ACR - 27011",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 6,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/117"
@@ -4994,8 +4994,8 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Lamborghini Sian - 27003",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 2,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/163"
  },
@@ -5106,7 +5106,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta McLaren 650S - 27043",
   "parent": "/zavodni-auto-mould-king",
   "price": 347,
-  "qty": 10,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/187"
@@ -5820,7 +5820,7 @@
   "name": "Vysokozdvižný vozík R/C Mould King 13106S - Models",
   "parent": "/vysokozdvizny-vozik-r/c-mould-king-13106---models",
   "price": 2637,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/vysokozdvizny-vozik-r/c-mould-king-13106---models"
