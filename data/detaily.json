@@ -1,7 +1,7 @@
 {
  "/-botanical--and-amp--floral---mould-king": {
   "cena_bez_dph": 387.21,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "obtiaznost": "3/5 = stavebnice zvládám",
   "params": {
    "Doporučený věk": "8 rok",
@@ -634,7 +634,7 @@
   "ean": "6972316267085",
   "figurky": 0,
   "hmotnost_g": 13675,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "14 rok",
    "EAN": "6972316267085",
@@ -877,7 +877,7 @@
  "/kvetina-flower-world-mould-king": {
   "cena_bez_dph": 82.86,
   "hmotnost_g": 130,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "130 g",
@@ -1105,7 +1105,7 @@
  "/morsky-konik-mould-king-10100---podmorsky-svet": {
   "cena_bez_dph": 457.79,
   "hmotnost_g": 870,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "870 g",
@@ -1342,6 +1342,42 @@
   "povodna_cena": null,
   "rc": "Ne",
   "rozmer": "30,1 x 24,1 x 23,5 cm",
+  "vek": "14 rok",
+  "vyrobca": "Mould King"
+ },
+ "/mould-king-10196-sportovni-automobil-utopia-1-16": {
+  "cena_bez_dph": 727.1,
+  "cislo_setu": "MK-10196",
+  "ean": "6972316269584",
+  "figurky": 0,
+  "hmotnost_g": 1320,
+  "mierka": "1:16",
+  "nacitane": "2026-12-03 19:14",
+  "obtiaznost": "3/5 = stavebnice zvládám",
+  "params": {
+   "Barva": "bílá",
+   "Doporučený věk": "14 rok",
+   "EAN": "6972316269584",
+   "Hmotnost balení": "1320 g",
+   "Kostky lze kombinovat s jinou známou značkou": "Ano",
+   "Materiál": "ABS",
+   "Měřítko": "1:16",
+   "Obtížnost sestavení": "3/5 = stavebnice zvládám",
+   "Počet dílů": "1423",
+   "Počet figurek": "0 ks",
+   "R/C ovládání": "Ne",
+   "Rozměr krabice": "30 xx 22 x 9 cm",
+   "Rozměr po sestavení": "30 x 15,1 x 7,4 cm",
+   "Zvuky": "Ne",
+   "cena bez DPH": "727,10 Kč",
+   "katalogové číslo": "MK-10196",
+   "výrobce": "Mould King",
+   "záruka": "24 měsíců"
+  },
+  "pocet_dielov": 1423,
+  "povodna_cena": null,
+  "rc": "Ne",
+  "rozmer": "30 x 15,1 x 7,4 cm",
   "vek": "14 rok",
   "vyrobca": "Mould King"
  },
@@ -3611,7 +3647,7 @@
   "cena_bez_dph": 4113.87,
   "figurky": 0,
   "hmotnost_g": 4600,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Baterie dálkového ovládání": "2x AAA",
    "Doporučený věk": "14 rok",
@@ -4317,7 +4353,7 @@
  "/product/stavebnice-mould-king/fantasticka-priroda---hmyz-mould-king/2150": {
   "cena_bez_dph": 238.81,
   "hmotnost_g": 880,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "880 g",
@@ -4335,7 +4371,7 @@
  "/product/stavebnice-mould-king/fantasticka-priroda---podmorsky-svet-mou/2149": {
   "cena_bez_dph": 272.25,
   "hmotnost_g": 280,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "280 g",
@@ -6995,7 +7031,7 @@
  "/product/stavebnice-mould-king/stavebnice-mini-kvetin-v-kvetinaci-botan/2205": {
   "cena_bez_dph": 120.27,
   "hmotnost_g": 125,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "obtiaznost": "1/5 = pro začátečníky",
   "params": {
    "Doporučený věk": "8 rok",
@@ -7014,7 +7050,7 @@
  "/product/stavebnice-mould-king/stavebnice-nadhernych-kvetoucich-rostlin/2206": {
   "cena_bez_dph": 300.85,
   "hmotnost_g": 320,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "obtiaznost": "2/5 = už to trochu umím",
   "params": {
    "Doporučený věk": "8 rok",
@@ -7069,7 +7105,7 @@
  },
  "/product/stavebnice-mould-king/svetelny-mec-mould-king---creative-idea/2122": {
   "cena_bez_dph": 982.8,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "14 rok",
    "Kostky lze kombinovat s jinou známou značkou": "Ano",
@@ -7762,7 +7798,7 @@
  "/robot--and-quot-mecha-and-quot--mould-king-93003": {
   "cena_bez_dph": 486.48,
   "hmotnost_g": 730,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "730 g",
@@ -7814,7 +7850,7 @@
  "/roboticky-rc-pes-mould-king-15066---technika": {
   "cena_bez_dph": 998.21,
   "hmotnost_g": 1340,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Baterie dálkového ovládání": "2x AAA",
    "Doporučený věk": "8 rok",
@@ -8505,7 +8541,7 @@
  "/svet-hmyzu-mould-king": {
   "cena_bez_dph": 440.5,
   "hmotnost_g": 880,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "880 g",
@@ -8766,7 +8802,7 @@
  "/vaza-s-kvetinami": {
   "cena_bez_dph": 604.82,
   "hmotnost_g": 1100,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "1100 g",
@@ -8909,7 +8945,7 @@
  "/zavodni-auto-mould-king": {
   "cena_bez_dph": 263.72,
   "hmotnost_g": 460,
-  "nacitane": "2026-12-02 17:11",
+  "nacitane": "2026-12-03 19:14",
   "params": {
    "Doporučený věk": "8 rok",
    "Hmotnost balení": "+/- 460 g",
