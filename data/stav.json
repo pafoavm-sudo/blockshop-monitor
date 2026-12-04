@@ -64,7 +64,7 @@
   "name": "Americký tank M24 Chaffee R/C Mould King 20043 - Military",
   "parent": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military",
   "price": 1179,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military"
@@ -135,8 +135,8 @@
   "name": "Automobil Bugatti 50T Mould King 13080S - Models",
   "parent": "/automobil-veteran-50t",
   "price": 2407,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/automobil-veteran-50t"
  },
@@ -149,8 +149,8 @@
   "name": "Automobil Vintage K 500 Mould King 10003 - Creative idea",
   "parent": "/automobil-vintage-k-500-mould-king-10003---creative-idea",
   "price": 863,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/automobil-vintage-k-500-mould-king-10003---creative-idea"
  },
@@ -431,7 +431,7 @@
   "name": "Luxusní veterán Cadi-Elrado Mould King 10012 - Models",
   "parent": "/luxusni-veteran-cadillac-eldorado-mould-king-10012---models",
   "price": 965,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/luxusni-veteran-cadillac-eldorado-mould-king-10012---models"
@@ -511,7 +511,7 @@
   "name": "Automobilový motor V8 Mould King 10088 - MKingEngine",
   "parent": "/mould-king-10088-automobilovy-motor-v8",
   "price": 698,
-  "qty": 3,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10088-automobilovy-motor-v8"
@@ -539,7 +539,7 @@
   "name": "Automobil hypersport Kai-Ronn 1:12 Mould King 10111 - Creative Idea",
   "parent": "/mould-king-10111-automobil-hypersport-kai-ronn",
   "price": 935,
-  "qty": 14,
+  "qty": 13,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10111-automobil-hypersport-kai-ronn"
@@ -553,8 +553,8 @@
   "name": "Automobil Skyline GTR R34 Mould King 10113 - Creative Idea 1:12",
   "parent": "/mould-king-10113-automobil-skyline-gtr-r34",
   "price": 1096,
-  "qty": 2,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10113-automobil-skyline-gtr-r34"
  },
@@ -581,7 +581,7 @@
   "name": "Tankový motor V8 Mould King 10182 - MKing Engine",
   "parent": "/mould-king-10182-stavebnice-tankovy-motor-v8",
   "price": 2189,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10182-stavebnice-tankovy-motor-v8"
@@ -637,7 +637,7 @@
   "name": "Japonský sportovní automobil 1990 NSX Mould King 10271 - Creative Idea",
   "parent": "/mould-king-10271-japonsky-sportovni-automobil-1990-nsx",
   "price": 981,
-  "qty": 5,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10271-japonsky-sportovni-automobil-1990-nsx"
@@ -828,7 +828,7 @@
   "name": "Nákladní tahač FH16 R/C Mould King 19015S - Models",
   "parent": "/mould-king-19015s-rc-nakladni-tahac-fh16",
   "price": 5915,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-19015s-rc-nakladni-tahac-fh16"
@@ -938,7 +938,7 @@
   "name": "Mould King 24130 Květinové aranžmá z růží a nevěstina závoje",
   "parent": "/mould-king-24130-kvetinove-aranzma-ruzi-nevestina-zavoje",
   "price": 688,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-24130-kvetinove-aranzma-ruzi-nevestina-zavoje"
@@ -1023,7 +1023,7 @@
   "name": "Odtahový vůz Mould King 17011 - Models",
   "parent": "/odtahovy-vuz-mould-king-17011---models",
   "price": 1234,
-  "qty": 4,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/odtahovy-vuz-mould-king-17011---models"
@@ -1160,8 +1160,8 @@
   "name": "Přívěs k tahači R/C Mould King 19015T - Models",
   "parent": "/prives-k-tahaci-r/c-mould-king-19005t---models",
   "price": 4133,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/prives-k-tahaci-r/c-mould-king-19005t---models"
  },
@@ -1500,8 +1500,8 @@
   "name": "Americký tank Challenger 2 R/C Mould King 20037 - Military",
   "parent": "/product/stavebnice-mould-king/americky-tank-challenger-2--r_c-mould-ki/2118",
   "price": 1278,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-tank-challenger-2--r_c-mould-ki/2118"
  },
@@ -1514,8 +1514,8 @@
   "name": "Americký truck Mould King 10037 - Creative Idea",
   "parent": "/product/stavebnice-mould-king/americky-truck-mould-king-10037---creati/2198",
   "price": 1668,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-truck-mould-king-10037---creati/2198"
  },
@@ -2005,7 +2005,7 @@
   "name": "Klasický luxusní automobil Zenburg Convertible Mould King 10114 - Creative ...",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209",
   "price": 1097,
-  "qty": 9,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209"
@@ -2660,7 +2660,7 @@
   "name": "Rozšiřující balíček Dynamic k automobilu AMG GT - Mould King 13123D a 13126...",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115",
   "price": 722,
-  "qty": 13,
+  "qty": 12,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115"
@@ -2871,8 +2871,8 @@
   "name": "Rozšiřující balíček Dynamic pack k automobilu Bugatti 50T - Mould King 1308...",
   "parent": "/product/stavebnice-mould-king/rozsirujici-balicek-dynamic-pack-k-autom/2042",
   "price": 765,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/rozsirujici-balicek-dynamic-pack-k-autom/2042"
  },
@@ -3094,7 +3094,7 @@
   "name": "Traktor nakladač s vlečkou | Mould King 24093",
   "parent": "/product/stavebnice-mould-king/traktor-nakladac-s-vleckou-_-mould-king-/2249",
   "price": 434,
-  "qty": 33,
+  "qty": 32,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/traktor-nakladac-s-vleckou-_-mould-king-/2249"
@@ -4617,8 +4617,8 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Ferrari 488 GTB - 27006",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/113"
  },
@@ -5583,7 +5583,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Gordon Muray T.50s - 27106",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 53,
+  "qty": 52,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/271"
