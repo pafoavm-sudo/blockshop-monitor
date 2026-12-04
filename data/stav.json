@@ -511,7 +511,7 @@
   "name": "Automobilový motor V8 Mould King 10088 - MKingEngine",
   "parent": "/mould-king-10088-automobilovy-motor-v8",
   "price": 698,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10088-automobilovy-motor-v8"
@@ -525,7 +525,7 @@
   "name": "Přístav pro rybářské lodě Mould King 10110 - Creative Idea",
   "parent": "/mould-king-10110-stavebnice-pristav-rybarske-lode",
   "price": 738,
-  "qty": 10,
+  "qty": 9,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10110-stavebnice-pristav-rybarske-lode"
@@ -539,7 +539,7 @@
   "name": "Automobil hypersport Kai-Ronn 1:12 Mould King 10111 - Creative Idea",
   "parent": "/mould-king-10111-automobil-hypersport-kai-ronn",
   "price": 935,
-  "qty": 15,
+  "qty": 14,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10111-automobil-hypersport-kai-ronn"
@@ -994,8 +994,8 @@
   "name": "Německý těžký tank Tiger I R/C Mould King 20014 - Military",
   "parent": "/nemecky-tezky-tank-tiger-i-r/c-mould-king-20014---military",
   "price": 1303,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/nemecky-tezky-tank-tiger-i-r/c-mould-king-20014---military"
  },
@@ -1023,7 +1023,7 @@
   "name": "Odtahový vůz Mould King 17011 - Models",
   "parent": "/odtahovy-vuz-mould-king-17011---models",
   "price": 1234,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/odtahovy-vuz-mould-king-17011---models"
@@ -1447,7 +1447,7 @@
   "name": "Americký automobil Firebird Mould King® 10029 - Creative idea 1:16",
   "parent": "/product/stavebnice-mould-king/americky-automobil-firebird-mould-king__/2229",
   "price": 998,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-automobil-firebird-mould-king__/2229"
@@ -1644,8 +1644,8 @@
   "name": "Automobil Senna GTR Mould King 10007 - Creative Idea 1:12",
   "parent": "/product/stavebnice-mould-king/automobil-senna-gtr--mould-king-10007---/2250",
   "price": 968,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobil-senna-gtr--mould-king-10007---/2250"
  },
@@ -1671,7 +1671,7 @@
   "name": "Automobilový 12válcový motor LAMBO V12 s převodovkou Mould King 10202 - MKi...",
   "parent": "/product/stavebnice-mould-king/automobilovy-12valcovy-motor-lambo-v12-s/2140",
   "price": 1287,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-12valcovy-motor-lambo-v12-s/2140"
@@ -2268,7 +2268,7 @@
   "name": "Hasičské záchranné vozidlo ATV R/C Mould King 23003 - Models",
   "parent": "/product/stavebnice-mould-king/models/hasicske-zachranne-vozidlo-atv-r_c-mould/2153",
   "price": 2787,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/models/hasicske-zachranne-vozidlo-atv-r_c-mould/2153"
@@ -2361,7 +2361,7 @@
   "name": "Motor Formule 1 V6 STR13 Mould King 10188 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/motor-formule-1-v6-str13-mould-king-1018/2251",
   "price": 1031,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/motor-formule-1-v6-str13-mould-king-1018/2251"
@@ -2488,8 +2488,8 @@
   "name": "Parní lokomotiva Flying Scotsman Mould King 12044 - World Railway",
   "parent": "/product/stavebnice-mould-king/parni-lokomotiva-flying-scotsman-mould-k/2218",
   "price": 1466,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/parni-lokomotiva-flying-scotsman-mould-k/2218"
  },
@@ -2634,8 +2634,8 @@
   "name": "Powered Modul 6.0 s ovladačem Mould King M-0019 Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/powered-modul-6_0-s-ovladacem-mould-king/2046",
   "price": 831,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/powered-modul-6_0-s-ovladacem-mould-king/2046"
  },
@@ -2660,7 +2660,7 @@
   "name": "Rozšiřující balíček Dynamic k automobilu AMG GT - Mould King 13123D a 13126...",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115",
   "price": 722,
-  "qty": 14,
+  "qty": 13,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115"
@@ -2832,7 +2832,7 @@
   "name": "Rekreační luxusní loď Turquoise Yacht Mould King 10197",
   "parent": "/product/stavebnice-mould-king/rekreacni-luxusni-lod-turquoise-yacht-mo/2287",
   "price": 632,
-  "qty": 12,
+  "qty": 11,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/rekreacni-luxusni-lod-turquoise-yacht-mo/2287"
@@ -3052,7 +3052,7 @@
   "name": "Bagr R/C Mould King 13112 - Models",
   "parent": "/product/stavebnice-mould-king/technika/bagr-r_c-mould-king-13112---models/1947",
   "price": 2920,
-  "qty": 5,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/technika/bagr-r_c-mould-king-13112---models/1947"
