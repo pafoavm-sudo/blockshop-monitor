@@ -431,7 +431,7 @@
   "name": "Luxusní veterán Cadi-Elrado Mould King 10012 - Models",
   "parent": "/luxusni-veteran-cadillac-eldorado-mould-king-10012---models",
   "price": 965,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/luxusni-veteran-cadillac-eldorado-mould-king-10012---models"
@@ -511,8 +511,8 @@
   "name": "Automobilový motor V8 Mould King 10088 - MKingEngine",
   "parent": "/mould-king-10088-automobilovy-motor-v8",
   "price": 698,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10088-automobilovy-motor-v8"
  },
@@ -1023,7 +1023,7 @@
   "name": "Odtahový vůz Mould King 17011 - Models",
   "parent": "/odtahovy-vuz-mould-king-17011---models",
   "price": 1234,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/odtahovy-vuz-mould-king-17011---models"
@@ -2334,7 +2334,7 @@
   "name": "Moderní oceánská plachetnice - Mould King 10190- Model Ship",
   "parent": "/product/stavebnice-mould-king/moderni-oceanska-plachetnice---mould-kin/2233",
   "price": 646,
-  "qty": 11,
+  "qty": 10,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/moderni-oceanska-plachetnice---mould-kin/2233"
@@ -2791,7 +2791,7 @@
   "name": "Radiální letecký motor Mould King 10233 - MK Engine",
   "parent": "/product/stavebnice-mould-king/radialni-letecky-motor-mould-king-10233-/2243",
   "price": 2992,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/radialni-letecky-motor-mould-king-10233-/2243"
@@ -3638,7 +3638,7 @@
   "name": "Strom peněz pro štěstí Mould King 10063 - Flower World",
   "parent": "/strom-penez-mould-king-10063---flower-world",
   "price": 527,
-  "qty": 20,
+  "qty": 19,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/strom-penez-mould-king-10063---flower-world"
@@ -4967,7 +4967,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Mazda RX-7 FC35 - 27015",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/160"
