@@ -1023,8 +1023,8 @@
   "name": "Odtahový vůz Mould King 17011 - Models",
   "parent": "/odtahovy-vuz-mould-king-17011---models",
   "price": 1234,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/odtahovy-vuz-mould-king-17011---models"
  },
@@ -1658,7 +1658,7 @@
   "name": "Automobil Zonda R Mould King 10041 - Creative idea 1:14",
   "parent": "/product/stavebnice-mould-king/automobil-zonda-r-mould-king-10041---cre/2165",
   "price": 845,
-  "qty": 13,
+  "qty": 12,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobil-zonda-r-mould-king-10041---cre/2165"
@@ -2005,7 +2005,7 @@
   "name": "Klasický luxusní automobil Zenburg Convertible Mould King 10114 - Creative ...",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209",
   "price": 1097,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209"
@@ -2660,7 +2660,7 @@
   "name": "Rozšiřující balíček Dynamic k automobilu AMG GT - Mould King 13123D a 13126...",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115",
   "price": 722,
-  "qty": 12,
+  "qty": 11,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115"
@@ -3638,7 +3638,7 @@
   "name": "Strom peněz pro štěstí Mould King 10063 - Flower World",
   "parent": "/strom-penez-mould-king-10063---flower-world",
   "price": 527,
-  "qty": 19,
+  "qty": 17,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/strom-penez-mould-king-10063---flower-world"
