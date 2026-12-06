@@ -64,7 +64,7 @@
   "name": "Americký tank M24 Chaffee R/C Mould King 20043 - Military",
   "parent": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military",
   "price": 1179,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military"
@@ -1091,8 +1091,8 @@
   "name": "Pirátská loď Pomsta Královny Anny Mould King 13109S - Models",
   "parent": "/piratska-lod-pomsta-mould-king-13109---models",
   "price": 2374,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/piratska-lod-pomsta-mould-king-13109---models"
  },
@@ -1418,7 +1418,7 @@
   "name": "Automobil GTO The Goat Mould King 10199 - Creative Idea 1:14",
   "parent": "/product/stavebnice-mould-king/-automobil-gto-the-goat-mould-king-10199/2173",
   "price": 1089,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/-automobil-gto-the-goat-mould-king-10199/2173"
@@ -1487,7 +1487,7 @@
   "name": "Americký tank Abrams-X R/C Mould King 20036 - Military",
   "parent": "/product/stavebnice-mould-king/americky-tank-abrams-x-r_c-mould-king-20/2169",
   "price": 1463,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-tank-abrams-x-r_c-mould-king-20/2169"
@@ -1831,7 +1831,7 @@
   "name": "Buldozer R/C Mould King model 13122S - Technika",
   "parent": "/product/stavebnice-mould-king/buldozer-r_c-mould-king-model-13122s---t/129",
   "price": 2578,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/buldozer-r_c-mould-king-model-13122s---t/129"
@@ -2005,7 +2005,7 @@
   "name": "Klasický luxusní automobil Zenburg Convertible Mould King 10114 - Creative ...",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209",
   "price": 1097,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209"
@@ -2019,7 +2019,7 @@
   "name": "Klasický sportovní automobil 300SL Mould King 10005 - Creative Idea 1:16",
   "parent": "/product/stavebnice-mould-king/klasicky-sportovni-automobil-300sl-mould/2157",
   "price": 810,
-  "qty": 24,
+  "qty": 23,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-sportovni-automobil-300sl-mould/2157"
@@ -2127,7 +2127,7 @@
   "name": "Letecký proudový motor Mould King 10216 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/letecky-proudovy-motor-mould-king-10216-/2172",
   "price": 1300,
-  "qty": 3,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/letecky-proudovy-motor-mould-king-10216-/2172"
@@ -2194,7 +2194,7 @@
   "name": "Městský hasičský vůz TRUCK Mould King 24094",
   "parent": "/product/stavebnice-mould-king/mestsky-hasicsky-vuz-truck-mould-king-24/2240",
   "price": 544,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/mestsky-hasicsky-vuz-truck-mould-king-24/2240"
@@ -2225,7 +2225,7 @@
   "name": "Mobilní R/C raketové odpalovací zažízení MLV-8x4 Mould King 20044 - Militar...",
   "parent": "/product/stavebnice-mould-king/mobilni-r_c-raketove-odpalovaci-zazizeni/2189",
   "price": 4449,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/mobilni-r_c-raketove-odpalovaci-zazizeni/2189"
@@ -2240,8 +2240,8 @@
   "name": "Mobilní raketové odpalovací zažízení CJ-10 R/C Mould King 20008 - Military",
   "parent": "/product/stavebnice-mould-king/mobilni-raketove-odpalovaci-zazizeni-cj-/2102",
   "price": 6257,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/mobilni-raketove-odpalovaci-zazizeni-cj-/2102"
  },
@@ -3404,7 +3404,7 @@
   "name": "Samopal Thompson Mould King 14022 - Military",
   "parent": "/samopal-thompson-mould-king-14022---military",
   "price": 1142,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/samopal-thompson-mould-king-14022---military"
@@ -3470,7 +3470,7 @@
   "name": "Sovětský těžký tank KV-2 R/C Mould King 20026 - Military",
   "parent": "/sovetsky-tezky-tank-kv-2-r/c-mould-king-20026---military",
   "price": 1265,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/sovetsky-tezky-tank-kv-2-r/c-mould-king-20026---military"
