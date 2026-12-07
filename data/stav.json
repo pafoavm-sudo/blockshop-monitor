@@ -525,7 +525,7 @@
   "name": "Přístav pro rybářské lodě Mould King 10110 - Creative Idea",
   "parent": "/mould-king-10110-stavebnice-pristav-rybarske-lode",
   "price": 738,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10110-stavebnice-pristav-rybarske-lode"
@@ -665,7 +665,7 @@
   "name": "Americký retro kabriolet F250 GT Mould King 10278 - Creative Idea 1:12",
   "parent": "/mould-king-10278-americky-retro-kabriolet-f250gt",
   "price": 996,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10278-americky-retro-kabriolet-f250gt"
@@ -1134,8 +1134,8 @@
   "name": "Pneumatický nákladní vůz R/C Mould King 19007 - Models",
   "parent": "/pneumaticky-nakladni-vuz-mould-king-19007---models",
   "price": 3755,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/pneumaticky-nakladni-vuz-mould-king-19007---models"
  },
@@ -1418,7 +1418,7 @@
   "name": "Automobil GTO The Goat Mould King 10199 - Creative Idea 1:14",
   "parent": "/product/stavebnice-mould-king/-automobil-gto-the-goat-mould-king-10199/2173",
   "price": 1089,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/-automobil-gto-the-goat-mould-king-10199/2173"
@@ -1447,7 +1447,7 @@
   "name": "Americký automobil Firebird Mould King® 10029 - Creative idea 1:16",
   "parent": "/product/stavebnice-mould-king/americky-automobil-firebird-mould-king__/2229",
   "price": 998,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/americky-automobil-firebird-mould-king__/2229"
@@ -1671,7 +1671,7 @@
   "name": "Automobilový 12válcový motor LAMBO V12 s převodovkou Mould King 10202 - MKi...",
   "parent": "/product/stavebnice-mould-king/automobilovy-12valcovy-motor-lambo-v12-s/2140",
   "price": 1287,
-  "qty": 5,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-12valcovy-motor-lambo-v12-s/2140"
@@ -1697,7 +1697,7 @@
   "name": "Automobilový 8válcový motor FE V8 Mould King 10204 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-8valcovy-motor-fe-v8-mould-/2141",
   "price": 842,
-  "qty": 18,
+  "qty": 17,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-8valcovy-motor-fe-v8-mould-/2141"
@@ -1765,7 +1765,7 @@
   "name": "Automobilový motor Valkyrie V12 Mould King 10224 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-motor-valkyrie-v12-mould-ki/2176",
   "price": 1072,
-  "qty": 13,
+  "qty": 12,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-motor-valkyrie-v12-mould-ki/2176"
@@ -2460,7 +2460,7 @@
   "name": "Netopýří automobil Mould King 10020S- Models",
   "parent": "/product/stavebnice-mould-king/netopyri-automobil-mould-king-10020s--mo/2174",
   "price": 335,
-  "qty": 31,
+  "qty": 29,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/netopyri-automobil-mould-king-10020s--mo/2174"
@@ -2569,7 +2569,7 @@
   "name": "Elektromotor Hall – Mould King typ HM (velikost M) - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-hall-___-mould-king-typ-hm-/2264",
   "price": 200,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-hall-___-mould-king-typ-hm-/2264"
@@ -2582,7 +2582,7 @@
   "name": "Elektromotor Hall – Mould King typ HXL (velikost XL) - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-hall-___-mould-king-typ-hxl/2265",
   "price": 219,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-hall-___-mould-king-typ-hxl/2265"
@@ -2595,7 +2595,7 @@
   "name": "Elektromotor L Šedý Mould King M-0003 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-l-sedy-mould-king-m-0003---/2143",
   "price": 145,
-  "qty": 5,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-l-sedy-mould-king-m-0003---/2143"
@@ -2608,7 +2608,7 @@
   "name": "Elektromotor M šedý Mould King M-0004 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-m-sedy-mould-king-m-0004---/2202",
   "price": 134,
-  "qty": 9,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-m-sedy-mould-king-m-0004---/2202"
@@ -2660,7 +2660,7 @@
   "name": "Rozšiřující balíček Dynamic k automobilu AMG GT - Mould King 13123D a 13126...",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115",
   "price": 722,
-  "qty": 11,
+  "qty": 10,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115"
@@ -3470,7 +3470,7 @@
   "name": "Sovětský těžký tank KV-2 R/C Mould King 20026 - Military",
   "parent": "/sovetsky-tezky-tank-kv-2-r/c-mould-king-20026---military",
   "price": 1265,
-  "qty": 6,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/sovetsky-tezky-tank-kv-2-r/c-mould-king-20026---military"
@@ -4603,7 +4603,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Porsche 918 RSR - 27005",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/112"
@@ -4841,7 +4841,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Mitsubishi Eclipse GS - 27033",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/129"
