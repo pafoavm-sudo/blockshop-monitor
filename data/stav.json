@@ -230,7 +230,7 @@
   "name": "Cestovní motocykl GL 1800 Gold Wing Mould King 23001 - Models",
   "parent": "/cestovni-motocykl-gl-1800-gold-wing-mould-king---23001",
   "price": 1016,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/cestovni-motocykl-gl-1800-gold-wing-mould-king---23001"
@@ -270,8 +270,8 @@
   "name": "Dieselová lokomotiva EMD F7 s vagonem R/C Mould King 12018 - World Railway",
   "parent": "/dieselova-lokomotiva-emd-f7-s-vagonem-mould-king-12018---world-railway",
   "price": 2024,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/dieselova-lokomotiva-emd-f7-s-vagonem-mould-king-12018---world-railway"
  },
@@ -498,8 +498,8 @@
   "name": "Mostní tank R/C Mould King 20002 - Military",
   "parent": "/mostni-tank-r/c-mould-king-20002---military",
   "price": 4167,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mostni-tank-r/c-mould-king-20002---military"
  },
@@ -581,7 +581,7 @@
   "name": "Tankový motor V8 Mould King 10182 - MKing Engine",
   "parent": "/mould-king-10182-stavebnice-tankovy-motor-v8",
   "price": 2189,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10182-stavebnice-tankovy-motor-v8"
@@ -1064,7 +1064,7 @@
   "name": "Pásový hydraulický buldozer Mould King 19019 - MKingEngineering",
   "parent": "/pasovy-hydraulicky-buldozer-mould-king-19019---mkingengineering",
   "price": 1449,
-  "qty": 12,
+  "qty": 9,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/pasovy-hydraulicky-buldozer-mould-king-19019---mkingengineering"
@@ -1286,8 +1286,8 @@
   "name": "Závodní automobil Audi Quattro S1 Sport 1984 YC-23043 Bole Brick 1:8",
   "parent": "/product/dalsi-stavebnice/zavodni-automobil-audi-quattro-s1-sport-/2186",
   "price": 4578,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/dalsi-stavebnice/zavodni-automobil-audi-quattro-s1-sport-/2186"
  },
@@ -1585,7 +1585,7 @@
   "name": "Autojeřáb Mould King 24092 - Mini World",
   "parent": "/product/stavebnice-mould-king/autojerab-mould-king-24092---mini-world/2269",
   "price": 597,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/autojerab-mould-king-24092---mini-world/2269"
@@ -1738,7 +1738,7 @@
   "name": "Automobilový motor Mercedes AMG V8 Twin-turbo Mould King 10168 - MKing Engi...",
   "parent": "/product/stavebnice-mould-king/automobilovy-motor-mercedes-amg-v8-twin-/2104",
   "price": 2824,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-motor-mercedes-amg-v8-twin-/2104"
@@ -2391,7 +2391,7 @@
   "name": "Nákladní terénní vozidlo Kolos 8x8 R/C Mould King 20040 - Military",
   "parent": "/product/stavebnice-mould-king/nakladni-terenni-vozidlo-kolos-8x8--r_c-/2117",
   "price": 4988,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/nakladni-terenni-vozidlo-kolos-8x8--r_c-/2117"
@@ -2791,7 +2791,7 @@
   "name": "Radiální letecký motor Mould King 10233 - MK Engine",
   "parent": "/product/stavebnice-mould-king/radialni-letecky-motor-mould-king-10233-/2243",
   "price": 2992,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/radialni-letecky-motor-mould-king-10233-/2243"
@@ -3161,8 +3161,8 @@
   "name": "Vesmírná loď taktický bitevník TIE Mould King 21048 - MK Stars",
   "parent": "/product/stavebnice-mould-king/vesmirna-lod-takticky-bitevnik-tie-mould/142",
   "price": 2231,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/vesmirna-lod-takticky-bitevnik-tie-mould/142"
  },
@@ -3245,7 +3245,7 @@
   "name": "Závodní vůz Formule F1 Mould King 10035 -Creative Idea",
   "parent": "/product/stavebnice-mould-king/zavodni-vuz-formule-f1-mould-king-10035-/2175",
   "price": 1289,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/zavodni-vuz-formule-f1-mould-king-10035-/2175"
@@ -3287,7 +3287,7 @@
   "name": "Rebelský terénní R/C truck Mould King 18006 - Models",
   "parent": "/rebelsky-terenni-r/c-tahac-mould-king-18006---models",
   "price": 2467,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/rebelsky-terenni-r/c-tahac-mould-king-18006---models"
@@ -3365,7 +3365,7 @@
   "name": "Rozšiřující balíček Dynamic pack k automobilu Wrangler - Mould King 13124D",
   "parent": "/rozsirujici-balicek-dynamic-pack-k-automobilu-wrangler---mould-king-1324d-",
   "price": 1265,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/rozsirujici-balicek-dynamic-pack-k-automobilu-wrangler---mould-king-1324d-"
@@ -3404,7 +3404,7 @@
   "name": "Samopal Thompson Mould King 14022 - Military",
   "parent": "/samopal-thompson-mould-king-14022---military",
   "price": 1142,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/samopal-thompson-mould-king-14022---military"
@@ -3851,7 +3851,7 @@
   "name": "Extrémně silný hydraulický jeřáb Liebherr LTM 11200 Mould King – Barva Bílá - MK 17007",
   "parent": "/extremne-silny-hydraulicky-jerab-lieboherr-ltm-11200-mould-king-17008---models",
   "price": 10598,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/extremne-silny-hydraulicky-jerab-lieboherr-ltm-11200-mould-king-17008---models/2053/206"
@@ -4178,7 +4178,7 @@
   "name": "Robotický R/C pes Dynamics Mould King - Technika – Barva Červená MK-15067S",
   "parent": "/roboticky-rc-pes-mould-king-15066---technika",
   "price": 1214,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/roboticky-rc-pes-mould-king-15066---technika/1952/106"
@@ -4911,7 +4911,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Ferrari F40 - 27038",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/134"
@@ -5443,7 +5443,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Aston Martin DBS - 27063",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/238"
