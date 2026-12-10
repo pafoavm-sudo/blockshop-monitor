@@ -390,7 +390,7 @@
   "name": "Lehká útočná puška QBZ-95 Mould King 14005 - Military",
   "parent": "/lehka-utocna-puska-qbz-95-mould-king--14005---military",
   "price": 843,
-  "qty": 26,
+  "qty": 24,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/lehka-utocna-puska-qbz-95-mould-king--14005---military"
@@ -609,7 +609,7 @@
   "name": "Motor L4 s turbodmychadlem 4G63T Mould King 10235 - MKing Engine",
   "parent": "/mould-king-10235-motor-l4-4g63t-turbo",
   "price": 886,
-  "qty": 20,
+  "qty": 19,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10235-motor-l4-4g63t-turbo"
@@ -1697,7 +1697,7 @@
   "name": "Automobilový 8válcový motor FE V8 Mould King 10204 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-8valcovy-motor-fe-v8-mould-/2141",
   "price": 842,
-  "qty": 16,
+  "qty": 14,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-8valcovy-motor-fe-v8-mould-/2141"
@@ -1765,7 +1765,7 @@
   "name": "Automobilový motor Valkyrie V12 Mould King 10224 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-motor-valkyrie-v12-mould-ki/2176",
   "price": 1072,
-  "qty": 12,
+  "qty": 11,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-motor-valkyrie-v12-mould-ki/2176"
@@ -1991,7 +1991,7 @@
   "name": "Klasický luxusní automobil Fantom Mould King 10115 - Creative Idea 1:16",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-fantom-mould-/2158",
   "price": 734,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-fantom-mould-/2158"
@@ -2005,8 +2005,8 @@
   "name": "Klasický luxusní automobil Zenburg Convertible Mould King 10114 - Creative ...",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209",
   "price": 1097,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-zenburg-conve/2209"
  },
@@ -2019,7 +2019,7 @@
   "name": "Klasický sportovní automobil 300SL Mould King 10005 - Creative Idea 1:16",
   "parent": "/product/stavebnice-mould-king/klasicky-sportovni-automobil-300sl-mould/2157",
   "price": 810,
-  "qty": 23,
+  "qty": 21,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-sportovni-automobil-300sl-mould/2157"
@@ -2608,7 +2608,7 @@
   "name": "Elektromotor M šedý Mould King M-0004 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-m-sedy-mould-king-m-0004---/2202",
   "price": 134,
-  "qty": 7,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-m-sedy-mould-king-m-0004---/2202"
@@ -2660,7 +2660,7 @@
   "name": "Rozšiřující balíček Dynamic k automobilu AMG GT - Mould King 13123D a 13126...",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115",
   "price": 722,
-  "qty": 10,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115"
@@ -2778,8 +2778,8 @@
   "name": "R/C Buldozer PR766 Mould King 17049S - Technika",
   "parent": "/product/stavebnice-mould-king/r_c-buldozer-pr766-mould-king-17049s---t/2146",
   "price": 5195,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/r_c-buldozer-pr766-mould-king-17049s---t/2146"
  },
@@ -3203,7 +3203,7 @@
   "name": "Závodní formule RB20 Mould King 13207 - Models 1:8",
   "parent": "/product/stavebnice-mould-king/zavodni-formule-rb20-mould-king-13207---/2220",
   "price": 1712,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/zavodni-formule-rb20-mould-king-13207---/2220"
