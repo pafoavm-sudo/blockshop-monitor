@@ -64,7 +64,7 @@
   "name": "Americký tank M24 Chaffee R/C Mould King 20043 - Military",
   "parent": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military",
   "price": 1179,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military"
@@ -121,7 +121,7 @@
   "name": "Automobil Silver Cloud Mould King 10006 - Creative Idea",
   "parent": "/automobil-silver-cloud-mould-king-10006---creative-idea",
   "price": 944,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/automobil-silver-cloud-mould-king-10006---creative-idea"
@@ -581,7 +581,7 @@
   "name": "Tankový motor V8 Mould King 10182 - MKing Engine",
   "parent": "/mould-king-10182-stavebnice-tankovy-motor-v8",
   "price": 2189,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10182-stavebnice-tankovy-motor-v8"
@@ -2254,7 +2254,7 @@
   "name": "Auto Flame monster truck R/C Mould King 18008",
   "parent": "/product/stavebnice-mould-king/models/auto-flame-monster-truck-r_c--mould-king/2252",
   "price": 1897,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/models/auto-flame-monster-truck-r_c--mould-king/2252"
@@ -2419,7 +2419,7 @@
   "name": "Nástěnná dekorace Páv Mould King 10149 - Creative Idea",
   "parent": "/product/stavebnice-mould-king/nastenna-dekorace-pav-mould-king-10149--/2254",
   "price": 398,
-  "qty": 18,
+  "qty": 17,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/nastenna-dekorace-pav-mould-king-10149--/2254"
@@ -2660,7 +2660,7 @@
   "name": "Rozšiřující balíček Dynamic k automobilu AMG GT - Mould King 13123D a 13126...",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115",
   "price": 722,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115"
@@ -3352,7 +3352,7 @@
   "name": "Rozšiřující balíček Dynamic pack k automobilu McLaren 720S - Mould King 131...",
   "parent": "/rozsirujici-balicek-dynamic-pack-k-automobilu-mclaren-720s---mould-king-13167d",
   "price": 884,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/rozsirujici-balicek-dynamic-pack-k-automobilu-mclaren-720s---mould-king-13167d"
@@ -3404,8 +3404,8 @@
   "name": "Samopal Thompson Mould King 14022 - Military",
   "parent": "/samopal-thompson-mould-king-14022---military",
   "price": 1142,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/samopal-thompson-mould-king-14022---military"
  },
@@ -3638,7 +3638,7 @@
   "name": "Strom peněz pro štěstí Mould King 10063 - Flower World",
   "parent": "/strom-penez-mould-king-10063---flower-world",
   "price": 527,
-  "qty": 16,
+  "qty": 14,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/strom-penez-mould-king-10063---flower-world"
