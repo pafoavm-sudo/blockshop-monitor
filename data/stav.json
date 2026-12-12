@@ -539,7 +539,7 @@
   "name": "Automobil hypersport Kai-Ronn 1:12 Mould King 10111 - Creative Idea",
   "parent": "/mould-king-10111-automobil-hypersport-kai-ronn",
   "price": 935,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10111-automobil-hypersport-kai-ronn"
@@ -746,7 +746,7 @@
   "name": "R/C automobil Cobra Mould King 13215",
   "parent": "/mould-king-13215-rc-auto-cobra-roadster",
   "price": 2040,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-13215-rc-auto-cobra-roadster"
@@ -1036,7 +1036,7 @@
   "name": "Parní lokomotiva R/C Mould King 12032 - World Railway",
   "parent": "/parni-lokomotiva-r/c-mould-king-12032---world-railway",
   "price": 1457,
-  "qty": 1,
+  "qty": null,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/parni-lokomotiva-r/c-mould-king-12032---world-railway"
@@ -1173,7 +1173,7 @@
   "name": "Automobil Maserati Reobrix 11010 GranTurismo 1:8",
   "parent": "/product/dalsi-stavebnice/automobil-maserati-reobrix-11010-grantur/2178",
   "price": 5645,
-  "qty": 4,
+  "qty": 3,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/dalsi-stavebnice/automobil-maserati-reobrix-11010-grantur/2178"
@@ -2446,7 +2446,7 @@
   "name": "Německé kolopásové vozidlo R/C Sd.Kfz.7 s Flakem Mould King 20048",
   "parent": "/product/stavebnice-mould-king/nemecke-kolopasove-vozidlo-r_c-sd_kfz_7-/2241",
   "price": 1396,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/nemecke-kolopasove-vozidlo-r_c-sd_kfz_7-/2241"
@@ -2660,7 +2660,7 @@
   "name": "Rozšiřující balíček Dynamic k automobilu AMG GT - Mould King 13123D a 13126...",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115",
   "price": 722,
-  "qty": 7,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115"
@@ -3189,8 +3189,8 @@
   "name": "Závodní formule MCL Mould King 13208 1:8 - Models",
   "parent": "/product/stavebnice-mould-king/zavodni-formule-mcl-mould-king-13208-1_8/2213",
   "price": 1435,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/zavodni-formule-mcl-mould-king-13208-1_8/2213"
  },
@@ -3365,7 +3365,7 @@
   "name": "Rozšiřující balíček Dynamic pack k automobilu Wrangler - Mould King 13124D",
   "parent": "/rozsirujici-balicek-dynamic-pack-k-automobilu-wrangler---mould-king-1324d-",
   "price": 1265,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/rozsirujici-balicek-dynamic-pack-k-automobilu-wrangler---mould-king-1324d-"
@@ -3638,7 +3638,7 @@
   "name": "Strom peněz pro štěstí Mould King 10063 - Flower World",
   "parent": "/strom-penez-mould-king-10063---flower-world",
   "price": 527,
-  "qty": 14,
+  "qty": 13,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/strom-penez-mould-king-10063---flower-world"
