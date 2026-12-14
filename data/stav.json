@@ -64,7 +64,7 @@
   "name": "Americký tank M24 Chaffee R/C Mould King 20043 - Military",
   "parent": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military",
   "price": 1179,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/americky-tank-m24-chaffee-r/c-mould-king-20043---military"
@@ -230,7 +230,7 @@
   "name": "Cestovní motocykl GL 1800 Gold Wing Mould King 23001 - Models",
   "parent": "/cestovni-motocykl-gl-1800-gold-wing-mould-king---23001",
   "price": 1016,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/cestovni-motocykl-gl-1800-gold-wing-mould-king---23001"
@@ -417,8 +417,8 @@
   "name": "Luxusní sportovní automobil La Voiture Noire R/C Mould King 13163 - Models",
   "parent": "/luxusni-sportovni-automobil-la-voiture-noire-mould-king-13163---models",
   "price": 5646,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/luxusni-sportovni-automobil-la-voiture-noire-mould-king-13163---models"
  },
@@ -581,7 +581,7 @@
   "name": "Tankový motor V8 Mould King 10182 - MKing Engine",
   "parent": "/mould-king-10182-stavebnice-tankovy-motor-v8",
   "price": 2189,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10182-stavebnice-tankovy-motor-v8"
@@ -732,7 +732,7 @@
   "name": "Loď Imperiální Fregata Mould King 13192",
   "parent": "/mould-king-13192-lod-imperialni-fregata",
   "price": 3434,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-13192-lod-imperialni-fregata"
@@ -1556,7 +1556,7 @@
   "name": "Autodílna s autem Dodge Challenger - Mould King 24086 - Mini World",
   "parent": "/product/stavebnice-mould-king/autodilna-s-autem-dodge-challenger---mou/2259",
   "price": 699,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/autodilna-s-autem-dodge-challenger---mou/2259"
@@ -1697,7 +1697,7 @@
   "name": "Automobilový 8válcový motor FE V8 Mould King 10204 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-8valcovy-motor-fe-v8-mould-/2141",
   "price": 842,
-  "qty": 13,
+  "qty": 12,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-8valcovy-motor-fe-v8-mould-/2141"
@@ -1738,8 +1738,8 @@
   "name": "Automobilový motor Mercedes AMG V8 Twin-turbo Mould King 10168 - MKing Engi...",
   "parent": "/product/stavebnice-mould-king/automobilovy-motor-mercedes-amg-v8-twin-/2104",
   "price": 2824,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-motor-mercedes-amg-v8-twin-/2104"
  },
@@ -1817,7 +1817,7 @@
   "name": "Buggy motor Mould King M-0007 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/buggy-motor-mould-king-m-0007---prisluse/2144",
   "price": 205,
-  "qty": 15,
+  "qty": 11,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/buggy-motor-mould-king-m-0007---prisluse/2144"
@@ -1991,8 +1991,8 @@
   "name": "Klasický luxusní automobil Fantom Mould King 10115 - Creative Idea 1:16",
   "parent": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-fantom-mould-/2158",
   "price": 734,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-luxusni-automobil-fantom-mould-/2158"
  },
@@ -2153,7 +2153,7 @@
   "name": "Lodní motor 6V Mould King 10209",
   "parent": "/product/stavebnice-mould-king/lodni-motor-6v-mould-king-10209/2211",
   "price": 2599,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/lodni-motor-6v-mould-king-10209/2211"
@@ -2446,7 +2446,7 @@
   "name": "Německé kolopásové vozidlo R/C Sd.Kfz.7 s Flakem Mould King 20048",
   "parent": "/product/stavebnice-mould-king/nemecke-kolopasove-vozidlo-r_c-sd_kfz_7-/2241",
   "price": 1396,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/nemecke-kolopasove-vozidlo-r_c-sd_kfz_7-/2241"
@@ -2595,7 +2595,7 @@
   "name": "Elektromotor L Šedý Mould King M-0003 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-l-sedy-mould-king-m-0003---/2143",
   "price": 145,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-l-sedy-mould-king-m-0003---/2143"
@@ -2608,7 +2608,7 @@
   "name": "Elektromotor M šedý Mould King M-0004 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-m-sedy-mould-king-m-0004---/2202",
   "price": 134,
-  "qty": 4,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/elektromotor-m-sedy-mould-king-m-0004---/2202"
@@ -2738,7 +2738,7 @@
   "name": "Smart modul Hall 4.0 – Mould King - Příslušenství",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/smart-modul-hall-4_0-___-mould-king---pr/2266",
   "price": 484,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/smart-modul-hall-4_0-___-mould-king---pr/2266"
@@ -2996,7 +2996,7 @@
   "name": "Sportovní automobil R/C W Motors LIken Mould King 13190 - Models 1:8",
   "parent": "/product/stavebnice-mould-king/sportovni-automobil-r_c-w-motors-liken-m/2103",
   "price": 4459,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/sportovni-automobil-r_c-w-motors-liken-m/2103"
@@ -3108,7 +3108,7 @@
   "name": "Triceratops kostra dinosaura Mould King 29006 - Jurský svět",
   "parent": "/product/stavebnice-mould-king/triceratops-kostra-dinosaura-mould-king-/2184",
   "price": 360,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/triceratops-kostra-dinosaura-mould-king-/2184"
@@ -3203,7 +3203,7 @@
   "name": "Závodní formule RB20 Mould King 13207 - Models 1:8",
   "parent": "/product/stavebnice-mould-king/zavodni-formule-rb20-mould-king-13207---/2220",
   "price": 1712,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/zavodni-formule-rb20-mould-king-13207---/2220"
@@ -3638,7 +3638,7 @@
   "name": "Strom peněz pro štěstí Mould King 10063 - Flower World",
   "parent": "/strom-penez-mould-king-10063---flower-world",
   "price": 527,
-  "qty": 12,
+  "qty": 10,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/strom-penez-mould-king-10063---flower-world"
@@ -4883,7 +4883,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta BMW M1 - 27036",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/132"
@@ -4939,7 +4939,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Porsche 911 Targa - 27040",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/136"
@@ -4995,7 +4995,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Toyota AE86 - 27013",
   "parent": "/zavodni-auto-mould-king",
   "price": 319,
-  "qty": 5,
+  "qty": 4,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/162"
@@ -5919,7 +5919,7 @@
   "name": "Závodní vůz A.R. F1 Racing R/C Mould King 13151 - Models",
   "parent": "/zavodni-vuz-a.r.-f1-racing-mould-king-13151---models",
   "price": 1525,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/zavodni-vuz-a.r.-f1-racing-mould-king-13151---models"
