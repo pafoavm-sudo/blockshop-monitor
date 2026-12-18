@@ -732,8 +732,8 @@
   "name": "Loď Imperiální Fregata Mould King 13192",
   "parent": "/mould-king-13192-lod-imperialni-fregata",
   "price": 3434,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-13192-lod-imperialni-fregata"
  },
@@ -1418,7 +1418,7 @@
   "name": "Automobil GTO The Goat Mould King 10199 - Creative Idea 1:14",
   "parent": "/product/stavebnice-mould-king/-automobil-gto-the-goat-mould-king-10199/2173",
   "price": 1089,
-  "qty": 1,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/-automobil-gto-the-goat-mould-king-10199/2173"
@@ -1817,7 +1817,7 @@
   "name": "Buggy motor Mould King M-0007 - Příslušenství",
   "parent": "/product/stavebnice-mould-king/buggy-motor-mould-king-m-0007---prisluse/2144",
   "price": 205,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/buggy-motor-mould-king-m-0007---prisluse/2144"
@@ -2321,7 +2321,7 @@
   "name": "Moderní Katamarán - Mould King 10217 - model ships",
   "parent": "/product/stavebnice-mould-king/moderni-katamaran---mould-king-10217---m/2307",
   "price": 796,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/moderni-katamaran---mould-king-10217---m/2307"
@@ -2660,7 +2660,7 @@
   "name": "Rozšiřující balíček Dynamic k automobilu AMG GT - Mould King 13123D a 13126...",
   "parent": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115",
   "price": 722,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/prislusenstvi/rozsirujici-balicek-dynamic-k-automobilu/2115"
@@ -3259,7 +3259,7 @@
   "name": "Závodní vůz formule Martin Mould King 10157 - Creative Idea",
   "parent": "/product/stavebnice-mould-king/zavodni-vuz-formule-martin-mould-king-10/2200",
   "price": 265,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/zavodni-vuz-formule-martin-mould-king-10/2200"
@@ -3719,7 +3719,7 @@
   "name": "Tříkolka Monster Spyder R/C - Mould King 23010 - Models",
   "parent": "/trikolka-monster-spyde---mould-king-23010---motorcycle",
   "price": 1319,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/trikolka-monster-spyde---mould-king-23010---motorcycle"
@@ -3879,7 +3879,7 @@
   "name": "Stavebnice květin Mould King - Flower World – Květina Lilie 24001",
   "parent": "/kvetina-flower-world-mould-king",
   "price": 183,
-  "qty": 13,
+  "qty": 12,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/kvetina-flower-world-mould-king/1983/140"
@@ -3983,7 +3983,7 @@
   "name": "Stavebnice květin Mould King - Flower World – Květina Tulipán poupě 24012",
   "parent": "/kvetina-flower-world-mould-king",
   "price": 113,
-  "qty": 24,
+  "qty": 23,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/kvetina-flower-world-mould-king/1983/148"
@@ -4100,7 +4100,7 @@
   "name": "Bojovníci Tygří pětky - Mould King – Generál: Generál Guan MK-93002",
   "parent": "/robot--and-quot-mecha-and-quot--mould-king-93003",
   "price": 589,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/robot--and-quot-mecha-and-quot--mould-king-93003/2055/169"
@@ -4549,7 +4549,7 @@
   "name": "Váza s květinami Mould King - Flower World – Květiny ve váze Orchidej MK-10025",
   "parent": "/vaza-s-kvetinami",
   "price": 963,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/vaza-s-kvetinami/2006/168"
@@ -5079,7 +5079,7 @@
   "name": "Modely automobilů MINI LUXURY CAR Mould King - Models – Model auta Nissan GT-R32 - 27014",
   "parent": "/zavodni-auto-mould-king",
   "price": 362,
-  "qty": 10,
+  "qty": 9,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/zavodni-auto-mould-king/1970/184"
