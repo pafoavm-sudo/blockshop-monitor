@@ -581,8 +581,8 @@
   "name": "Tankový motor V8 Mould King 10182 - MKing Engine",
   "parent": "/mould-king-10182-stavebnice-tankovy-motor-v8",
   "price": 2189,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10182-stavebnice-tankovy-motor-v8"
  },
@@ -3404,8 +3404,8 @@
   "name": "Samopal Thompson Mould King 14022 - Military",
   "parent": "/samopal-thompson-mould-king-14022---military",
   "price": 1142,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/samopal-thompson-mould-king-14022---military"
  },
