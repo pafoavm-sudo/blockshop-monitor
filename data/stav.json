@@ -869,8 +869,8 @@
   "name": "Socha Svobody Mould King 22032 - Architecture",
   "parent": "/mould-king-22032-stavebnice-socha-svobody-architektura",
   "price": 1885,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-22032-stavebnice-socha-svobody-architektura"
  },
@@ -1697,7 +1697,7 @@
   "name": "Automobilový 8válcový motor FE V8 Mould King 10204 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-8valcovy-motor-fe-v8-mould-/2141",
   "price": 842,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-8valcovy-motor-fe-v8-mould-/2141"
@@ -5835,7 +5835,7 @@
   "name": "Vysokozdvižný vozík R/C Mould King 13106S - Models",
   "parent": "/vysokozdvizny-vozik-r/c-mould-king-13106---models",
   "price": 2637,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/vysokozdvizny-vozik-r/c-mould-king-13106---models"
@@ -5919,7 +5919,7 @@
   "name": "Závodní vůz A.R. F1 Racing R/C Mould King 13151 - Models",
   "parent": "/zavodni-vuz-a.r.-f1-racing-mould-king-13151---models",
   "price": 1525,
-  "qty": 7,
+  "qty": 6,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/zavodni-vuz-a.r.-f1-racing-mould-king-13151---models"
