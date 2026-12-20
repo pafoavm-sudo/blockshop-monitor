@@ -912,8 +912,8 @@
   "name": "Nákladní vůz s návěsem pro převoz letadla Mould King 24090 - Mini World",
   "parent": "/mould-king-24090-tahac-podvalnik-letadlo",
   "price": 1020,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-24090-tahac-podvalnik-letadlo"
  },
