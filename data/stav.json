@@ -176,8 +176,8 @@
   "name": "Botanická zahrada Mould King 16057 - Novatown",
   "parent": "/botanicka-zahrada-mould-king-16057---novatown",
   "price": 2409,
-  "qty": 0,
-  "status": "Vyprodáno",
+  "qty": 2,
+  "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/botanicka-zahrada-mould-king-16057---novatown"
  },
@@ -746,7 +746,7 @@
   "name": "R/C automobil Cobra Mould King 13215",
   "parent": "/mould-king-13215-rc-auto-cobra-roadster",
   "price": 2040,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-13215-rc-auto-cobra-roadster"
@@ -925,7 +925,7 @@
   "name": "Váza s květinami - Umělecké aranžmá Mould King 24098",
   "parent": "/mould-king-24098-vaza-kvetiny-umelecke-aranzma",
   "price": 480,
-  "qty": 29,
+  "qty": 28,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-24098-vaza-kvetiny-umelecke-aranzma"
@@ -1765,7 +1765,7 @@
   "name": "Automobilový motor Valkyrie V12 Mould King 10224 - MKing Engine",
   "parent": "/product/stavebnice-mould-king/automobilovy-motor-valkyrie-v12-mould-ki/2176",
   "price": 1072,
-  "qty": 9,
+  "qty": 8,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/automobilovy-motor-valkyrie-v12-mould-ki/2176"
@@ -2019,7 +2019,7 @@
   "name": "Klasický sportovní automobil 300SL Mould King 10005 - Creative Idea 1:16",
   "parent": "/product/stavebnice-mould-king/klasicky-sportovni-automobil-300sl-mould/2157",
   "price": 810,
-  "qty": 21,
+  "qty": 20,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/klasicky-sportovni-automobil-300sl-mould/2157"
@@ -2100,8 +2100,8 @@
   "name": "Ledový sál Mould King 11010",
   "parent": "/product/stavebnice-mould-king/ledovy-sal-mould-king-11010-/2223",
   "price": 1646,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/ledovy-sal-mould-king-11010-/2223"
  },
@@ -3706,7 +3706,7 @@
   "name": "Traktor s valníkem a drapákem R/C Mould King 17095",
   "parent": "/traktor-s-valnikem-a-drapakem-r/c-mould-king-17095---technika",
   "price": 3458,
-  "qty": 3,
+  "qty": 2,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/traktor-s-valnikem-a-drapakem-r/c-mould-king-17095---technika"
@@ -3836,7 +3836,7 @@
   "name": "Stavebnice květin Botanical & Floral, Mould King - Květiny – Fialky MK-24112",
   "parent": "/-botanical--and-amp--floral---mould-king",
   "price": 469,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/-botanical--and-amp--floral---mould-king/2203/269"
@@ -4549,7 +4549,7 @@
   "name": "Váza s květinami Mould King - Flower World – Květiny ve váze Orchidej MK-10025",
   "parent": "/vaza-s-kvetinami",
   "price": 963,
-  "qty": 6,
+  "qty": 5,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/variant/vaza-s-kvetinami/2006/168"
@@ -5835,7 +5835,7 @@
   "name": "Vysokozdvižný vozík R/C Mould King 13106S - Models",
   "parent": "/vysokozdvizny-vozik-r/c-mould-king-13106---models",
   "price": 2637,
-  "qty": 2,
+  "qty": 1,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/vysokozdvizny-vozik-r/c-mould-king-13106---models"
