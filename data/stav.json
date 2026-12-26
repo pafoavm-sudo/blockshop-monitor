@@ -511,8 +511,8 @@
   "name": "Automobilový motor V8 Mould King 10088 - MKingEngine",
   "parent": "/mould-king-10088-automobilovy-motor-v8",
   "price": 698,
-  "qty": 1,
-  "status": "Skladem-ihned k odeslání",
+  "qty": 0,
+  "status": "Vyprodáno",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10088-automobilovy-motor-v8"
  },
@@ -609,7 +609,7 @@
   "name": "Motor L4 s turbodmychadlem 4G63T Mould King 10235 - MKing Engine",
   "parent": "/mould-king-10235-motor-l4-4g63t-turbo",
   "price": 886,
-  "qty": 17,
+  "qty": 16,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/mould-king-10235-motor-l4-4g63t-turbo"
@@ -2334,7 +2334,7 @@
   "name": "Moderní oceánská plachetnice - Mould King 10190- Model Ship",
   "parent": "/product/stavebnice-mould-king/moderni-oceanska-plachetnice---mould-kin/2233",
   "price": 646,
-  "qty": 8,
+  "qty": 7,
   "status": "Skladem-ihned k odeslání",
   "top": "Stavebnice Mould King",
   "url": "/product/stavebnice-mould-king/moderni-oceanska-plachetnice---mould-kin/2233"
